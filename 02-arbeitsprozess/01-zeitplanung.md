@@ -21,7 +21,7 @@ Ein Beispiel für eine solche Kette (von oben nach unten rückwärts gerechnet):
 
 **Plane genug Zeit für die Überarbeitung ein.** Der erste Entwurf ist nie gut. Das gilt für alle, die schreiben, auch für Profis. Der erste Entwurf ist dafür da, dass es überhaupt einen Text gibt, an dem du arbeiten kannst; abgeben solltest du ihn nicht. Bei einer BA-Arbeit solltest du **mindestens zwei Wochen ausschließlich für die Überarbeitung** einplanen; bei Hausarbeiten entsprechend weniger, aber nie nur einen Abend. Was in dieser Zeit passiert, steht unter [Überarbeiten](05-ueberarbeiten.md).
 
-**Empirische Arbeiten brauchen Vorlauf.** Feldzugang, Interviewtermine, Einwilligungen und Datenzugänge (manche Datensätze erfordern einen Nutzungsvertrag) dauern oft Wochen. Kläre sie früh (siehe [Forschungsethik](../03-arbeitstypen/03-forschungsethik-und-datenschutz.md) und [Datenquellen](../03-arbeitstypen/04-quantitative-arbeiten.md#datenquellen)).
+**Empirische Arbeiten brauchen Vorlauf.** Feldzugang, Interviewtermine, Einwilligungen und Datenzugänge (manche Datensätze erfordern einen Nutzungsvertrag) dauern oft Wochen. Kläre sie früh (siehe [Forschungsethik](../03-arbeitstypen/03-forschungsethik-und-datenschutz.md) und [Datenquellen](../03-arbeitstypen/04b-quantitativ-daten-finden-und-erheben.md#worauf-du-achten-solltest)).
 
 ## Den Tag planen
 

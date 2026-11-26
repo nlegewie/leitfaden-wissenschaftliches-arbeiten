@@ -27,7 +27,7 @@ Halte die Formvorgaben ein (Layout, Verzeichnisse, Länge, Beschriftungen). Vere
 
 ## Anhang
 
-Bei empirischen Arbeiten gehören Dokumentationen in den Anhang bzw. in separate Dateien — Details unter [quantitativ](../03-arbeitstypen/04-quantitative-arbeiten.md#dokumentation) und [qualitativ](../03-arbeitstypen/05-qualitative-arbeiten.md#dokumentation-im-anhang). Füge am Ende der Arbeit außerdem deine [Erklärung zum Einsatz von KI](10-integritaet-und-ki.md#offenlegung) bei.
+Bei empirischen Arbeiten gehören Dokumentationen in den Anhang bzw. in separate Dateien — Details unter [quantitativ](../03-arbeitstypen/04g-quantitativ-schreiben-und-dokumentieren.md#dokumentation) und [qualitativ](../03-arbeitstypen/05-qualitative-arbeiten.md#dokumentation-im-anhang). Füge am Ende der Arbeit außerdem deine [Erklärung zum Einsatz von KI](10-integritaet-und-ki.md#offenlegung) bei.
 
 ## Abgabe
 

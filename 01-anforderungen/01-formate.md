@@ -19,7 +19,7 @@ Ein Exposé ist kein verkleinerter Aufsatz. Es beschreibt ein Vorhaben, das noch
 4. **Ist das machbar** — Zeit, Feldzugang, Datenverfügbarkeit, Ethik, Umfang?
 
 > [!IMPORTANT]
-> Der häufigste Fehler ist ein zu großes Vorhaben. Das Kriterium der Machbarkeit wiegt im Exposé so schwer wie die Analyse in der fertigen Arbeit. Wenn du mit Menschen arbeitest, gehört zur Machbarkeit auch der Umgang mit [Forschungsethik und Datenschutz](../03-arbeitstypen/03-forschungsethik-und-datenschutz.md); wenn du vorhandene Daten nutzen willst, prüfe früh, [ob und wie schnell du Zugang bekommst](../03-arbeitstypen/04-quantitative-arbeiten.md#datenquellen).
+> Der häufigste Fehler ist ein zu großes Vorhaben. Das Kriterium der Machbarkeit wiegt im Exposé so schwer wie die Analyse in der fertigen Arbeit. Wenn du mit Menschen arbeitest, gehört zur Machbarkeit auch der Umgang mit [Forschungsethik und Datenschutz](../03-arbeitstypen/03-forschungsethik-und-datenschutz.md); wenn du vorhandene Daten nutzen willst, prüfe früh, [ob und wie schnell du Zugang bekommst](../03-arbeitstypen/04b-quantitativ-daten-finden-und-erheben.md#worauf-du-achten-solltest).
 
 ---
 <!-- nav -->

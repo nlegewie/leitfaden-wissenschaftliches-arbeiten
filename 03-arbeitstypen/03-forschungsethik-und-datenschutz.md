@@ -52,7 +52,7 @@ Wenn du automatische Transkription nutzen willst, frag nach, ob deine Hochschule
 
 ## Weiterlesen
 
-Der **Ethik-Kodex** der Deutschen Gesellschaft für Soziologie (DGS) und des Berufsverbands Deutscher Soziologinnen und Soziologen (BDS) beschreibt die Grundsätze, an denen sich soziologische Forschung in Deutschland orientiert. Du findest ihn auf der Website der DGS. Es gibt zudem eine ganze Reihe Publikation zu Themen der Forschungsethik, von denen du einige unter [Weiterführende Literatur](04-weiterfuehrende-literatur.md) und [Bücher zur Vertiefung](05-buecher-zur-vertiefung.md) findest.
+Der **Ethik-Kodex** der Deutschen Gesellschaft für Soziologie (DGS) und des Berufsverbands Deutscher Soziologinnen und Soziologen (BDS) beschreibt die Grundsätze, an denen sich soziologische Forschung in Deutschland orientiert. Du findest ihn auf der Website der DGS. Es gibt zudem eine ganze Reihe Publikation zu Themen der Forschungsethik, von denen du einige unter [Weiterführende Literatur](../04-nachschlagen/04-weiterfuehrende-literatur.md) und [Bücher zur Vertiefung](../04-nachschlagen/05-buecher-zur-vertiefung.md) findest.
 
 ---
 <!-- nav -->

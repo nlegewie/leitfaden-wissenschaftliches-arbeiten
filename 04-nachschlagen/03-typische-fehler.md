@@ -43,9 +43,14 @@ Ein Register der häufigsten Schwächen. Jeder Eintrag nennt in einer Zeile, was
 | Theorieanwendung bleibt Illustration | Erwartungen ableiten, abgleichen, zurück zur Theorie | [3.1](../03-arbeitstypen/01-theoretische-arbeiten.md#eine-theorie-auf-einen-fall-anwenden) |
 | Fallauswahl dünn begründet, ohne benannte Auswahllogik | Logik in einem Satz benennen, in einem kurzen Absatz begründen | [3.2](../03-arbeitstypen/02-empirische-arbeiten.md#fallauswahl) |
 | Unkritischer Umgang mit Datenquellen | Positionalität und Entstehungskontext reflektieren | [3.2](../03-arbeitstypen/02-empirische-arbeiten.md#datenkritik-und-positionalität) |
-| Zielgröße erst im Modell (quantitativ) | Interessierende Größe in Worten benennen | [3.4](../03-arbeitstypen/04-quantitative-arbeiten.md#beginne-mit-der-zielgröße-nicht-mit-dem-modell) |
-| Methode passt nicht zu den Daten | Skalenniveau und Frage prüfen | [3.4](../03-arbeitstypen/04-quantitative-arbeiten.md#passt-das-verfahren-zu-deinen-daten) |
-| Fehlende Dokumentation (quantitativ) | Kommentiertes Skript, Codebook, Verfahrens- und Datenbeschreibung | [3.4](../03-arbeitstypen/04-quantitative-arbeiten.md#dokumentation) |
+| Zielgröße erst im Modell (quantitativ) | Interessierende Größe in Worten benennen | [3.4.1](../03-arbeitstypen/04a-quantitativ-frage-und-plan.md#welche-frage-welche-zielgröße) |
+| Methode passt nicht zu den Daten | Skalenniveau und Frage prüfen | [3.4.4](../03-arbeitstypen/04d-quantitativ-analyse.md#passt-das-verfahren-zu-deinen-daten) |
+| Fehlende Dokumentation (quantitativ) | Kommentiertes Skript, Codebook, Verfahrens- und Datenbeschreibung | [3.4.7](../03-arbeitstypen/04g-quantitativ-schreiben-und-dokumentieren.md#dokumentation) |
+| Nur Signifikanz berichtet, ohne Größe und Einheit (quantitativ) | Größe in Originaleinheiten, Prozentpunkte statt Prozent, Ausgangswert nennen | [3.4.6](../03-arbeitstypen/04f-quantitativ-zahlen-tabellen-abbildungen.md#der-vollständige-ergebnissatz) |
+| „Signifikant" als „wichtig", „nicht signifikant" als „kein Effekt" gelesen | Wertebereich angeben, mit dem die Daten vereinbar sind | [3.4.4](../03-arbeitstypen/04d-quantitativ-analyse.md#nicht-signifikant-heißt-nicht-kein-effekt) |
+| Viele Tests gerechnet, nur die signifikanten berichtet | Zahl der Tests nennen, alle berichten, ggf. korrigieren | [3.4.4](../03-arbeitstypen/04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan) |
+| Kausale Verben für Zusammenhänge aus Beobachtungsdaten | Koeffizienten als Unterschiede zwischen Fällen lesen | [3.4.5](../03-arbeitstypen/04e-quantitativ-schlussfolgern.md#kausale-aussagen-nur-mit-passendem-design) |
+| Länder- oder Kreisdaten als Aussagen über Personen gelesen | Ökologischen Fehlschluss vermeiden | [3.4.5](../03-arbeitstypen/04e-quantitativ-schlussfolgern.md#typische-fehlschlüsse) |
 | Anekdotische statt systematisierte Befunde (qualitativ) | Typologien, Diagramme, Zitatbelege | [3.5](../03-arbeitstypen/05-qualitative-arbeiten.md#im-text) |
 | „Die Befragten" als Block (qualitativ) | Heterogenität im Feld herausarbeiten | [3.5](../03-arbeitstypen/05-qualitative-arbeiten.md#fünf-kennzeichen-solider-qualitativer-arbeit) |
 | Personenbezogene Daten ungeschützt (z. B. in KI-Dienste geladen) | Pseudonymisieren, sicher speichern, nicht hochladen | [3.3](../03-arbeitstypen/03-forschungsethik-und-datenschutz.md) |

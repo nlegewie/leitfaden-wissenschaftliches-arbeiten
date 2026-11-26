@@ -43,4 +43,4 @@ Timmermans und Tavory (2012) argumentieren, dass rein induktives Vorgehen — �
 ---
 <!-- nav -->
 
-← [Quantitative Arbeiten](04-quantitative-arbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Zitieren](../04-nachschlagen/01-zitieren.md) →
+← [Quantitative Arbeiten: Schreiben und dokumentieren](04g-quantitativ-schreiben-und-dokumentieren.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Zitieren](../04-nachschlagen/01-zitieren.md) →

@@ -1,114 +1,154 @@
 # Quantitative Arbeiten
 
-## Beginne mit der Zielgröße, nicht mit dem Modell
+Diese Seiten richten sich an alle, die in einer Hausarbeit, Ausarbeitung, BA- oder MA-Arbeit mit quantitativen Daten arbeiten. Sie folgen dem Forschungsprozess: von der Frage und dem Plan über das Finden, Prüfen und Analysieren der Daten bis zum Schlussfolgern und Darstellen. Die allgemeinen Hinweise zu [empirischen Arbeiten](02-empirische-arbeiten.md) gelten ebenfalls.
 
-> [!IMPORTANT]
-> Bevor du ein Modell rechnest, formuliere die **Zielgröße deiner Analyse in Worten, ohne jede Modellnotation**: über welche Einheiten, in welcher Population, welcher Vergleich, zu welchem Zeitpunkt? Zum Beispiel:
->
-> „Der Unterschied im Vertrauen in Institutionen zwischen ostdeutschen Befragten mit und ohne Vereinsmitgliedschaft, im Jahr 2023."
->
-> Erst danach überlegst du, welches statistische Verfahren diese Größe unter welchen Annahmen schätzen kann. Wer diesen Satz nicht formulieren kann, hat meist noch keine Forschungsfrage, sondern eine Variablenliste.
+Aufklappbare Abschnitte mit **Vertiefung** gehen über das hinaus, was eine Hausarbeit braucht; die mit „vor allem für MA-Arbeiten" markierten richten sich an Abschlussarbeiten mit höherem methodischen Anspruch.
+
+## Der Forschungsprozess
+
+Die meisten schwachen quantitativen Arbeiten springen von der Frage direkt zur Analyse. Die Schritte dazwischen entscheiden aber, was die Analyse überhaupt zeigen kann. Die Seiten folgen deshalb dem Kreislauf, den Spiegelhalter (2019) PPDAC nennt: Problem, Plan, Daten, Analyse, Schlussfolgerung (*Conclusion*), ergänzt um das Darstellen und Abgeben.
+
+| Phase | Worauf es vor allem ankommt | Seite |
+|---|---|---|
+| **Frage und Plan** | Die Zielgröße in einem Satz ohne Modellnotation benennen; wissen, ob du beschreibst, vorhersagst oder erklärst; Hypothesen vorab festhalten; von Anfang an im Skript arbeiten. | [1 Frage und Plan](04a-quantitativ-frage-und-plan.md) |
+| **Daten finden oder erheben** | Vorhandene Daten nutzen, Zugang früh klären; bei eigener Erhebung den Zufall auswählen lassen und die Rekrutierung offenlegen. | [2 Daten finden oder erheben](04b-quantitativ-daten-finden-und-erheben.md) |
+| **Daten prüfen und aufbereiten** | Wer ist in den Daten, wer fehlt? Was genau wurde gemessen? Jeden Aufbereitungsschritt mit Fallzahlen dokumentieren. | [3 Daten prüfen und aufbereiten](04c-quantitativ-daten-pruefen.md) |
+| **Analyse** | Erst anschauen, dann modellieren; Verfahren passend zu Frage und Skalenniveau; Kontrollvariablen begründen; p-Werte und Intervalle richtig lesen; viele Tests offenlegen. | [4 Analyse](04d-quantitativ-analyse.md) |
+| **Schlussfolgern** | Aussagen an das Design anpassen: keine Kausalsprache für Zusammenhänge, keine Aussagen über Personen aus Gruppendaten; Grenzen konkret und mit Richtung der Verzerrung. | [5 Schlussfolgern](04e-quantitativ-schlussfolgern.md) |
+| **Darstellen** | Größe mit Einheit und Unsicherheit berichten (Prozentpunkte, Ausgangswerte, n); ehrliche Abbildungen. | [6 Zahlen, Tabellen, Abbildungen](04f-quantitativ-zahlen-tabellen-abbildungen.md) |
+| **Schreiben und abgeben** | Methodenteil, der Wiederholung erlaubt; Titel und Schluss nicht stärker als die Ergebnisse; Skript und Codebook abgeben. | [7 Schreiben und dokumentieren](04g-quantitativ-schreiben-und-dokumentieren.md) |
+
+## Was je nach Format erwartet wird
+
+Die Maßstäbe sind für alle [Formate](../01-anforderungen/01-formate.md) dieselben; was sich unterscheidet, ist der Anspruch. Für eine Ausarbeitung gilt die Spalte Hausarbeit. Die Tabelle dient der Orientierung; wie bewertet wird, steht unter [Wie bewertet wird](../01-anforderungen/09-bewertung.md).
+
+| | Hausarbeit | BA-Arbeit | MA-Arbeit |
+|---|---|---|---|
+| **Frage** | Eine eng gefasste Frage | Eine Frage mit Teilfragen | Frage in einer Forschungsdebatte verortet |
+| **Daten** | Vorhandener Datensatz, oft vorgegeben | Vorhandene Daten, selbst gewählt | Vorhandene oder eigene Daten; Wahl begründet |
+| **Analyse** | Deskription plus ein gut erklärtes Modell oder ein Vergleich | Deskription, Hauptmodell, einfache Robustheitsprüfungen | Mehrere Modelle, Robustheitsprüfungen, Annahmen diskutiert |
+| **Kausalität** | Zusammenhänge; Alternativerklärungen diskutieren | Zusammenhänge; Confounding diskutieren | Kausales Design möglich, Annahmen ausdrücklich |
+| **Konfirmatorisch oder explorativ** | Benennen, was es ist | Hypothesen bzw. explorative Fragen im Exposé festgehalten | Analyseplan vorab schriftlich; Präregistrierung möglich |
+
+Skript und Codebook gibst du in allen Formaten ab.
+
+## Checkliste vor der Abgabe
+
+**Frage und Plan**
+
+- [ ] Kann ich meine Zielgröße in einem Satz ohne Modellnotation benennen? → [1](04a-quantitativ-frage-und-plan.md#welche-frage-welche-zielgröße)
+- [ ] Sind Frage und Hypothesen vor den Ergebnissen festgehalten und explorative Teile als solche gekennzeichnet? → [1](04a-quantitativ-frage-und-plan.md#hypothesen-vorab-festhalten)
+
+**Daten**
+
+- [ ] Ist der Datensatz zitiert (Version, DOI) und sind Population, Stichprobe und Rücklauf beschrieben? Habe ich Gewichte bewusst gewählt und genannt? → [2](04b-quantitativ-daten-finden-und-erheben.md#worauf-du-achten-solltest)
+- [ ] Habe ich geprüft, wer in den Daten fehlt und ob die Fälle nach der abhängigen Variable ausgewählt sind? → [3](04c-quantitativ-daten-pruefen.md#wer-ist-in-den-daten-wer-fehlt)
+- [ ] Sind Wortlaut und Kodierung der zentralen Variablen dokumentiert und Codes als Kategorien deklariert? → [3](04c-quantitativ-daten-pruefen.md#was-genau-wurde-gemessen)
+- [ ] Sind Fallauswahl und fehlende Werte mit n bei jedem Schritt dokumentiert, und habe ich nur Fälle ausgeschlossen, denen Angaben in den verwendeten Variablen fehlen? → [3](04c-quantitativ-daten-pruefen.md#fehlende-werte)
+
+**Analyse**
+
+- [ ] Passt das Verfahren zum Skalenniveau und zur Frage? → [4](04d-quantitativ-analyse.md#passt-das-verfahren-zu-deinen-daten)
+- [ ] Habe ich die Kontrollvariablen begründet und die Überlappung der verglichenen Gruppen geprüft? → [4](04d-quantitativ-analyse.md#kontrollvariablen-begründen)
+- [ ] Sind geclusterte Daten in den Standardfehlern berücksichtigt und gepaarte Daten als Paare analysiert? → [4](04d-quantitativ-analyse.md#sind-die-beobachtungen-unabhängig)
+- [ ] Nenne ich die Zahl der Tests, vergleiche Subgruppen direkt und teste zweiseitig, wenn keine Richtung vorab feststand? → [4](04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan)
+- [ ] Sind Konfidenzintervalle und p-Werte richtig formuliert, und diskutiere ich Fehler jenseits des Zufalls? → [4](04d-quantitativ-analyse.md#unsicherheit-und-inferenz)
+
+**Schlussfolgern**
+
+- [ ] Verwende ich keine kausalen Verben für Zusammenhänge und lese Gruppendaten nicht als Aussagen über Personen? → [5](04e-quantitativ-schlussfolgern.md#kausale-aussagen-nur-mit-passendem-design), [5](04e-quantitativ-schlussfolgern.md#typische-fehlschlüsse)
+- [ ] Habe ich die Stärke der Evidenz insgesamt eingeschätzt und begründet? → [5](04e-quantitativ-schlussfolgern.md#wie-stark-ist-die-evidenz)
+- [ ] Sind die Grenzen konkret benannt, mit der Richtung der möglichen Verzerrung? → [5](04e-quantitativ-schlussfolgern.md#grenzen-konkret-benennen)
+- [ ] Berichte ich auch die Ergebnisse, die meine Hypothesen nicht gestützt haben? → [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#unsicherheit-und-tests-berichten)
+
+**Darstellen und abgeben**
+
+- [ ] Hat jede Analyse n, Schätzung und Unsicherheit? → [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#unsicherheit-und-tests-berichten)
+- [ ] Nennt jeder Ergebnissatz Vergleich, Richtung, Größe mit Einheit (Prozent oder Prozentpunkte) und die Art der Aussage? Haben Risiken einen Ausgangswert? → [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#der-vollständige-ergebnissatz)
+- [ ] Hat jeder Prozentwert seine Basis, und sind Kreuztabellen in der richtigen Richtung prozentuiert? → [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#bedingte-anteile-richtig-herum)
+- [ ] Ist jede Tabelle und Abbildung beschriftet, mit Quelle versehen und im Text besprochen? Stehen Kategorien in einer sinnvollen Reihenfolge? → [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#tabellen)
+- [ ] Behaupten Titel und Zusammenfassung nicht mehr als die Ergebnisse? Keine falsche Genauigkeit, keine Wahrscheinlichkeitswörter ohne Zahl? → [7](04g-quantitativ-schreiben-und-dokumentieren.md#titel-zusammenfassung-und-schluss)
+- [ ] Läuft das Skript von Anfang bis Ende durch und erzeugt jede Zahl (mit Startwert, wo etwas zufällig ist)? Liegen Codebook und Versionsangaben bei? → [7](04g-quantitativ-schreiben-und-dokumentieren.md#dokumentation)
+
+**Zum Schluss** lies deine Arbeit, als hätte sie jemand anderes geschrieben: Wie vertrauenswürdig sind die Zahlen? Wie vertrauenswürdig ist die Quelle? Wie vertrauenswürdig ist die Interpretation?
+
+## Zum Weiterlesen
 
 <details>
-<summary><b>Vertiefung:</b> Warum der Umweg über die Zielgröße lohnt</summary>
+<summary><b>Vier Bücher, in denen die Begründungen hinter diesen Hinweisen ausführlich stehen</b></summary>
 
 <br>
 
-Der Umweg trennt die theoretische Frage von der statistischen Technik und macht sichtbar, welche Annahmen dazwischen liegen — zwischen der Größe, die dich eigentlich interessiert, und dem Koeffizienten, den dein Modell ausgibt. Oft zeigt sich dabei, dass ein Regressionskoeffizient gar nicht die Größe schätzt, nach der die Frage fragt. Der Gedanke stammt aus Lundberg, Johnson und Stewart (2021), *What Is Your Estimand?* (siehe [Weiterführende Literatur](../04-nachschlagen/04-weiterfuehrende-literatur.md)).
+Kapitelnummern statt Seitenzahlen, weil sich diese zwischen Ausgaben unterscheiden. Vollständige Angaben unter [Weiterführende Literatur](../04-nachschlagen/04-weiterfuehrende-literatur.md#zu-quantitativen-methoden).
 
-</details>
+**Spiegelhalter, *The Art of Statistics* (2019); deutsch *Die Kunst der Statistik* (2020).** Gut lesbare Einführung in statistisches Denken, mit vielen Beispielen. Die Kapitelnummern sind in beiden Ausgaben gleich.
 
-## Dokumentation
+| Thema | Kapitel | Hier |
+|---|---|---|
+| Der Forschungsprozess (PPDAC) | Einleitung | [Übersicht](#der-forschungsprozess) |
+| Absolute und relative Risiken, Rahmung, Balkendiagramme | 1 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#risiken-absolut-und-relativ) |
+| Mittelwert, Median, Streuung; erst zeichnen, dann zusammenfassen | 2 | [4](04d-quantitativ-analyse.md#erst-anschauen-dann-modellieren) |
+| Von der Stichprobe zur Population; Frageformulierung | 3 | [3](04c-quantitativ-daten-pruefen.md#wer-ist-in-den-daten-wer-fehlt) |
+| Confounding, umgekehrte Kausalität, Designs, Bradford Hill | 4 | [5](04e-quantitativ-schlussfolgern.md#kausale-aussagen-nur-mit-passendem-design) |
+| Regression, Koeffizienten, Regression zur Mitte | 5 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#koeffizienten-als-unterschiede-zwischen-fällen-lesen), [5](04e-quantitativ-schlussfolgern.md#typische-fehlschlüsse) |
+| Bootstrap | 7 | [4](04d-quantitativ-analyse.md#belastbarkeit-prüfen) |
+| Konfidenzintervalle, Funnel Plots, Inferenz bei Vollerhebungen | 9 | [4](04d-quantitativ-analyse.md#unsicherheit-und-inferenz), [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#abbildungen) |
+| Tests, Mehrfachtests, was p-Werte sagen | 10 | [4](04d-quantitativ-analyse.md#p-werte-richtig-lesen) |
+| Fragwürdige Forschungspraktiken, Übertreibung in der Darstellung | 12–13 | [4](04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan), [7](04g-quantitativ-schreiben-und-dokumentieren.md#titel-zusammenfassung-und-schluss) |
 
-Lege offen und reproduzierbar vor:
+Kapitel 13 enthält außerdem zehn Fragen, mit denen du jede statistische Behauptung prüfen kannst, auch deine eigene.
 
-- ein **gründlich kommentiertes Analyseskript** (separate Datei);
-- eine **Beschreibung der verwendeten Variablen** im Text **und** kompakt als **Codebook** (Anhang oder separate Datei);
-- klare Beschreibungen der **Analyseverfahren** sowie des **Datensatzes** bzw. der **Erhebung**.
+**Spiegelhalter, *The Art of Uncertainty* (2024).** Weniger über Datenanalyse, mehr über Zufall, Wahrscheinlichkeit und darüber, wie man sagt, wie sicher man ist.
 
-## Passt das Verfahren zu deinen Daten?
+| Thema | Kapitel | Hier |
+|---|---|---|
+| Wörter oder Zahlen für Wahrscheinlichkeiten | 2 | [7](04g-quantitativ-schreiben-und-dokumentieren.md#für-leserinnen-schreiben-die-nicht-statistik-studiert-haben) |
+| Zufälle, Muster nach dem Hinsehen | 4 | [4](04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan) |
+| Glück in Ranglisten | 5 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#abbildungen) |
+| Bedingte Wahrscheinlichkeiten falsch herum gelesen | 7 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#bedingte-anteile-richtig-herum) |
+| Zu kleine Fehlermargen, Modellwahl, viele Analysierende, Kompatibilitätsintervalle | 8 | [4](04d-quantitativ-analyse.md#konfidenzintervalle-richtig-lesen) |
+| Qualität der Evidenz einstufen | 9 | [5](04e-quantitativ-schlussfolgern.md#wie-stark-ist-die-evidenz) |
+| Vorhersagen gegen eine Vergleichsgröße; Projektionen | 11 | [4](04d-quantitativ-analyse.md#belastbarkeit-prüfen), [5](04e-quantitativ-schlussfolgern.md#typische-fehlschlüsse) |
+| Falsche Genauigkeit | 12 | [7](04g-quantitativ-schreiben-und-dokumentieren.md#für-leserinnen-schreiben-die-nicht-statistik-studiert-haben) |
+| Absolute und relative Risiken, Bezugsgrößen, Rahmung, Unsicherheit kommunizieren, sagen, was man nicht weiß | 14 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#risiken-absolut-und-relativ), [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#abbildungen), [5](04e-quantitativ-schlussfolgern.md#grenzen-konkret-benennen) |
+| Survivorship Bias; KI-Werkzeuge und Selbstüberschätzung | 16 | [3](04c-quantitativ-daten-pruefen.md#wer-ist-in-den-daten-wer-fehlt), [7](04g-quantitativ-schreiben-und-dokumentieren.md#dokumentation) |
 
-> [!WARNING]
-> Prüfe, ob ein statistisches Verfahren tatsächlich das misst, was du wissen willst. Beispiel: **Cramérs V** behandelt Variablen als **nominal** und ignoriert die Abstände zwischen ordinalen Kategorien — der Unterschied zwischen 1 und 5 zählt dann genauso wie der zwischen 4 und 5. Auf ordinalen Skalen kann das die Befunde verzerren. Wähle Verfahren passend zum **Skalenniveau** und zur Fragestellung.
+**Llaudet und Imai, *Data Analysis for Social Science* (2023).** Behutsame Einführung entlang von vier veröffentlichten sozialwissenschaftlichen Studien, mit R-Code. Zwei Vorbehalte: Das Buch liest Regressionskoeffizienten kausal, sobald die von den Autor:innen gewählten Kontrollvariablen im Modell sind, und schreibt gelegentlich, der wahre Wert liege „wahrscheinlich" im Konfidenzintervall. Halte dich an die Formulierungen unter [Koeffizienten lesen](04f-quantitativ-zahlen-tabellen-abbildungen.md#koeffizienten-als-unterschiede-zwischen-fällen-lesen) und [Konfidenzintervalle lesen](04d-quantitativ-analyse.md#konfidenzintervalle-richtig-lesen).
 
-Reflektiere bei statistischen Befunden nicht nur Richtung und Signifikanz, sondern auch **Effektstärke und Erklärungskraft** (siehe [Aussagen im Rahmen der Evidenz](../01-anforderungen/05-analyse-und-evidenz.md#aussagen-im-rahmen-der-evidenz)).
+| Thema | Kapitel | Hier |
+|---|---|---|
+| Messen, Vorhersagen, Erklären | 1, 5 | [1](04a-quantitativ-frage-und-plan.md#welche-frage-welche-zielgröße) |
+| Kausale Aussagen; interne und externe Validität; Experiment und Beobachtungsdaten | 2, 5 | [5](04e-quantitativ-schlussfolgern.md#kausale-aussagen-nur-mit-passendem-design) |
+| Zufallsstichproben und wie sie scheitern | 3 | [3](04c-quantitativ-daten-pruefen.md#wer-ist-in-den-daten-wer-fehlt) |
+| Histogramme, Mittelwert, Median, Standardabweichung | 3 | [4](04d-quantitativ-analyse.md#erst-anschauen-dann-modellieren) |
+| Fehlende Werte | 3, 7 | [3](04c-quantitativ-daten-pruefen.md#fehlende-werte) |
+| Confounder, Mechanismen, Überlappung | 5 | [4](04d-quantitativ-analyse.md#kontrollvariablen-begründen) |
+| Einheiten, Prozent und Prozentpunkte, Log-Modelle | 1, 2, 4 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#der-vollständige-ergebnissatz) |
+| Variablen in unterschiedlichen Einheiten über Länder | 4 | [3](04c-quantitativ-daten-pruefen.md#was-genau-wurde-gemessen) |
+| Regressionstabellen lesen und gestalten | 7 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#tabellen) |
+| Konfidenzintervalle, Tests, statistische und inhaltliche Signifikanz | 6–7 | [4](04d-quantitativ-analyse.md#unsicherheit-und-inferenz) |
+| Gruppen- und Individualdaten; Extrapolation | 3, 4 | [5](04e-quantitativ-schlussfolgern.md#typische-fehlschlüsse) |
 
-## Datenquellen
+**Çetinkaya-Rundel und Hardin, *Introduction to Modern Statistics* (2. Aufl. 2024).** Frei online lesbar ([openintro.org/book/ims](https://openintro.org/book/ims)), mit kostenlosen R-Übungen im Browser. Stark bei Studiendesign, Abbildungen und bei Intervallen und Tests per Simulation; die Beispiele sind überwiegend amerikanisch. Zwei Vorbehalte: Die Kurzdeutung von Intervallen („we are 95 % confident …") ist knapper als die [hier empfohlene](04d-quantitativ-analyse.md#konfidenzintervalle-richtig-lesen), und das Buch stellt schrittweise Modellauswahl vor; lies dazu [Kontrollvariablen begründen](04d-quantitativ-analyse.md#kontrollvariablen-begründen).
 
-Für eine quantitative Arbeit musst du in aller Regel **keine eigenen Daten erheben**. Es gibt eine riesige Zahl hochwertiger, frei oder nach Registrierung zugänglicher Datensätze. Für fast jede sozialwissenschaftliche Frage ist irgendwo schon etwas erhoben worden. Eine kleine Auswahl:
-
-**Bevölkerungsumfragen**
-
-| Datensatz | Was er bietet |
-|---|---|
-| **ALLBUS** (Allgemeine Bevölkerungsumfrage der Sozialwissenschaften) | Einstellungen und Verhalten der Bevölkerung in Deutschland, seit 1980 regelmäßig |
-| **GLES** (German Longitudinal Election Study) | Wahlverhalten und politische Einstellungen in Deutschland |
-| **SOEP** (Sozio-oekonomisches Panel) | Langzeitbefragung derselben Haushalte in Deutschland, seit 1984 |
-| **ESS** (European Social Survey) | Einstellungen und Werte im europäischen Vergleich |
-| **ISSP** (International Social Survey Programme) | Jährlich wechselnde Themen im internationalen Vergleich |
-| **EVS / WVS** (European / World Values Survey) | Werte und Einstellungen weltweit, über Jahrzehnte |
-| **Eurobarometer** | Regelmäßige Umfragen in den EU-Staaten |
-
-**Länder- und Aggregatdaten**
-
-| Quelle | Was sie bietet |
-|---|---|
-| **[Our World in Data](https://ourworldindata.org)** | Aufbereitete Länderdaten zu fast allen gesellschaftlichen Themen, mit Grafiken und Downloads |
-| **V-Dem** (Varieties of Democracy) | Detaillierte Indikatoren zur Demokratiequalität weltweit |
-| **Manifesto Project** | Inhaltsanalysen von Wahlprogrammen |
-| **ParlGov** | Parteien, Wahlen und Regierungen in Demokratien |
-| **Weltbank, OECD, Eurostat, Destatis** | Amtliche Statistik zu Wirtschaft, Bevölkerung, Sozialem |
-
-**Wie du weitere Datensätze findest**
-
-- **[GESIS Search](https://search.gesis.org)** und das GESIS-Datenarchiv — die zentrale Anlaufstelle für sozialwissenschaftliche Daten in Deutschland.
-- **[Google Dataset Search](https://datasetsearch.research.google.com)** und **[re3data](https://www.re3data.org)** (Verzeichnis von Datenrepositorien).
-- Internationale Archive wie **ICPSR** oder **Harvard Dataverse**.
-- Für ausgefallenere Datensätze kannst du mal bei [Data is Plural](data-is-plural.com) vorbeischauen.
-- **Replikationsdaten**: Viele Fachartikel veröffentlichen ihre Daten. Wenn du einen Artikel liest, der mit passenden Daten arbeitet, schau nach, ob sie zugänglich sind.
-
-**Worauf du achten solltest**
-
-- **Zugang braucht manchmal Zeit.** Für manche Datensätze (z. B. das SOEP) musst du einen Nutzungsvertrag abschließen; das kann Wochen dauern. Kläre den Zugang deshalb früh — spätestens beim Exposé bzw. in der Planungsphase.
-- **Lies die Dokumentation.** Fragebogen und Codebook sagen dir, wie eine Variable genau erhoben wurde, welche Werte fehlende Angaben bedeuten und ob du **Gewichte** verwenden musst.
-- **Prüfe aufbereitete Daten an der Quelle.** Our World in Data und ähnliche Angebote fassen Daten aus vielen Quellen zusammen. Nenne in deiner Arbeit die ursprüngliche Quelle und prüfe, wie die Werte zustande kommen.
-- **Länderdaten erlauben Aussagen über Länder, nicht über Personen.** Wenn Länder mit höherem Durchschnittseinkommen mehr Vertrauen haben, heißt das nicht, dass reichere Menschen mehr vertrauen (ökologischer Fehlschluss).
-- **Zitiere Datensätze** wie Literatur, mit Version und DOI, falls vorhanden.
-
-## Signifikanztests mit einer Gelegenheitsstichprobe
-
-Wenn du doch eigene Daten erhebst, etwa mit einer Online-Umfrage im erweiterten Freundeskreis, über Email-Verteiler oder über Social Media, hast du meist eine **Gelegenheitsstichprobe**. Auch damit kannst du t-Tests oder χ²-Tests rechnen. Du musst die Ergebnisse aber anders deuten als bei einer Zufallsstichprobe. (Zu Einwilligung und Datenschutz bei eigenen Erhebungen siehe [Forschungsethik und Datenschutz](03-forschungsethik-und-datenschutz.md).)
-
-> [!IMPORTANT]
-> Ein Signifikanztest beantwortet genau eine Frage: Könnte der gefundene Unterschied auch einfach durch Zufall entstanden sein, also durch die zufällige Auswahl der Befragten oder die zufällige Zuteilung zu Gruppen? Diese Frage ergibt nur Sinn, wenn es einen solchen Zufallsmechanismus tatsächlich gibt. Bei einer Gelegenheitsstichprobe gibt es ihn nicht. Der p-Wert erlaubt deshalb keinen direkten Schluss auf „die Studierenden in Deutschland“.
-
-**Worauf du achten solltest**
-
-- **Verzerrung verschwindet nicht durch mehr Fälle.** Wenn deine Stichprobe systematisch anders ist als die Grundgesamtheit, wird der Fehler mit größerem n nicht kleiner. Er wirkt dann nur genauer.
-- **Gruppenunterschiede können durch die Rekrutierung entstehen.** Ein Beispiel: Die Männer stammen vor allem aus einem Sportverein, die Frauen aus einer Psychologie-Vorlesung. Dann ist ein „Geschlechterunterschied“ vielleicht nur ein Unterschied zwischen diesen beiden Orten.
-- **Die Befragten sind oft nicht unabhängig.** Wer über Freunde von Freunden rekrutiert, erhält ähnliche Personen. Die Standardfehler fallen dann zu klein aus, und Ergebnisse wirken signifikanter, als sie sind.
-
-**Was du konkret tun solltest**
-
-- **Rekrutierung offenlegen.** Beschreibe genau, wie du die Teilnehmenden gewonnen hast. Formuliere deine Schlussfolgerungen entsprechend vorsichtig, z. B. „unter den befragten Studierenden …“.
-- **Stichprobe vergleichen.** Vergleiche Merkmale wie Geschlecht, Studienfach und Semester mit amtlichen Daten, etwa der Hochschulstatistik des Statistischen Bundesamts oder deiner Universität. Wo gibt es Abweichungen, und was bedeuten sie für deine Ergebnisse?
-- **Zuerst beschreiben, dann testen.** Berichte Mittelwerte, Prozentanteile und Effektstärken, etwa Cohens d oder Cramérs V. Diese Werte beschreiben deine Stichprobe, egal wie sie zustande kam. Ob sie auch über deine Stichprobe hinaus gelten, sagen sie allerdings nicht.
-- **Tests vorsichtig deuten.** Schreib nicht „signifikant, also gibt es den Unterschied in der Bevölkerung“. Schreib stattdessen etwa: „Wenn man annimmt, dass sich die Stichprobe in dieser Hinsicht wie eine Zufallsstichprobe verhält, ist der Unterschied größer als durch Zufall zu erwarten.“
-- **Nicht wahllos viele Tests rechnen.** Wer viele Vergleiche testet, findet allein durch Zufall einige „signifikante“ Ergebnisse: Bei 20 Tests auf dem 5-%-Niveau ist im Schnitt einer signifikant, auch wenn es nirgends einen echten Unterschied gibt. Lege vorher fest, welche Vergleiche dich interessieren, und berichte alle Tests, die du gerechnet hast.
-- **Die Studie als explorativ verstehen.** Deine Ergebnisse können Hypothesen erzeugen, aber nicht bestätigen. Das ist völlig legitim, solange du es klar so benennst.
-
-<details>
-<summary><b>Vertiefung:</b> Technisch sauber rechnen</summary>
-
-<br>
-
-- **t-Test:** Verwende standardmäßig den **Welch-Test**. Er setzt keine gleichen Varianzen in den Gruppen voraus. In R ist er bei `t.test()` bereits voreingestellt.
-- **χ²-Test:** Prüfe, ob die **erwarteten Zellhäufigkeiten** groß genug sind. Die übliche Faustregel: alle mindestens 5 (etwas großzügiger: höchstens 20 % der Zellen unter 5, keine unter 1). Bei kleinen Stichproben ist das oft nicht der Fall. In R zeigt `chisq.test(...)$expected` die erwarteten Häufigkeiten; R warnt außerdem mit „Chi-squared approximation may be incorrect“. Fasse dann inhaltlich sinnvolle Kategorien zusammen oder verwende den **exakten Test nach Fisher** (`fisher.test()`).
-- **Cramérs V** behandelt beide Variablen als nominal. Bei ordinalen Variablen beachte den Hinweis oben unter [Passt das Verfahren zu deinen Daten?](#passt-das-verfahren-zu-deinen-daten).
+| Thema | Kapitel | Hier |
+|---|---|---|
+| Variablentypen, erster Blick auf einen Datensatz | 1, 3 | [3](04c-quantitativ-daten-pruefen.md#plausibilität-prüfen) |
+| Stichprobendesigns, Zufallsstichprobe und Zufallszuteilung | 2 | [1](04a-quantitativ-frage-und-plan.md#welcher-vergleich-trägt-welche-aussage) |
+| Zwei kategoriale Variablen, Zeilen- und Spaltenanteile | 4 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#bedingte-anteile-richtig-herum) |
+| Mittelwert oder Median, Boxplots, Raten | 5 | [4](04d-quantitativ-analyse.md#maßzahlen-passend-zur-verteilung) |
+| Regeln für klare Abbildungen | 6 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#abbildungen) |
+| Regression, Residuen, Ausreißer, Extrapolation | 7 | [4](04d-quantitativ-analyse.md#modellannahmen-prüfen) |
+| Multiple Regression; schrittweise Auswahl | 8, 25 | [4](04d-quantitativ-analyse.md#kontrollvariablen-begründen) |
+| Tests per Simulation, p-Werte, ein- und zweiseitig; Bootstrap; was 95 % bedeutet | 11–14, 17 | [4](04d-quantitativ-analyse.md#unsicherheit-und-inferenz) |
+| Voraussetzungen der Inferenz in der Regression | 24 | [4](04d-quantitativ-analyse.md#modellannahmen-prüfen) |
+| Gepaarte Daten | 21 | [4](04d-quantitativ-analyse.md#sind-die-beobachtungen-unabhängig) |
+| Mehrfachvergleiche | 22 | [4](04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan) |
+| Vorhersagen an zurückgehaltenen Daten prüfen | 9, 25–26 | [4](04d-quantitativ-analyse.md#belastbarkeit-prüfen) |
 
 </details>
 
 ---
 <!-- nav -->
 
-← [Forschungsethik und Datenschutz](03-forschungsethik-und-datenschutz.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Qualitative Arbeiten](05-qualitative-arbeiten.md) →
+← [Forschungsethik und Datenschutz](03-forschungsethik-und-datenschutz.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Frage und Plan](04a-quantitativ-frage-und-plan.md) →

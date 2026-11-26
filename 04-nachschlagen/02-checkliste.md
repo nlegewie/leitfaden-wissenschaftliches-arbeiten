@@ -28,7 +28,7 @@ Die Checkliste fasst die wichtigsten Anforderungen als Fragen zusammen. Jeder Pu
 - [ ] Theoretisch: Vergleiche ich entlang von Kriterien statt Theorien nacheinander zu referieren? Stelle ich jede Theorie fair dar? → [3.1](../03-arbeitstypen/01-theoretische-arbeiten.md)
 - [ ] Empirisch: Habe ich meine Fallauswahl nachvollziehbar begründet (Auswahllogik benannt) und die Positionalität meiner Quellen reflektiert? → [3.2](../03-arbeitstypen/02-empirische-arbeiten.md#fallauswahl)
 - [ ] Empirisch mit Personen: Liegen Einwilligungen vor, sind die Daten pseudonymisiert und sicher gespeichert? → [3.3](../03-arbeitstypen/03-forschungsethik-und-datenschutz.md)
-- [ ] Quantitativ: Kann ich meine Zielgröße in einem Satz ohne Modellnotation benennen? Liegen kommentiertes Skript und Codebook vor? Passt die Methode zu meinen Daten? → [3.4](../03-arbeitstypen/04-quantitative-arbeiten.md)
+- [ ] Quantitativ: Kann ich meine Zielgröße in einem Satz ohne Modellnotation benennen? Passt die Methode zu meinen Daten? Nennt jedes Ergebnis Größe mit Einheit, Unsicherheit und n? Liegen kommentiertes Skript und Codebook vor? Ausführliche Checkliste: → [3.4](../03-arbeitstypen/04-quantitative-arbeiten.md#checkliste-vor-der-abgabe)
 - [ ] Qualitativ: Liegen Kodierschema, Interviewleitfaden und eine Konzept-Code-Ankerbeispiel-Tabelle im Anhang? Stehen direkte Zitate aus dem Material im Text? → [3.5](../03-arbeitstypen/05-qualitative-arbeiten.md)
 - [ ] Qualitativ: Zeige ich Heterogenität im Feld statt „die Befragten" als Block? Bin ich im Interview über die erste Antwort hinausgegangen? → [3.5](../03-arbeitstypen/05-qualitative-arbeiten.md#fünf-kennzeichen-solider-qualitativer-arbeit)
 

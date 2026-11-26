@@ -60,7 +60,14 @@ Abschnitte, die mit **Vertiefung** gekennzeichnet und eingeklappt sind, richten 
 1. [Theoretische Arbeiten](03-arbeitstypen/01-theoretische-arbeiten.md)
 2. [Empirische Arbeiten](03-arbeitstypen/02-empirische-arbeiten.md) — Aufbau, Fallauswahl, Datenkritik
 3. [Forschungsethik und Datenschutz](03-arbeitstypen/03-forschungsethik-und-datenschutz.md)
-4. [Quantitative Arbeiten](03-arbeitstypen/04-quantitative-arbeiten.md) — inkl. Datenquellen
+4. [Quantitative Arbeiten](03-arbeitstypen/04-quantitative-arbeiten.md) — entlang des Forschungsprozesses, mit Checkliste
+   1. [Frage und Plan](03-arbeitstypen/04a-quantitativ-frage-und-plan.md)
+   2. [Daten finden oder erheben](03-arbeitstypen/04b-quantitativ-daten-finden-und-erheben.md) — inkl. Datenquellen
+   3. [Daten prüfen und aufbereiten](03-arbeitstypen/04c-quantitativ-daten-pruefen.md)
+   4. [Analyse](03-arbeitstypen/04d-quantitativ-analyse.md)
+   5. [Schlussfolgern](03-arbeitstypen/04e-quantitativ-schlussfolgern.md)
+   6. [Zahlen, Tabellen, Abbildungen](03-arbeitstypen/04f-quantitativ-zahlen-tabellen-abbildungen.md)
+   7. [Schreiben und dokumentieren](03-arbeitstypen/04g-quantitativ-schreiben-und-dokumentieren.md)
 5. [Qualitative Arbeiten](03-arbeitstypen/05-qualitative-arbeiten.md)
 
 ### [4 Nachschlagen](04-nachschlagen/README.md)

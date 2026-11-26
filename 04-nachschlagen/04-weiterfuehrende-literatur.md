@@ -35,6 +35,16 @@ Englischsprachig:
 - Small, Mario Luis, und Jessica McCrory Calarco. 2022. *Qualitative Literacy: A Guide to Evaluating Ethnographic and Interview Research*. Oakland: University of California Press.
 - Timmermans, Stefan, und Iddo Tavory. 2012. „Theory Construction in Qualitative Research: From Grounded Theory to Abductive Analysis." *Sociological Theory* 30(3):167–186.
 
+## Zu quantitativen Methoden
+
+- Breznau, Nate, Eike Mark Rinke, Alexander Wuttke u. a. 2022. „Observing Many Researchers Using the Same Data and Hypothesis Reveals a Hidden Universe of Uncertainty." *Proceedings of the National Academy of Sciences* 119(44):e2203150119. https://doi.org/10.1073/pnas.2203150119
+- Çetinkaya-Rundel, Mine, und Johanna Hardin. 2024. *Introduction to Modern Statistics*. 2. Aufl. OpenIntro. Frei verfügbar unter https://openintro.org/book/ims
+- Herndon, Thomas, Michael Ash, und Robert Pollin. 2014. „Does High Public Debt Consistently Stifle Economic Growth? A Critique of Reinhart and Rogoff." *Cambridge Journal of Economics* 38(2):257–279.
+- Llaudet, Elena, und Kosuke Imai. 2023. *Data Analysis for Social Science: A Friendly and Practical Introduction*. Princeton: Princeton University Press.
+- Reinhart, Carmen M., und Kenneth S. Rogoff. 2010. „Growth in a Time of Debt." *American Economic Review* 100(2):573–578.
+- Spiegelhalter, David. 2019. *The Art of Statistics: Learning from Data*. London: Pelican. Deutsch: *Die Kunst der Statistik*. München: Redline, 2020.
+- Spiegelhalter, David. 2024. *The Art of Uncertainty: How to Navigate Chance, Ignorance, Risk and Luck*. London: Pelican.
+
 ## Zu Musterbeispielen im Lernen
 
 - To, Jessica, Ernesto Panadero, und David Carless. 2022. „A Systematic Review of the Educational Uses and Effects of Exemplars." *Assessment & Evaluation in Higher Education* 47(8):1167–1182. https://doi.org/10.1080/02602938.2021.2011134
