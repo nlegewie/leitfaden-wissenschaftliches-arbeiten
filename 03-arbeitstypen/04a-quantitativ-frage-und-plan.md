@@ -2,7 +2,7 @@
 
 *[Quantitative Arbeiten](04-quantitative-arbeiten.md) › Teil 1 von 7*
 
-Diese Seite behandelt, was vor der Analyse kommt:
+Diese Seite behandelt Aspekte und Arbeitsschritte vor der Analyse:
 
 1. eine Frage, die du mit Daten beantworten kannst,
 2. eine klar benannte Zielgröße,
@@ -24,18 +24,18 @@ Diese Seite behandelt, was vor der Analyse kommt:
 Dieselbe Regression kann allen drei Zielen dienen. Das Ziel entscheidet, wie du sie liest und was ein gutes Modell ist. Für eine Vorhersage zählt, wie gut das Modell neue Fälle vorhersagt (Trefferquote oder Vorhersagefehler). Für eine kausale Frage ist die Erklärungskraft (R²) dagegen nebensächlich. Einordnen solltest du sie trotzdem (siehe [Größe, nicht nur Signifikanz](04f-quantitativ-zahlen-tabellen-abbildungen.md#größe-nicht-nur-signifikanz)). Kausale Analysen sind anspruchsvoll und für eine Hausarbeit oder eine BA-Arbeit oft zu ambitioniert. **Eine gute beschreibende Arbeit ist besser als eine schwache kausale.**
 
 > [!IMPORTANT]
-> Bevor du ein Modell rechnest, formuliere die **Zielgröße deiner Analyse** **in Worten, ohne jede Modellnotation**. Die Zielgröße (englisch *estimand*) ist der Vergleich, den du schätzen willst, nicht die abhängige Variable. Sag: über welche Einheiten, in welcher Population, welcher Vergleich, zu welchem Zeitpunkt? Zum Beispiel:
+> Bevor du ein Modell rechnest, formuliere die **Zielgröße deiner Analyse** **in Worten, ohne jede Modellnotation**. Die Zielgröße (englisch *estimand*) ist der Vergleich, den du schätzen willst, nicht die abhängige Variable. Frage dich, über welche Einheiten, in welcher Population, welcher Vergleich, zu welchem Zeitpunkt stattfinden soll. Zum Beispiel:
 >
 > „Der Unterschied im Vertrauen in Institutionen zwischen ostdeutschen Befragten mit und ohne Vereinsmitgliedschaft, im Jahr 2023."
 >
-> Erst danach überlegst du, welches statistische Verfahren diese Größe unter welchen Annahmen schätzen kann. Wenn du diesen Satz nicht formulieren kannst, hast du meist noch keine Forschungsfrage, sondern eine Variablenliste.
+> Erst danach überlegst du, welches statistische Verfahren diese Größe unter welchen Annahmen schätzen kann. Wenn du diesen Satz nicht formulieren kannst, hast du meist noch keine Forschungsfrage, sondern nur ein Thema oder eine Variablenliste.
 
 <details>
 <summary><b>Vertiefung:</b> Warum der Umweg über die Zielgröße lohnt</summary>
 
 <br>
 
-Der Umweg trennt die theoretische Frage von der statistischen Technik. Er macht sichtbar, welche Annahmen zwischen der Größe liegen, die dich eigentlich interessiert, und dem Koeffizienten, den dein Modell ausgibt. Oft zeigt sich dabei, dass ein Regressionskoeffizient gar nicht die Größe schätzt, nach der die Frage fragt. Der Gedanke stammt aus Lundberg, Johnson und Stewart (2021), *What Is Your Estimand?* (siehe [Weiterführende Literatur](../04-nachschlagen/04-weiterfuehrende-literatur.md#zu-forschungsfrage-design-und-analyse)).
+Der Umweg trennt die theoretische Frage von der statistischen Technik. Er macht sichtbar, welche Annahmen zwischen der Größe liegen, die dich eigentlich interessiert, und den Werten, die du mit Hilfe deiner Daten konkret berechnest. Oft zeigt sich dabei, dass ein Regressionskoeffizient gar nicht die Größe schätzt, nach der die Frage fragt. Der Gedanke stammt aus Lundberg, Johnson und Stewart (2021), *What Is Your Estimand?* (siehe [Weiterführende Literatur](../04-nachschlagen/04-weiterfuehrende-literatur.md#zu-forschungsfrage-design-und-analyse)).
 
 </details>
 

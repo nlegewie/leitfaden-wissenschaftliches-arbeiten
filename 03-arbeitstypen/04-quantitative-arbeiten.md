@@ -11,9 +11,9 @@ Viele schwache quantitative Arbeiten springen von der Frage direkt zur Analyse. 
 | Phase | Worauf es vor allem ankommt | Seite |
 |---|---|---|
 | **Frage und Plan** | Die Zielgröße in einem Satz ohne Modellnotation benennen; wissen, ob du beschreibst, vorhersagst oder erklärst; Hypothesen vorab festhalten; von Anfang an im Skript arbeiten. | [1 Frage und Plan](04a-quantitativ-frage-und-plan.md) |
-| **Daten finden oder erheben** | Vorhandene Daten nutzen, Zugang früh klären; bei eigener Erhebung den Zufall auswählen lassen und die Rekrutierung offenlegen. | [2 Daten finden oder erheben](04b-quantitativ-daten-finden-und-erheben.md) |
-| **Daten prüfen und aufbereiten** | Wer ist in den Daten, wer fehlt? Was genau wurde gemessen? Jeden Aufbereitungsschritt mit Fallzahlen dokumentieren. | [3 Daten prüfen und aufbereiten](04c-quantitativ-daten-pruefen.md) |
-| **Analyse** | Erst anschauen, dann modellieren; Verfahren passend zu Frage und Skalenniveau; Kontrollvariablen begründen; p-Werte und Intervalle richtig lesen; viele Tests offenlegen. | [4 Analyse](04d-quantitativ-analyse.md) |
+| **Daten finden oder erheben** | Vorhandene Daten nutzen, Zugang früh klären; bei eigener Erhebung möglichst den Zufall auswählen lassen und die Rekrutierung offenlegen. | [2 Daten finden oder erheben](04b-quantitativ-daten-finden-und-erheben.md) |
+| **Daten prüfen und aufbereiten** | Wer steckt in den Daten, wer fehlt? Was genau wurde gemessen? Jeden Aufbereitungsschritt mit Fallzahlen dokumentieren. | [3 Daten prüfen und aufbereiten](04c-quantitativ-daten-pruefen.md) |
+| **Analyse** | Erst anschauen, dann modellieren; Verfahren passend zu Frage und Skalenniveau; Kontrollvariablen begründen; p-Werte und Intervalle richtig lesen; viele Tests offenlegen. Analysewerkzeuge so simpel wie möglich und so komplex wie nötig. | [4 Analyse](04d-quantitativ-analyse.md) |
 | **Schlussfolgern** | Aussagen an das Design anpassen: keine Kausalsprache für Zusammenhänge, keine Aussagen über Personen aus Gruppendaten; Grenzen konkret und mit Richtung der Verzerrung. | [5 Schlussfolgern](04e-quantitativ-schlussfolgern.md) |
 | **Darstellen** | Größe mit Einheit und Unsicherheit berichten (Prozentpunkte, Ausgangswerte, n); ehrliche Abbildungen. | [6 Zahlen, Tabellen, Abbildungen](04f-quantitativ-zahlen-tabellen-abbildungen.md) |
 | **Schreiben und abgeben** | Methodenteil, der Wiederholung erlaubt; Titel und Schluss nicht stärker als die Ergebnisse; Skript und Codebook abgeben. | [7 Schreiben und dokumentieren](04g-quantitativ-schreiben-und-dokumentieren.md) |
@@ -24,9 +24,8 @@ Die Maßstäbe sind für alle [Formate](../01-anforderungen/01-formate.md) diese
 
 | | Hausarbeit | BA-Arbeit | MA-Arbeit |
 |---|---|---|---|
-| **Frage** | Eine eng gefasste Frage | Eine Frage mit Teilfragen | Frage in einer Forschungsdebatte verortet |
-| **Daten** | Vorhandener Datensatz, oft vorgegeben | Vorhandene Daten, selbst gewählt | Vorhandene oder eigene Daten; Wahl begründet |
-| **Analyse** | Deskription plus ein gut erklärtes Modell oder ein Vergleich | Deskription, Hauptmodell, einfache Robustheitsprüfungen | Mehrere Modelle, Robustheitsprüfungen, Annahmen diskutiert |
+| **Frage** | Eine eng gefasste Frage | Eine eng gefasste Frage mit Teilfragen |Eng gefasste Frage mit Teilfragen, in einer Forschungsdebatte verortet |
+| **Daten** | Vorhandener Datensatz, oft vorgegeben | Eher vorhandene Daten, selbst gewählt | Vorhandene oder eigene Daten; Wahl begründet |
 | **Kausalität** | Zusammenhänge; Alternativerklärungen diskutieren | Zusammenhänge; Confounding diskutieren | Kausales Design möglich, Annahmen ausdrücklich |
 | **Konfirmatorisch oder explorativ** | Benennen, was es ist | Hypothesen bzw. explorative Fragen im Exposé festgehalten | Analyseplan vorab schriftlich; Präregistrierung möglich |
 
@@ -41,7 +40,7 @@ Skript und Codebook gibst du in allen Formaten ab.
 
 **Daten**
 
-- [ ] Ist der Datensatz zitiert (Version, DOI) und sind Population, Stichprobe und Rücklauf beschrieben? Habe ich Gewichte bewusst gewählt und genannt? → [2](04b-quantitativ-daten-finden-und-erheben.md#worauf-du-achten-solltest)
+- [ ] Ist der Datensatz zitiert (Version, DOI) und sind Population, Stichprobe und Rücklauf beschrieben? Habe ich möglicherweise notwendige Gewichte bewusst gewählt und genannt? → [2](04b-quantitativ-daten-finden-und-erheben.md#worauf-du-achten-solltest)
 - [ ] Habe ich geprüft, wer in den Daten fehlt und ob die Fälle nach der abhängigen Variable ausgewählt sind? → [3](04c-quantitativ-daten-pruefen.md#wer-ist-in-den-daten-wer-fehlt)
 - [ ] Sind Wortlaut und Kodierung der zentralen Variablen dokumentiert und Codes als Kategorien deklariert? → [3](04c-quantitativ-daten-pruefen.md#was-genau-wurde-gemessen)
 - [ ] Sind Fallauswahl und fehlende Werte mit n bei jedem Schritt dokumentiert, und habe ich nur Fälle ausgeschlossen, denen Angaben in den verwendeten Variablen fehlen? → [3](04c-quantitativ-daten-pruefen.md#fehlende-werte)
@@ -49,7 +48,7 @@ Skript und Codebook gibst du in allen Formaten ab.
 **Analyse**
 
 - [ ] Passt das Verfahren zum Skalenniveau und zur Frage? → [4](04d-quantitativ-analyse.md#passt-das-verfahren-zu-deinen-daten)
-- [ ] Habe ich die Kontrollvariablen begründet und die Überlappung der verglichenen Gruppen geprüft? → [4](04d-quantitativ-analyse.md#kontrollvariablen-begründen)
+- [ ] Habe ich möglicherweise verwendete Kontrollvariablen begründet und die Überlappung der verglichenen Gruppen geprüft? → [4](04d-quantitativ-analyse.md#kontrollvariablen-begründen)
 - [ ] Sind geclusterte Daten in den Standardfehlern berücksichtigt und gepaarte Daten als Paare analysiert? → [4](04d-quantitativ-analyse.md#sind-die-beobachtungen-unabhängig)
 - [ ] Nenne ich die Zahl der Tests, vergleiche Subgruppen direkt und teste zweiseitig, wenn keine Richtung vorab feststand? → [4](04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan)
 - [ ] Sind Konfidenzintervalle und p-Werte richtig formuliert, und diskutiere ich Fehler jenseits des Zufalls? → [4](04d-quantitativ-analyse.md#unsicherheit-und-inferenz)
@@ -67,7 +66,7 @@ Skript und Codebook gibst du in allen Formaten ab.
 - [ ] Nennt jeder Ergebnissatz Vergleich, Richtung, Größe mit Einheit (Prozent oder Prozentpunkte) und die Art der Aussage? Haben Risiken einen Ausgangswert? → [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#der-vollständige-ergebnissatz)
 - [ ] Hat jeder Prozentwert seine Basis, und sind Kreuztabellen in der richtigen Richtung prozentuiert? → [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#bedingte-anteile-richtig-herum)
 - [ ] Ist jede Tabelle und Abbildung beschriftet, mit Quelle versehen und im Text besprochen? Stehen Kategorien in einer sinnvollen Reihenfolge? → [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#tabellen)
-- [ ] Behaupten Titel und Zusammenfassung nicht mehr als die Ergebnisse? Keine falsche Genauigkeit, keine Wahrscheinlichkeitswörter ohne Zahl? → [7](04g-quantitativ-schreiben-und-dokumentieren.md#titel-zusammenfassung-und-schluss)
+- [ ] Behaupten Titel und Zusammenfassung nicht mehr, als die Ergebnisse einlösen können? Keine falsche Genauigkeit, keine Wahrscheinlichkeitswörter ohne Zahl? → [7](04g-quantitativ-schreiben-und-dokumentieren.md#titel-zusammenfassung-und-schluss)
 - [ ] Läuft das Skript von Anfang bis Ende durch und erzeugt jede Zahl (mit Startwert, wo etwas zufällig ist)? Liegen Codebook und Versionsangaben bei? → [7](04g-quantitativ-schreiben-und-dokumentieren.md#dokumentation)
 
 **Zum Schluss** lies deine Arbeit, als hätte sie jemand anderes geschrieben: Wie vertrauenswürdig sind die Zahlen? Wie vertrauenswürdig ist die Quelle? Wie vertrauenswürdig ist die Interpretation?
@@ -79,7 +78,7 @@ Skript und Codebook gibst du in allen Formaten ab.
 
 <br>
 
-Kapitelnummern statt Seitenzahlen, weil sich diese zwischen Ausgaben unterscheiden. Vollständige Angaben unter [Weiterführende Literatur](../04-nachschlagen/04-weiterfuehrende-literatur.md#zu-quantitativen-methoden).
+Ich gebe hier Kapitelnummern statt Seitenzahlen an, weil sich Seitenzahlen zwischen Ausgaben gerne mal unterscheiden. Vollständige Angaben unter [Weiterführende Literatur](../04-nachschlagen/04-weiterfuehrende-literatur.md#zu-quantitativen-methoden).
 
 **Spiegelhalter, *The Art of Statistics* (2019); deutsch *Die Kunst der Statistik* (2020).** Gut lesbare Einführung in statistisches Denken, mit vielen Beispielen. Die Kapitelnummern sind in beiden Ausgaben gleich.
 
