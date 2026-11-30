@@ -29,6 +29,21 @@ Für eine quantitative Arbeit musst du in aller Regel **keine eigenen Daten erhe
 | **Manifesto Project** | Inhaltsanalysen von Wahlprogrammen |
 | **ParlGov** | Parteien, Wahlen und Regierungen in Demokratien |
 | **Weltbank, OECD, Eurostat, Destatis** | Amtliche Statistik zu Wirtschaft, Bevölkerung, Sozialem |
+| **[Opportunity Atlas](https://opportunityinsights.org)** | Daten zu sozialer Mobilität in den USA |
+
+**Digital Trace Daten**
+
+| Quelle | Was sie bietet |
+|---|---|
+| **[Google Trends](https://trends.google.com/trends/)** | Zeigt, wie häufig Menschen im Zeitverlauf und nach Region nach einem Begriff gesucht haben. |
+| **[Google n gram](https://books.google.com/ngrams/)** | Zeigt, wie häufig Wörter und Wortfolgen in den Millionen Büchern vorkommen, die Google digitalisiert hat (etwa ab 1500 bis heute). |
+| **[Wikipedia Pageviews](pageviews.wmcloud.org)**  | Zählt, wie oft Leser*innen einen Wikipedia-Artikel aufgerufen haben, täglich und pro Sprachversion. |
+| **[Wikipedia-Bearbeitungshistorien](xtools.wmcloud.org)** | Zeigt, wer einen Artikel wann und wie stark bearbeitet hat. Damit lassen sich Konflikte um Wissen und umstrittene Themen untersuchen. |
+| **[GDELT Project](gdeltproject.org)** | Beobachtet Nachrichtenmedien weltweit und codiert Ereignisse, Themen und Tonalität. |
+| **[Media Cloud](mediacloud.org)** | Ein durchsuchbares Archiv von Online-Nachrichten, das zeigt, wie Medien über ein Thema im Zeitverlauf berichten. |
+| **[Common Crawl](commoncrawl.org)** | Ein freies Archiv mit Milliarden von Webseiten, das seit 2008 regelmäßig wächst. Eignet sich für Textanalysen des Webs in großem Maßstab, setzt aber gute Programmierkenntnisse voraus. |
+| **[Bluesky API](docs.bsky.app)** | Bietet freien Zugang zu öffentlichen Posts auf Bluesky. |
+| **[YouTube Data API](developers.google.com/youtube/v3)** | BLiefert Metadaten, Aufrufzahlen und Kommentare zu öffentlichen Videos. Die Nutzung ist innerhalb eines Tageskontingents kostenlos. |
 
 **Wie du weitere Datensätze findest**
 
@@ -48,11 +63,12 @@ Für eine quantitative Arbeit musst du in aller Regel **keine eigenen Daten erhe
 
 ## Eigene Daten erheben
 
-Vielleicht erhebst du doch selbst, etwa mit einer Online-Umfrage im erweiterten Freundeskreis, über E-Mail-Verteiler oder über Social Media. Dann hast du meist eine **Gelegenheitsstichprobe**. Sie kann nützlich sein, trägt aber keine Aussagen über eine ganze Bevölkerung. Keine statistische Methode kann das nachträglich vollständig reparieren. Lies vorher [Forschungsethik und Datenschutz](03-forschungsethik-und-datenschutz.md).
+Vielleicht erhebst du doch selbst, etwa mit einer Online-Umfrage im erweiterten Freundeskreis, über E-Mail-Verteiler oder über Social Media. Dann hast du meist eine **Gelegenheitsstichprobe**. Sie kann nützlich sein, lässt aber keine Aussagen über eine ganze Bevölkerung zu. Keine statistische Methode kann das nachträglich vollständig reparieren. 
 
-- **Lass den Zufall auswählen, nicht dich.** Wenn du selbst eine Stichprobe ziehst (welche Kurse, welche Straßen, welche Befragten), entscheide per Zufallsmechanismus. Menschen wählen schlecht zufällig aus: Sie greifen zu Fällen, die leicht erreichbar sind oder typisch wirken.
+- Wenn du eigene Daten erheben möchtest, **lies vorher [Forschungsethik und Datenschutz](03-forschungsethik-und-datenschutz.md).**
+- **Lass den Zufall auswählen, nicht dich.** Wenn du selbst eine Stichprobe ziehst (welche Kurse, welche Straßen, welche Befragten), entscheide soweit es geht per Zufallsmechanismus. Menschen wählen schlecht zufällig aus: Sie greifen zu Fällen, die leicht erreichbar sind oder typisch wirken.
 - **Lege die Rekrutierung offen.** Beschreibe genau, wie du die Teilnehmenden gewonnen hast, über welche Kanäle, wann, wie viele du angesprochen hast und wie viele geantwortet haben.
-- **Gruppenunterschiede können durch die Rekrutierung entstehen.** Ein Beispiel: Die Männer stammen vor allem aus einem Sportverein, die Frauen aus einer Psychologie-Vorlesung. Dann ist ein „Geschlechterunterschied" vielleicht nur ein Unterschied zwischen diesen beiden Orten.
+- **Gruppenunterschiede können durch die Rekrutierung entstehen.** Ein Beispiel: Die Männer stammen vor allem aus einem Verein für soziales Engagement, die Frauen aus einer Psychologie-Vorlesung. Dann ist ein „Geschlechterunterschied" vielleicht nur ein Unterschied zwischen diesen beiden Orten/Kontexten.
 
 Wie du abschätzt, wie verzerrt deine Stichprobe ist, steht auf der nächsten Seite unter [Verzerrung einer Gelegenheitsstichprobe abschätzen](04c-quantitativ-daten-pruefen.md#verzerrung-einer-gelegenheitsstichprobe-abschätzen). Wie du Tests mit solchen Daten deutest, steht unter [Woher kommt der Zufall?](04d-quantitativ-analyse.md#woher-kommt-der-zufall).
 
