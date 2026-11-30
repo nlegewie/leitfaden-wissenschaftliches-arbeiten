@@ -1,12 +1,12 @@
 # Quantitative Arbeiten
 
-Diese Seiten richten sich an alle, die in einer Hausarbeit, Ausarbeitung, BA- oder MA-Arbeit mit quantitativen Daten arbeiten. Sie folgen dem Forschungsprozess: von der Frage und dem Plan über das Finden, Prüfen und Analysieren der Daten bis zum Schlussfolgern und Darstellen. Die allgemeinen Hinweise zu [empirischen Arbeiten](02-empirische-arbeiten.md) gelten ebenfalls.
+Diese Tips für quantitative Arbeiten richten sich an alle, die in einer Hausarbeit, Ausarbeitung, BA- oder MA-Arbeit mit quantitativen Daten arbeiten. Sie folgen dem Forschungsprozess: von der Frage und dem Plan über das Finden, Prüfen und Analysieren der Daten bis zum Schlussfolgern und Darstellen. Die allgemeinen Hinweise zu [empirischen Arbeiten](02-empirische-arbeiten.md) gelten ebenfalls. Ihr müsst nicht jeden einzelnen Punkt umsetzen, und viele Punkte beziehen sich auf bestimmte Szenarien oder Werkzeuge. Aber es lohnt sich, die Seiten zumindest einmal aufmerksam zu lesen, speziell wenn ihr eine BA- oder MA-Arbeit schreibt, damit ihr typische Fehler vermeidet, die sonst die Note drücken können.
 
 Aufklappbare Abschnitte mit **Vertiefung** gehen über das hinaus, was eine Hausarbeit braucht; die mit „vor allem für MA-Arbeiten" markierten richten sich an Abschlussarbeiten mit höherem methodischen Anspruch.
 
 ## Der Forschungsprozess
 
-Die meisten schwachen quantitativen Arbeiten springen von der Frage direkt zur Analyse. Die Schritte dazwischen entscheiden aber, was die Analyse überhaupt zeigen kann. Die Seiten folgen deshalb dem Kreislauf, den Spiegelhalter (2019) PPDAC nennt: Problem, Plan, Daten, Analyse, Schlussfolgerung (*Conclusion*), ergänzt um das Darstellen und Abgeben.
+Ein wichiges Problem vieler schwacher quantitativer Arbeiten ist, dass sie von der Frage direkt zur Analyse  springen. Die Schritte dazwischen entscheiden aber, was die Analyse überhaupt zeigen kann. Die folgenden Seiten folgen deshalb einem Kreislauf, den Spiegelhalter (2019) PPDAC nennt: Problem, Plan, Daten, Analyse, Schlussfolgerung (*Conclusion*), ergänzt um das Darstellen und Abgeben.
 
 | Phase | Worauf es vor allem ankommt | Seite |
 |---|---|---|
