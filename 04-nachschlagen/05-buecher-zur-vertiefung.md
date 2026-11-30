@@ -1,20 +1,20 @@
 # Bücher zur Vertiefung
 
-Diese Liste sammelt Standardwerke zu den Methoden der Sozialforschung, mit Schwerpunkt Soziologie. Sie ist **keine Pflichtlektüre**, sondern ein Nachschlagewerk: Wenn du für deine Arbeit ein bestimmtes Verfahren brauchst, findest du hier, womit man anfängt und wo man weiterliest. Zu jedem Abschnitt steht deshalb ein Hinweis, welcher Titel sich **zum Einstieg** eignet.
+Diese Liste sammelt Standardwerke zu den Methoden der Sozialforschung, mit Schwerpunkt Soziologie. Sie ist **keine Pflichtlektüre**, sondern ein Nachschlagewerk: Wenn du für deine Arbeit ein bestimmtes Verfahren brauchst, findest du hier, womit du anfängst und wo du weiterliest. Zu jedem Abschnitt steht deshalb ein Hinweis, welcher Titel sich **zum Einstieg** eignet.
 
 Die Liste deckt verschiedene Forschungstraditionen ab. Die Titel widersprechen sich teilweise, und das ist gewollt: Sozialforschung kennt nicht *den einen* richtigen Weg.
 
 **Zum Lesen der Tabellen:**
 
-- Bei Lehrbüchern ist das Jahr der **neuesten mir bekannten Auflage** angegeben. Ältere Auflagen sind in aller Regel genauso brauchbar; prüfe im Katalog, was deine Bibliothek hat.
-- Bei **Klassikern** steht das Jahr der Erstausgabe, bei Übersetzungen ist die deutsche Ausgabe genannt, wo es eine gängige gibt.
-- Innerhalb jedes Abschnitts sind die Titel chronologisch geordnet.
+- Bei Lehrbüchern ist das Jahr der **neuesten mir bekannten Auflage** angegeben. Ältere Auflagen sind in aller Regel genauso brauchbar. Prüfe im Katalog, was deine Bibliothek hat.
+- Bei **Klassikern** steht das Jahr der Erstausgabe. Bei Übersetzungen nenne ich die deutsche Ausgabe, wo es eine gängige gibt.
+- Innerhalb jedes Abschnitts stehen die Titel in chronologischer Reihenfolge.
 
-Die Titel, die in diesem Leitfaden zitiert werden (z. B. Small und Calarco zu qualitativer Forschung, Seawright und Gerring zur Fallauswahl), stehen unter [Weiterführende Literatur](04-weiterfuehrende-literatur.md).
+Die Titel, die dieser Leitfaden zitiert (z. B. Small und Calarco zu qualitativer Forschung, Seawright und Gerring zur Fallauswahl), stehen unter [Weiterführende Literatur](04-weiterfuehrende-literatur.md).
 
 ## Forschungslogik und Klassiker
 
-Wie Soziologie zu Erkenntnis kommt, und was die verschiedenen Traditionen darunter verstehen. **Zum Einstieg:** Becker (1998) und Abbott (2004) — beide schreiben über das Handwerk des Forschens quer zu allen Methoden.
+Wie Soziologie zu Erkenntnis kommt, und was die verschiedenen Traditionen darunter verstehen. **Zum Einstieg:** Becker (1998) und Abbott (2004). Beide schreiben über das Handwerk des Forschens quer zu allen Methoden.
 
 | Autor:innen | Jahr | Titel |
 |---|---|---|
@@ -32,7 +32,7 @@ Wie Soziologie zu Erkenntnis kommt, und was die verschiedenen Traditionen darunt
 
 ## Lehrbücher zur empirischen Sozialforschung
 
-Gesamtdarstellungen, die alle Schritte einer empirischen Untersuchung behandeln — mit Schwerpunkt auf standardisierten Verfahren. **Zum Einstieg:** Diekmann (2007).
+Gesamtdarstellungen, die alle Schritte einer empirischen Untersuchung behandeln, mit Schwerpunkt auf standardisierten Verfahren. **Zum Einstieg:** Diekmann (2007).
 
 | Autor:innen | Jahr | Titel |
 |---|---|---|
@@ -102,7 +102,7 @@ Gesamtdarstellungen, die alle Schritte einer empirischen Untersuchung behandeln 
 
 ## Vergleichende und fallorientierte Forschung
 
-Verfahren, die wenige Fälle systematisch vergleichen oder einzelne Fälle tiefgehend analysieren — zentral für die politische Soziologie. Sie lassen sich weder eindeutig „quantitativ" noch „qualitativ" zuordnen. **Zum Einstieg:** Goertz und Mahoney (2012), die erklären, worin sich die beiden Forschungskulturen unterscheiden.
+Verfahren, die wenige Fälle systematisch vergleichen oder einzelne Fälle tiefgehend analysieren. Sie sind zentral für die politische Soziologie und lassen sich weder eindeutig „quantitativ" noch „qualitativ" zuordnen. **Zum Einstieg:** Goertz und Mahoney (2012), die erklären, worin sich die beiden Forschungskulturen unterscheiden.
 
 | Autor:innen | Jahr | Titel |
 |---|---|---|
@@ -171,7 +171,7 @@ Verfahren, die wenige Fälle systematisch vergleichen oder einzelne Fälle tiefg
 
 ### Rekonstruktive und interpretative Verfahren
 
-Verfahren, die vor allem in der deutschsprachigen Soziologie entwickelt wurden: Dokumentarische Methode, Objektive Hermeneutik, Biografie- und Narrationsanalyse, Diskursanalyse — dazu die Analyse von Bildern. **Zum Einstieg:** Bohnsack (2021) für einen Überblick über mehrere dieser Verfahren.
+Verfahren, die vor allem in der deutschsprachigen Soziologie entwickelt wurden: Dokumentarische Methode, Objektive Hermeneutik, Biografie- und Narrationsanalyse, Diskursanalyse und die Analyse von Bildern. **Zum Einstieg:** Bohnsack (2021) für einen Überblick über mehrere dieser Verfahren.
 
 | Autor:innen | Jahr | Titel |
 |---|---|---|
@@ -193,7 +193,7 @@ Verfahren, die vor allem in der deutschsprachigen Soziologie entwickelt wurden: 
 
 ## Feministische und postkoloniale Methodologien
 
-Diese Werke fragen, wessen Perspektive in der Forschung zählt, wer forscht und wer beforscht wird — Fragen, die für alle Methoden relevant sind.
+Diese Werke fragen, wessen Perspektive in der Forschung zählt, wer forscht und wer beforscht wird. Diese Fragen betreffen alle Methoden.
 
 | Autor:innen | Jahr | Titel |
 |---|---|---|

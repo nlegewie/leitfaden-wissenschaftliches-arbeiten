@@ -1,17 +1,17 @@
 # Wissenschaftliche Integrität und KI
 
 > [!CAUTION]
-> Plagiat, das Erfinden von Daten und der nicht offengelegte bzw. unzulässige Einsatz von KI sind keine Frage von Punktabzügen, sondern **Verstöße gegen die Prüfungsordnung**. Sie werden gesondert behandelt und können bis zur Exmatrikulation führen.
+> Plagiat, das Erfinden von Daten und der nicht offengelegte bzw. unzulässige Einsatz von KI sind keine Frage von Punktabzügen, sondern **Verstöße gegen die Prüfungsordnung**. Für sie gelten eigene Verfahren, und sie können bis zur Exmatrikulation führen.
 
 Auf dieser Seite stehen die **verbindlichen Regeln**. Wie du KI-Werkzeuge so nutzt, dass du dabei lernst, steht unter [KI im Arbeitsprozess](../02-arbeitsprozess/06-ki-im-arbeitsprozess.md).
 
 ## Regelung zum Einsatz von KI-Werkzeugen
 
-Maßgeblich ist die Prüfungsordnung deiner Einrichtung; die folgende Regelung gilt ergänzend für meine Lehrveranstaltungen und von mir betreute Abschlussarbeiten.
+Maßgeblich ist die Prüfungsordnung deiner Einrichtung. Die folgende Regelung gilt ergänzend für meine Lehrveranstaltungen und von mir betreute Abschlussarbeiten.
 
 ### Der Grundsatz
 
-Die Arbeit muss **dein eigenes Denken** abbilden. Die Prüfungsleistung besteht in den intellektuellen Entscheidungen  hinsichtlich Frage, Auswahl, Analyse, Argument und Urteil. Werkzeuge, die dir Formulierungsarbeit abnehmen oder dir Feedback zu deinen Entscheidungen geben, sind etwas anderes als Werkzeuge, die dir diese Entscheidungen abnehmen.
+Die Arbeit muss **dein eigenes Denken** abbilden. Die Prüfungsleistung besteht in den intellektuellen Entscheidungen hinsichtlich Frage, Auswahl, Analyse, Argument und Urteil. Werkzeuge, die dir Formulierungsarbeit abnehmen oder dir Feedback zu deinen Entscheidungen geben, sind etwas anderes als Werkzeuge, die dir diese Entscheidungen abnehmen.
 
 Daraus folgt eine einfache Regel für den Ablauf: **Erst denkst und schreibst du selbst, dann holst du dir Rückmeldung.** Mindestens der erste Entwurf und die Endfassung stammen immer von dir.
 
@@ -38,11 +38,11 @@ Daraus folgt eine einfache Regel für den Ablauf: **Erst denkst und schreibst du
 
 ### Nicht empfehlenswert
 
-Texte, die du für deine Arbeit liest, von einer KI zusammenfassen zu lassen. Das ist nicht in jedem Fall ein Verstoß, aber es nimmt dir genau die Arbeit ab, bei der du einen Text verstehst, und du kannst nicht prüfen, ob die Zusammenfassung stimmt. Besser ist, wenn du selbst zusammenfassen und dir dann Rückmeldung geben lässt.
+Texte, die du für deine Arbeit liest, von einer KI zusammenfassen zu lassen. Das ist nicht in jedem Fall ein Verstoß. Aber es nimmt dir genau die Arbeit ab, bei der du einen Text verstehst. Und du kannst nicht prüfen, ob die Zusammenfassung stimmt. Fasse lieber selbst zusammen und lass dir dann Rückmeldung geben.
 
 ### Datenschutz
 
-Ganz wichtig: Lade **keine Interviewaufnahmen, Transkripte oder andere personenbezogenen Forschungsdaten** in KI-Dienste hoch, sofern die Befragten nicht ausdrücklich per Einwilligungsformular dem zugestimmt haben. Alles andere wäre ein grober Verstoß gegen Datenschutz und Forschungsethik (siehe [Forschungsethik und Datenschutz](../03-arbeitstypen/03-forschungsethik-und-datenschutz.md#ki-werkzeuge-und-forschungsdaten)).
+Ganz wichtig: Lade **keine Interviewaufnahmen, Transkripte oder andere personenbezogene Forschungsdaten** in KI-Dienste hoch, es sei denn, die Befragten haben dem ausdrücklich im Einwilligungsformular zugestimmt. Alles andere wäre ein grober Verstoß gegen Datenschutz und Forschungsethik (siehe [Forschungsethik und Datenschutz](../03-arbeitstypen/03-forschungsethik-und-datenschutz.md#ki-werkzeuge-und-forschungsdaten)).
 
 ### Offenlegung
 

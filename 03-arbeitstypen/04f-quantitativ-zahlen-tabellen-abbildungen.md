@@ -8,7 +8,7 @@ Diese Seite behandelt, wie du Ergebnisse so berichtest, dass Leser:innen sie ric
 
 **Berichte, wie groß ein Ergebnis ist, nicht nur, ob es signifikant ist.** Gib die Schätzung in den ursprünglichen Einheiten an (Euro, Jahre, Prozentpunkte) und sag, ob der Unterschied inhaltlich ins Gewicht fällt. Bei sehr großen Stichproben werden auch winzige, unwichtige Unterschiede signifikant.
 
-**Ein niedriges R² ist bei Individualdaten normal.** Der größte Teil der Unterschiede zwischen Menschen lässt sich durch keinen gemessenen Faktor erklären. Ein niedriges R² macht einen Zusammenhang nicht unwichtig, und ein hohes R² macht ihn nicht kausal. Die Erklärungskraft zu reflektieren (siehe [Aussagen im Rahmen der Evidenz](../01-anforderungen/05-analyse-und-evidenz.md#aussagen-im-rahmen-der-evidenz)) heißt also: R² einordnen, nicht maximieren.
+**Ein niedriges R² ist bei Individualdaten normal.** Den größten Teil der Unterschiede zwischen Menschen erklärt kein gemessener Faktor. Ein niedriges R² macht einen Zusammenhang nicht unwichtig, und ein hohes R² macht ihn nicht kausal. Die Erklärungskraft zu reflektieren (siehe [Aussagen im Rahmen der Evidenz](../01-anforderungen/05-analyse-und-evidenz.md#aussagen-im-rahmen-der-evidenz)) heißt also: R² einordnen, nicht maximieren.
 
 ## Der vollständige Ergebnissatz
 
@@ -45,7 +45,7 @@ Die Regeln für logarithmierte Variablen setzen den natürlichen Logarithmus vor
 
 **Berichte Risiken und Anteile absolut und relativ.** „20 % höheres Risiko" kann einen Anstieg von 5 auf 6 Fälle von 100 bedeuten. Nenne immer den Ausgangswert.
 
-- **Odds Ratios aus logistischen Regressionen sind keine relativen Risiken.** Sie übertreiben den Unterschied, wenn das Ergebnis häufig ist. Übersetze sie in vorhergesagte Wahrscheinlichkeiten oder Prozentpunktdifferenzen (durchschnittliche Marginaleffekte). Odds Ratios aus Modellen mit unterschiedlichen Kontrollvariablen sind zudem nicht direkt vergleichbar, selbst wenn die Kontrollen nicht mit der erklärenden Variable zusammenhängen; durchschnittliche Marginaleffekte sind es weitgehend.
+- **Odds Ratios aus logistischen Regressionen sind keine relativen Risiken.** Sie übertreiben den Unterschied, wenn das Ergebnis häufig ist. Übersetze sie in vorhergesagte Wahrscheinlichkeiten oder Prozentpunktdifferenzen (durchschnittliche Marginaleffekte). Odds Ratios aus Modellen mit unterschiedlichen Kontrollvariablen kannst du zudem nicht direkt vergleichen, selbst wenn die Kontrollen nicht mit der erklärenden Variable zusammenhängen. Durchschnittliche Marginaleffekte kannst du dagegen weitgehend vergleichen.
 - **Relative Maße haben ihren Platz,** wenn sich der Ausgangswert zwischen Gruppen, Orten oder Zeiträumen unterscheidet, etwa bei der Wirksamkeit eines Impfstoffs. Berichte beides und lass die Leser:innen den Ausgangswert sehen.
 
 ## Worauf sich eine Zahl bezieht
@@ -57,7 +57,7 @@ Die Regeln für logarithmierte Variablen setzen den natürlichen Logarithmus vor
 
 ## Bedingte Anteile richtig herum
 
-**Der Anteil von X unter Y ist nicht der Anteil von Y unter X.** Wenn 90 % aller Beschäftigten Vollzeit arbeiten, können auch die meisten Unzufriedenen Vollzeitbeschäftigte sein, selbst wenn Teilzeitkräfte deutlich häufiger unzufrieden sind (etwa 30 % gegenüber 10 %: Dann sind 9 von 12 Unzufriedenen Vollzeitkräfte). Dasselbe Muster zeigte sich 2021 in Großbritannien, als zeitweise die Mehrheit der Covid-Todesfälle auf Geimpfte entfiel, weil fast alle Älteren geimpft waren, obwohl die Impfung das Sterberisiko stark senkte (Spiegelhalter 2024, Kap. 7).
+**Der Anteil von X unter Y ist nicht der Anteil von Y unter X.** Ein Beispiel: 90 % aller Beschäftigten arbeiten Vollzeit. Teilzeitkräfte sind deutlich häufiger unzufrieden (30 % gegenüber 10 %). Trotzdem sind die meisten Unzufriedenen Vollzeitkräfte, nämlich 9 von 12. Dasselbe Muster zeigte sich 2021 in Großbritannien. Zeitweise entfiel die Mehrheit der Covid-Todesfälle auf Geimpfte, obwohl die Impfung das Sterberisiko stark senkte. Der Grund: Fast alle Älteren waren geimpft (Spiegelhalter 2024, Kap. 7).
 
 **Entscheide in einer Kreuztabelle, innerhalb welcher Variable du prozentuierst.** Meist ist das die erklärende Variable, sodass jede verglichene Gruppe 100 % ergibt. Vermerke das in der Tabelle und formuliere den Satz entsprechend („Unter Frauen sind es 40 % …").
 
@@ -65,17 +65,17 @@ Die Regeln für logarithmierte Variablen setzen den natürlichen Logarithmus vor
 
 - **Gib zu jeder Analyse die Unsicherheit an** (Standardfehler oder Konfidenzintervall) **und die Fallzahl n.**
 - **Nenne exakte p-Werte** statt nur Sternchen oder „p < 0,05".
-- **Schreib „statistisch signifikant" aus.** Im Alltagsdeutsch heißt *signifikant* auch „bedeutsam". Alternativ kannst du sagen, ein Ergebnis sei von null unterscheidbar; Çetinkaya-Rundel und Hardin sprechen deshalb von *statistically discernible*.
-- **Berichte alle Tests, die du für deine Hypothesen gerechnet hast,** auch die, die sie nicht bestätigt haben, und sag, wie viele Tests es insgesamt waren (siehe [Viele Tests](04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan)).
+- **Schreib „statistisch signifikant" aus.** Im Alltagsdeutsch heißt *signifikant* auch „bedeutsam". Alternativ kannst du sagen, ein Ergebnis sei von null unterscheidbar. Çetinkaya-Rundel und Hardin sprechen deshalb von *statistically discernible*.
+- **Berichte alle Tests, die du für deine Hypothesen gerechnet hast,** auch die, die sie nicht bestätigt haben. Sag, wie viele Tests es insgesamt waren (siehe [Viele Tests](04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan)).
 
 ## Tabellen
 
 **Mach Tabellen lesbar:**
 
-- klare Variablenbezeichnungen (nicht `v231_rec`) und Einheiten;
-- die Referenzkategorie kategorialer Variablen;
-- n;
-- eine Anmerkung, was die Zahlen sind (Koeffizienten, Standardfehler in Klammern, Konfidenzintervalle …);
+- klare Variablenbezeichnungen (nicht `v231_rec`) und Einheiten
+- die Referenzkategorie kategorialer Variablen
+- n
+- eine Anmerkung, was die Zahlen sind (Koeffizienten, Standardfehler in Klammern, Konfidenzintervalle …)
 - nichts, was niemand braucht. Ausführliche Ausgaben gehören in den [Anhang](../01-anforderungen/08-formales.md#anhang).
 
 Ordne Kategorien nach ihrer Bedeutung: Antworten auf einer Skala (stimme zu … stimme nicht zu) in der Reihenfolge der Skala, andere Kategorien nach Größe, nie alphabetisch, nur weil die Software es so macht. Das gilt auch für Abbildungen.
@@ -86,13 +86,13 @@ Ordne Kategorien nach ihrer Bedeutung: Antworten auf einer Skala (stimme zu … 
 
 **Zeig die Daten und ihre Streuung, nicht nur Mittelwerte.** Punktdiagramme, Histogramme und Boxplots mit Punkten sind informativer als bloße Balken mit Mittelwerten.
 
-- Vergleichst du Verteilungen sehr unterschiedlich großer Gruppen, zeig Anteile (Prozent oder Dichte), keine Häufigkeiten; sonst dominiert die größere Gruppe das Bild.
+- Vergleichst du Verteilungen sehr unterschiedlich großer Gruppen, zeig Anteile (Prozent oder Dichte), keine Häufigkeiten. Sonst dominiert die größere Gruppe das Bild.
 - Bei vielen Fällen oder wenigen verschiedenen Werten überlagern sich Punkte: Verwende Transparenz oder leichtes zufälliges Versetzen (*Jitter*).
 - Balken statt Tortendiagramme, und nie 3D-Effekte.
 
-**Verwende ehrliche Skalen.** Balken beginnen bei null; keine zwei y-Achsen; logarithmische Skalen nur, wenn Verhältnisse zählen, und dann als solche beschriftet. Liegen alle Werte in einem engen Bereich (etwa 86–99 %), verbergen Balken ab null die Unterschiede und abgeschnittene Balken übertreiben sie. Nimm dann ein Punktdiagramm mit passender Achse.
+**Verwende ehrliche Skalen.** Balken beginnen bei null. Verwende keine zwei y-Achsen. Logarithmische Skalen nimmst du nur, wenn Verhältnisse zählen, und beschriftest sie dann als solche. Liegen alle Werte in einem engen Bereich (etwa 86–99 %), verbergen Balken ab null die Unterschiede, und abgeschnittene Balken übertreiben sie. Nimm dann ein Punktdiagramm mit passender Achse.
 
-**Beschrifte direkt, nenne Quelle und Stichprobe, zeig die Unsicherheit** (Fehlerbalken, Bänder) und sag, was die Balken bedeuten (Standardfehler oder 95-%-Konfidenzintervall). Fehlerbalken suggerieren eine scharfe Grenze, als wäre jeder Wert innerhalb gleich plausibel und jeder außerhalb unmöglich; schattierte Bänder oder Darstellungen der ganzen Verteilung vermeiden diesen Eindruck.
+**Beschrifte direkt, nenne Quelle und Stichprobe, zeig die Unsicherheit** (Fehlerbalken, Bänder) und sag, was die Balken bedeuten (Standardfehler oder 95-%-Konfidenzintervall). Fehlerbalken suggerieren eine scharfe Grenze, als wäre jeder Wert innerhalb gleich plausibel und jeder außerhalb unmöglich. Schattierte Bänder oder Darstellungen der ganzen Verteilung vermeiden diesen Eindruck.
 
 **Setze Farbe mit Absicht ein,** lesbar für Menschen mit Farbsehschwäche und im Schwarz-Weiß-Druck. Für geordnete Kategorien nimm eine Farbe von hell nach dunkel statt unzusammenhängender Farben. Schrift muss lesbar sein.
 

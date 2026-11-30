@@ -1,12 +1,12 @@
 # Quantitative Arbeiten
 
-Diese Tips für quantitative Arbeiten richten sich an alle, die in einer Hausarbeit, Ausarbeitung, BA- oder MA-Arbeit mit quantitativen Daten arbeiten. Sie folgen dem Forschungsprozess: von der Frage und dem Plan über das Finden, Prüfen und Analysieren der Daten bis zum Schlussfolgern und Darstellen. Die allgemeinen Hinweise zu [empirischen Arbeiten](02-empirische-arbeiten.md) gelten ebenfalls. Ihr müsst nicht jeden einzelnen Punkt umsetzen, und viele Punkte beziehen sich auf bestimmte Szenarien oder Werkzeuge. Aber es lohnt sich, die Seiten zumindest einmal aufmerksam zu lesen, speziell wenn ihr eine BA- oder MA-Arbeit schreibt, damit ihr typische Fehler vermeidet, die sonst die Note drücken können.
+Diese Tipps richten sich an alle, die in einer Ausarbeitung, Hausarbeit, BA- oder MA-Arbeit mit quantitativen Daten arbeiten. Sie folgen dem Forschungsprozess: von der Frage und dem Plan über das Finden, Prüfen und Analysieren der Daten bis zum Schlussfolgern und Darstellen. Die allgemeinen Hinweise zu [empirischen Arbeiten](02-empirische-arbeiten.md) gelten ebenfalls. Du musst nicht jeden einzelnen Punkt umsetzen, und viele Punkte betreffen nur bestimmte Szenarien oder Werkzeuge. Lies die Seiten aber zumindest einmal aufmerksam, vor allem wenn du eine BA- oder MA-Arbeit schreibst. So vermeidest du typische Fehler, die sonst die Note drücken.
 
-Aufklappbare Abschnitte mit **Vertiefung** gehen über das hinaus, was eine Hausarbeit braucht; die mit „vor allem für MA-Arbeiten" markierten richten sich an Abschlussarbeiten mit höherem methodischen Anspruch.
+Aufklappbare Abschnitte mit **Vertiefung** gehen über das hinaus, was eine Hausarbeit braucht. Die mit „vor allem für MA-Arbeiten" markierten richten sich an Abschlussarbeiten mit höherem methodischen Anspruch.
 
 ## Der Forschungsprozess
 
-Ein wichiges Problem vieler schwacher quantitativer Arbeiten ist, dass sie von der Frage direkt zur Analyse  springen. Die Schritte dazwischen entscheiden aber, was die Analyse überhaupt zeigen kann. Die folgenden Seiten folgen deshalb einem Kreislauf, den Spiegelhalter (2019) PPDAC nennt: Problem, Plan, Daten, Analyse, Schlussfolgerung (*Conclusion*), ergänzt um das Darstellen und Abgeben.
+Viele schwache quantitative Arbeiten springen von der Frage direkt zur Analyse. Die Schritte dazwischen entscheiden aber, was die Analyse überhaupt zeigen kann. Die folgenden Seiten folgen deshalb einem Kreislauf, den Spiegelhalter (2019) PPDAC nennt: Problem, Plan, Daten, Analyse, Schlussfolgerung (*Conclusion*), ergänzt um das Darstellen und Abgeben.
 
 | Phase | Worauf es vor allem ankommt | Seite |
 |---|---|---|
@@ -20,7 +20,7 @@ Ein wichiges Problem vieler schwacher quantitativer Arbeiten ist, dass sie von d
 
 ## Was je nach Format erwartet wird
 
-Die Maßstäbe sind für alle [Formate](../01-anforderungen/01-formate.md) dieselben; was sich unterscheidet, ist der Anspruch. Für eine Ausarbeitung gilt die Spalte Hausarbeit. Die Tabelle dient der Orientierung; wie bewertet wird, steht unter [Wie bewertet wird](../01-anforderungen/09-bewertung.md).
+Die Maßstäbe sind für alle [Formate](../01-anforderungen/01-formate.md) dieselben. Was sich unterscheidet, ist der Anspruch. Für eine Ausarbeitung gilt die Spalte Hausarbeit. Die Tabelle dient der Orientierung. Wie ich bewerte, steht unter [Wie bewertet wird](../01-anforderungen/09-bewertung.md).
 
 | | Hausarbeit | BA-Arbeit | MA-Arbeit |
 |---|---|---|---|
@@ -98,7 +98,7 @@ Kapitelnummern statt Seitenzahlen, weil sich diese zwischen Ausgaben unterscheid
 
 Kapitel 13 enthält außerdem zehn Fragen, mit denen du jede statistische Behauptung prüfen kannst, auch deine eigene.
 
-**Spiegelhalter, *The Art of Uncertainty* (2024).** Weniger über Datenanalyse, mehr über Zufall, Wahrscheinlichkeit und darüber, wie man sagt, wie sicher man ist.
+**Spiegelhalter, *The Art of Uncertainty* (2024).** Weniger über Datenanalyse, mehr über Zufall, Wahrscheinlichkeit und darüber, wie du sagst, wie sicher du bist.
 
 | Thema | Kapitel | Hier |
 |---|---|---|
@@ -129,7 +129,7 @@ Kapitel 13 enthält außerdem zehn Fragen, mit denen du jede statistische Behaup
 | Konfidenzintervalle, Tests, statistische und inhaltliche Signifikanz | 6–7 | [4](04d-quantitativ-analyse.md#unsicherheit-und-inferenz) |
 | Gruppen- und Individualdaten; Extrapolation | 3, 4 | [5](04e-quantitativ-schlussfolgern.md#typische-fehlschlüsse) |
 
-**Çetinkaya-Rundel und Hardin, *Introduction to Modern Statistics* (2. Aufl. 2024).** Frei online lesbar ([openintro.org/book/ims](https://openintro.org/book/ims)), mit kostenlosen R-Übungen im Browser. Stark bei Studiendesign, Abbildungen und bei Intervallen und Tests per Simulation; die Beispiele sind überwiegend amerikanisch. Zwei Vorbehalte: Die Kurzdeutung von Intervallen („we are 95 % confident …") ist knapper als die [hier empfohlene](04d-quantitativ-analyse.md#konfidenzintervalle-richtig-lesen), und das Buch stellt schrittweise Modellauswahl vor; lies dazu [Kontrollvariablen begründen](04d-quantitativ-analyse.md#kontrollvariablen-begründen).
+**Çetinkaya-Rundel und Hardin, *Introduction to Modern Statistics* (2. Aufl. 2024).** Frei online lesbar ([openintro.org/book/ims](https://openintro.org/book/ims)), mit kostenlosen R-Übungen im Browser. Stark bei Studiendesign, Abbildungen und bei Intervallen und Tests per Simulation. Die Beispiele sind überwiegend amerikanisch. Zwei Vorbehalte: Die Kurzdeutung von Intervallen („we are 95 % confident …") ist knapper als die [hier empfohlene](04d-quantitativ-analyse.md#konfidenzintervalle-richtig-lesen). Außerdem stellt das Buch schrittweise Modellauswahl vor. Lies dazu [Kontrollvariablen begründen](04d-quantitativ-analyse.md#kontrollvariablen-begründen).
 
 | Thema | Kapitel | Hier |
 |---|---|---|

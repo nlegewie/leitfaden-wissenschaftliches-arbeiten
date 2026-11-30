@@ -1,6 +1,6 @@
 # Lesen und Exzerpieren
 
-Wissenschaftliche Texte liest man anders als einen Roman: Du musst nicht jeden Text vollständig und von vorne nach hinten lesen. Entscheidend ist, dass du die Texte, auf die deine Arbeit sich stützt, **wirklich verstanden** hast und dass du die für dich wichtigen Informationen korrekt herausziehst. Manchmal ist das der ganze Text (in komprimierter Form natürlich). Manchmal sind das nur die Hauptgbefunde. Manchmal sind es die verwendeten Konzepte, die Methoden oder wie ein bestimmtes Thema diskutiert wurde.
+Wissenschaftliche Texte liest du anders als einen Roman: Du musst nicht jeden Text vollständig und von vorne nach hinten lesen. Entscheidend ist, dass du die Texte, auf die deine Arbeit sich stützt, **wirklich verstanden** hast und dass du die für dich wichtigen Informationen korrekt herausziehst. Manchmal ist das der ganze Text (in komprimierter Form natürlich). Manchmal sind das nur die Hauptbefunde. Manchmal sind es die verwendeten Konzepte, die Methoden oder die Art, wie der Text ein bestimmtes Thema diskutiert.
 
 ## Drei Arten zu lesen
 
@@ -32,11 +32,11 @@ Ein **Exzerpt** ist eine schriftliche Zusammenfassung eines Textes in eigenen Wo
 > 2. **Paraphrasen**, fremde Gedanken in deinen Worten, ebenfalls mit Seitenzahl.
 > 3. **Eigene Gedanken**, deutlich markiert, z. B. mit `ICH:` oder in einer anderen Farbe.
 >
-> Wer das nicht trennt, weiß Wochen später nicht mehr, was aus der Quelle stammt und was von einem selbst. So entstehen die meisten unbeabsichtigten Plagiate und die meisten fehlenden Seitenzahlen.
+> Wenn du das nicht trennst, weißt du Wochen später nicht mehr, was aus der Quelle stammt und was von dir. So entstehen die meisten unbeabsichtigten Plagiate und die meisten fehlenden Seitenzahlen.
 
-Halte Exzerpte dort fest, wo du sie wiederfindest etwa als Notiz zum Eintrag in [Zotero](02-literaturrecherche.md#literatur-verwalten) oder in einer eigenen Datei pro Text.
+Halte Exzerpte dort fest, wo du sie wiederfindest, etwa als Notiz zum Eintrag in [Zotero](02-literaturrecherche.md#literatur-verwalten) oder in einer eigenen Datei pro Text.
 
-**Fasse selbst zusammen.** Das Zusammenfassen ist genau die Arbeit, bei der du einen Text verstehst. Wenn du unsicher bist, ob du einen Text richtig verstanden hast, kannst du deine eigene Zusammenfassung von einer KI kommentieren lassen, aber lass dir diese Arbeit nicht komplett abnehmen (siehe [KI im Arbeitsprozess](06-ki-im-arbeitsprozess.md)).
+**Fasse selbst zusammen.** Das Zusammenfassen ist genau die Arbeit, bei der du einen Text verstehst. Wenn du unsicher bist, ob du einen Text richtig verstanden hast, kannst du deine eigene Zusammenfassung von einer KI kommentieren lassen. Lass dir diese Arbeit aber nicht komplett abnehmen (siehe [KI im Arbeitsprozess](06-ki-im-arbeitsprozess.md)).
 
 ## Der Kreislauf aus Lesen, Schreiben und Denken
 

@@ -1,6 +1,6 @@
 # Checkliste vor der Abgabe
 
-Die Checkliste fasst die wichtigsten Anforderungen als Fragen zusammen. Jeder Punkt verweist auf die Seite, auf der er erklärt wird.
+Die Checkliste fasst die wichtigsten Anforderungen als Fragen zusammen. Jeder Punkt verweist auf die Seite, die ihn erklärt.
 
 ## Frage und Anlage
 
@@ -8,7 +8,7 @@ Die Checkliste fasst die wichtigsten Anforderungen als Fragen zusammen. Jeder Pu
 - [ ] Kann ich in einem Satz sagen, welches Ergebnis mich überraschen würde? → [1.2](../01-anforderungen/02-forschungsfrage.md#ergebnisoffenheit)
 - [ ] Kann ich den Satz „Ich untersuche X, weil ich herausfinden will Y, um zu verstehen Z" vollständig ausfüllen? → [1.2](../01-anforderungen/02-forschungsfrage.md#relevanz-der-drei-schritt-test)
 - [ ] Trägt die Frage die gesamte Arbeit (roter Faden)? → [1.6](../01-anforderungen/06-aufbau-und-argumentation.md#der-rote-faden)
-- [ ] Bin ich klar darüber, ob meine Arbeit theoretisch (mit Fällen als Illustration) oder systematisch empirisch ist — und weise ich das so aus? → [1.5](../01-anforderungen/05-analyse-und-evidenz.md#anspruch-und-vorgehen-müssen-zusammenpassen)
+- [ ] Bin ich klar darüber, ob meine Arbeit theoretisch (mit Fällen als Illustration) oder systematisch empirisch ist, und weise ich das so aus? → [1.5](../01-anforderungen/05-analyse-und-evidenz.md#anspruch-und-vorgehen-müssen-zusammenpassen)
 
 ## Literatur, Theorie und Begriffe
 
@@ -19,7 +19,7 @@ Die Checkliste fasst die wichtigsten Anforderungen als Fragen zusammen. Jeder Pu
 - [ ] Paraphrasiere ich im Literatur-/Theorieteil überwiegend und zitiere wörtlich nur, wo der Wortlaut zählt? → [4.1](01-zitieren.md#wörtliche-zitate)
 - [ ] Habe ich jede Literaturangabe im Original gesehen? → [1.10](../01-anforderungen/10-integritaet-und-ki.md)
 - [ ] Habe ich begründet, warum ich diesen theoretischen Ansatz gewählt habe, und ihn fair dargestellt? → [1.4](../01-anforderungen/04-begriffe.md#der-theoretische-rahmen)
-- [ ] Kann ich den Satz „Nach dieser Theorie wäre für meine Frage zu erwarten, dass …" vervollständigen — und komme ich in Analyse und Schluss darauf zurück? → [1.4](../01-anforderungen/04-begriffe.md#der-theoretische-rahmen)
+- [ ] Kann ich den Satz „Nach dieser Theorie wäre für meine Frage zu erwarten, dass …" vervollständigen, und komme ich in Analyse und Schluss darauf zurück? → [1.4](../01-anforderungen/04-begriffe.md#der-theoretische-rahmen)
 - [ ] Sind meine zentralen Begriffe definiert, im Zuschnitt begründet und konsistent verwendet? Fällt mir zu jedem ein **Nicht-Fall** ein? → [1.4](../01-anforderungen/04-begriffe.md)
 
 ## Analyse
@@ -34,7 +34,7 @@ Die Checkliste fasst die wichtigsten Anforderungen als Fragen zusammen. Jeder Pu
 
 ## Text
 
-- [ ] Beantwortet mein Schluss die Frage ausdrücklich — und zwar die Frage, die in der Einleitung steht? → [1.6](../01-anforderungen/06-aufbau-und-argumentation.md#der-schluss)
+- [ ] Beantwortet mein Schluss ausdrücklich die Frage, die in der Einleitung steht? → [1.6](../01-anforderungen/06-aufbau-und-argumentation.md#der-schluss)
 - [ ] Reflektiere ich Grenzen, Gegenargumente und Implikationen konkret und bezogen auf meine Arbeit? → [1.6](../01-anforderungen/06-aufbau-und-argumentation.md#kritische-reflexion)
 - [ ] Ergeben die Kernsätze meiner Absätze, nacheinander gelesen, einen nachvollziehbaren Gedankengang (Reverse Outline)? → [2.5](../02-arbeitsprozess/05-ueberarbeiten.md#reverse-outline-der-ein-satz-test)
 - [ ] Ist der Text klar, ohne verschachtelte Sätze und Füllmaterial? → [1.7](../01-anforderungen/07-sprache-und-stil.md)

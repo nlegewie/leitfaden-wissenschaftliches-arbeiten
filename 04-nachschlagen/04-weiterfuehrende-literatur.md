@@ -52,4 +52,4 @@ Englischsprachig:
 ---
 <!-- nav -->
 
-← [Typische Fehler](03-typische-fehler.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md)
+← [Typische Fehler](03-typische-fehler.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Bücher zur Vertiefung](05-buecher-zur-vertiefung.md) →

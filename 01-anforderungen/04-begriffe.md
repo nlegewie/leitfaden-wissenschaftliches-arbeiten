@@ -11,10 +11,10 @@ Entscheidend ist der nächste Schritt: **Leite ab, was die Theorie für deine Fr
 - In einer **empirischen** Arbeit sind das Hypothesen oder, bei qualitativen Arbeiten, Vorerwartungen und sensibilisierende Konzepte: Was müsstest du im Material finden, wenn die Theorie zutrifft? Was würde dich überraschen?
 - In einer **theoretischen** Arbeit sind das die Kriterien, nach denen du Theorien vergleichst oder eine Theorie an einem Fall prüfst (siehe [Theoretische Arbeiten](../03-arbeitstypen/01-theoretische-arbeiten.md)).
 
-Formuliere diese Erwartungen, **bevor** du mit der Analyse beginnst. Wenn sich zwei Ansätze für deinen Fall Unterschiedliches erwarten lassen, ist das besonders ergiebig: Dann kann deine Analyse zwischen ihnen entscheiden.
+Formuliere diese Erwartungen, **bevor** du mit der Analyse beginnst. Wenn zwei Ansätze für deinen Fall Unterschiedliches erwarten lassen, ist das besonders ergiebig: Dann kann deine Analyse zwischen ihnen entscheiden.
 
 > [!TIP]
-> **Der Erwartungstest.** Lies deinen Theorieteil und vervollständige: *„Nach dieser Theorie wäre für meine Frage zu erwarten, dass …"* Gelingt dir der Satz nicht, ist dein Theorieteil ein Referat, und er wird es bleiben, egal wie lang und sorgfältig er ist. Gelingt er, nimm den Satz in die Arbeit auf und komm in Analyse und Schluss darauf zurück: Wurde die Erwartung bestätigt, verkompliziert oder widerlegt, und was lernen wir daraus über die Theorie?
+> **Der Erwartungstest.** Lies deinen Theorieteil und vervollständige: *„Nach dieser Theorie wäre für meine Frage zu erwarten, dass …"* Gelingt dir der Satz nicht, ist dein Theorieteil ein Referat, und er wird es bleiben, egal wie lang und sorgfältig er ist. Gelingt er, nimm den Satz in die Arbeit auf und komm in Analyse und Schluss darauf zurück: Bestätigt, verkompliziert oder widerlegt deine Analyse die Erwartung? Und was lernen wir daraus über die Theorie?
 
 Wie umfangreich der Rahmen ausfällt, hängt vom Format ab. In einer kurzen Ausarbeitung brauchst du kein eigenes Theoriekapitel, aber einen erkennbaren Bezugsrahmen. In einer BA- oder MA-Arbeit erwarte ich einen ausgearbeiteten Rahmen.
 
@@ -40,7 +40,7 @@ Eine Definition ist erst dann analytisch brauchbar, wenn sie die ganze Kette abd
 ## Der Gegenpol-Test
 
 > [!TIP]
-> Frag dich immer: **Was wäre ein Nicht-Fall?** Wenn dein Begriff so weit gefasst ist, dass dir kein Gegenbeispiel einfällt, leistet er keine analytische Arbeit sondern beschreibt dann alles und unterscheidet nichts. Das ist der häufigste Grund, warum Begriffe in Arbeiten „definiert" sind und trotzdem nichts erklären.
+> Frag dich immer: **Was wäre ein Nicht-Fall?** Wenn dein Begriff so weit gefasst ist, dass dir kein Gegenbeispiel einfällt, leistet er keine analytische Arbeit: Er beschreibt alles und unterscheidet nichts. Das ist der häufigste Grund, warum Begriffe in Arbeiten „definiert" sind und trotzdem nichts erklären.
 
 ---
 <!-- nav -->

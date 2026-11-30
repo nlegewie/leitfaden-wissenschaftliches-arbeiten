@@ -1,6 +1,6 @@
 # Wie bewertet wird
 
-Deine Arbeit wird entlang von acht Dimensionen beurteilt:
+Ich bewerte deine Arbeit in acht Dimensionen:
 
 1. **Forschungsfrage und Relevanz**
 2. **Analyse / Argumentation**
@@ -11,7 +11,7 @@ Deine Arbeit wird entlang von acht Dimensionen beurteilt:
 7. **Sprache / Schreibstil**
 8. **Formales**
 
-Diese Dimensionen sind **unterschiedlich gewichtet**: Die Analyse zählt am stärksten, danach Forschungsfrage, theoretischer Rahmen und Literatur; Formales zählt am wenigsten (außer es wird nicht sauber zitiert).
+Diese Dimensionen sind **unterschiedlich gewichtet**: Die Analyse zählt am stärksten, danach Forschungsfrage, theoretischer Rahmen und Literatur; Formales zählt am wenigsten (außer du zitierst nicht sauber).
 
 Der Maßstab ist so gedacht, dass eine **kompetente, die Erwartungen erfüllende Arbeit der Note 2,0 entspricht**. Von dort aus geht es nach oben, wenn du die Erwartungen übertriffst, und nach unten, wenn du hinter ihnen zurückbleibst. Eine Arbeit, die die Erwartungen in diesem Leitfaden sauber erfüllt, ist also bereits eine gute Arbeit.
 
@@ -22,7 +22,7 @@ Ich sehe bei empirischen Arbeiten einen großen Mehrwert für den Lernprozess. I
 > [!CAUTION]
 > Drei Schwächen wiegen besonders schwer und **begrenzen die erreichbare Note** unabhängig von den Stärken der Arbeit:
 >
-> - **keine erkennbare oder nicht beantwortbare Forschungsfrage** — gemeint ist: Auch aus der Arbeit als Ganzer lässt sich keine Frage erkennen, die sie verfolgt und beantwortet
+> - **keine erkennbare oder nicht beantwortbare Forschungsfrage**: Auch aus der Arbeit als Ganzer lässt sich keine Frage erkennen, die sie verfolgt und beantwortet
 > - **zentrale Behauptungen, die nicht durch Daten oder Quellen gestützt sind**
 > - **eine sehr unübersichtliche Struktur**, in der kein Argumentationsgang erkennbar ist
 >
@@ -30,7 +30,7 @@ Ich sehe bei empirischen Arbeiten einen großen Mehrwert für den Lernprozess. I
 >
 > - **kein wissenschaftlicher Umgang mit Quellen.**
 
-Plagiat, erfundene Daten und unzulässiger KI-Einsatz sind keine Frage der Note, sondern werden gesondert behandelt (siehe [Integrität und KI](10-integritaet-und-ki.md)).
+Plagiat, erfundene Daten und unzulässiger KI-Einsatz sind keine Frage der Note. Für sie gelten eigene Verfahren (siehe [Integrität und KI](10-integritaet-und-ki.md)).
 
 ## Die Bewertungsstufen im Einzelnen
 
@@ -40,15 +40,15 @@ So sind die Tabellen zu lesen:
 
 - Die Stufen sind **kumulativ**: „Wie 1,7, zusätzlich …" heißt, dass eine höhere Stufe alles voraussetzt, was die darunterliegende verlangt.
 - Ausformuliert sind die Stufen **1,0 · 1,3 · 1,7 · 2,0 · 2,3 · 3,0 · 4,0 · 5,0**.
-- Die Zwischenstufen **2,7 · 3,3 · 3,7** sind nicht eigens beschrieben; sie bedeuten „klar in Richtung der besseren bzw. schlechteren Nachbarstufe".
-- Jede Dimension wird zunächst **für sich** eingestuft; die Gesamtnote ergibt sich erst daraus.
+- Die Zwischenstufen **2,7 · 3,3 · 3,7** sind nicht eigens beschrieben. Sie bedeuten „klar in Richtung der besseren bzw. schlechteren Nachbarstufe".
+- Ich stufe jede Dimension zunächst **für sich** ein. Erst daraus ergibt sich die Gesamtnote.
 
 <details>
 <summary><b>Forschungsfrage und Relevanz</b></summary>
 
 <br>
 
-Bewertet wird vor allem die Frage, die deine Arbeit **tatsächlich bearbeitet und beantwortet** — nicht nur ihr Wortlaut in der Einleitung. Eine unglücklich formulierte Frage, oder eine, die von dem abweicht, was du am Ende wirklich untersuchst, kostet in dieser Dimension höchstens eine Stufe. Eine sorgfältige Formulierung lohnt sich trotzdem: Sie zwingt dich früh zur Präzision und hält die Arbeit auf Kurs. Zur Frage gehört auch ihre **Relevanz**: Es muss erkennbar sein, wozu die Antwort beiträgt (siehe [Drei-Schritt-Test](02-forschungsfrage.md#relevanz-der-drei-schritt-test)).
+Ich bewerte vor allem die Frage, die deine Arbeit **tatsächlich bearbeitet und beantwortet**, nicht nur ihren Wortlaut in der Einleitung. Eine unglücklich formulierte Frage, oder eine, die von dem abweicht, was du am Ende wirklich untersuchst, kostet in dieser Dimension höchstens eine Stufe. Eine sorgfältige Formulierung lohnt sich trotzdem: Sie zwingt dich früh zur Präzision und hält die Arbeit auf Kurs. Zur Frage gehört auch ihre **Relevanz**: Es muss erkennbar sein, wozu die Antwort beiträgt (siehe [Drei-Schritt-Test](02-forschungsfrage.md#relevanz-der-drei-schritt-test)).
 
 | Note | Erwartung |
 |---|---|

@@ -2,7 +2,12 @@
 
 *[Quantitative Arbeiten](04-quantitative-arbeiten.md) › Teil 1 von 7*
 
-Diese Seite behandelt, was vor der Analyse kommt: eine Frage, die sich mit Daten beantworten lässt, eine klar benannte Zielgröße, ein Vergleich, der die beabsichtigte Aussage tragen kann, und ein Plan, der festhält, was du prüfen willst.
+Diese Seite behandelt, was vor der Analyse kommt:
+
+1. eine Frage, die du mit Daten beantworten kannst,
+2. eine klar benannte Zielgröße,
+3. ein Vergleich, der die beabsichtigte Aussage trägt, und
+4. ein Plan, der festhält, was du prüfen willst.
 
 ## Welche Frage, welche Zielgröße?
 
@@ -13,24 +18,24 @@ Diese Seite behandelt, was vor der Analyse kommt: eine Frage, die sich mit Daten
 | Art der Frage | Beispiel | Worauf es ankommt |
 |---|---|---|
 | **Beschreiben** | Wie verbreitet ist X, wie hat es sich verändert, wie unterscheiden sich Gruppen? | Gute Daten über die richtige Population, saubere Messung |
-| **Vorhersagen** | Wer wird voraussichtlich X tun? | Wie gut das Modell bei Fällen trifft, mit denen es nicht geschätzt wurde |
+| **Vorhersagen** | Wer wird voraussichtlich X tun? | Wie gut das Modell bei Fällen trifft, die nicht in die Schätzung eingegangen sind |
 | **Erklären** | Bewirkt X eine Veränderung in Y? | Ob die verglichenen Gruppen wirklich vergleichbar sind |
 
-Dieselbe Regression kann allen drei Zielen dienen; das Ziel entscheidet, wie du sie liest und was ein gutes Modell ist. Für eine Vorhersage zählt, wie gut das Modell neue Fälle vorhersagt (Trefferquote oder Vorhersagefehler); für eine kausale Frage ist die Erklärungskraft (R²) dagegen nebensächlich (einordnen solltest du sie trotzdem, siehe [Größe, nicht nur Signifikanz](04f-quantitativ-zahlen-tabellen-abbildungen.md#größe-nicht-nur-signifikanz)). Kausale Analysen sind anspruchsvoll und für eine Hausarbeit oder eine BA-Arbeit oft zu ambitioniert. **Eine gute beschreibende Arbeit ist besser als eine schwache kausale.**
+Dieselbe Regression kann allen drei Zielen dienen. Das Ziel entscheidet, wie du sie liest und was ein gutes Modell ist. Für eine Vorhersage zählt, wie gut das Modell neue Fälle vorhersagt (Trefferquote oder Vorhersagefehler). Für eine kausale Frage ist die Erklärungskraft (R²) dagegen nebensächlich. Einordnen solltest du sie trotzdem (siehe [Größe, nicht nur Signifikanz](04f-quantitativ-zahlen-tabellen-abbildungen.md#größe-nicht-nur-signifikanz)). Kausale Analysen sind anspruchsvoll und für eine Hausarbeit oder eine BA-Arbeit oft zu ambitioniert. **Eine gute beschreibende Arbeit ist besser als eine schwache kausale.**
 
 > [!IMPORTANT]
-> Bevor du ein Modell rechnest, formuliere die **Zielgröße deiner Analyse** (englisch *estimand*; nicht zu verwechseln mit der abhängigen Variable, gemeint ist der Vergleich, den du schätzen willst) **in Worten, ohne jede Modellnotation**: über welche Einheiten, in welcher Population, welcher Vergleich, zu welchem Zeitpunkt? Zum Beispiel:
+> Bevor du ein Modell rechnest, formuliere die **Zielgröße deiner Analyse** **in Worten, ohne jede Modellnotation**. Die Zielgröße (englisch *estimand*) ist der Vergleich, den du schätzen willst, nicht die abhängige Variable. Sag: über welche Einheiten, in welcher Population, welcher Vergleich, zu welchem Zeitpunkt? Zum Beispiel:
 >
 > „Der Unterschied im Vertrauen in Institutionen zwischen ostdeutschen Befragten mit und ohne Vereinsmitgliedschaft, im Jahr 2023."
 >
-> Erst danach überlegst du, welches statistische Verfahren diese Größe unter welchen Annahmen schätzen kann. Wer diesen Satz nicht formulieren kann, hat meist noch keine Forschungsfrage, sondern eine Variablenliste.
+> Erst danach überlegst du, welches statistische Verfahren diese Größe unter welchen Annahmen schätzen kann. Wenn du diesen Satz nicht formulieren kannst, hast du meist noch keine Forschungsfrage, sondern eine Variablenliste.
 
 <details>
 <summary><b>Vertiefung:</b> Warum der Umweg über die Zielgröße lohnt</summary>
 
 <br>
 
-Der Umweg trennt die theoretische Frage von der statistischen Technik und macht sichtbar, welche Annahmen dazwischen liegen — zwischen der Größe, die dich eigentlich interessiert, und dem Koeffizienten, den dein Modell ausgibt. Oft zeigt sich dabei, dass ein Regressionskoeffizient gar nicht die Größe schätzt, nach der die Frage fragt. Der Gedanke stammt aus Lundberg, Johnson und Stewart (2021), *What Is Your Estimand?* (siehe [Weiterführende Literatur](../04-nachschlagen/04-weiterfuehrende-literatur.md#zu-forschungsfrage-design-und-analyse)).
+Der Umweg trennt die theoretische Frage von der statistischen Technik. Er macht sichtbar, welche Annahmen zwischen der Größe liegen, die dich eigentlich interessiert, und dem Koeffizienten, den dein Modell ausgibt. Oft zeigt sich dabei, dass ein Regressionskoeffizient gar nicht die Größe schätzt, nach der die Frage fragt. Der Gedanke stammt aus Lundberg, Johnson und Stewart (2021), *What Is Your Estimand?* (siehe [Weiterführende Literatur](../04-nachschlagen/04-weiterfuehrende-literatur.md#zu-forschungsfrage-design-und-analyse)).
 
 </details>
 
@@ -42,7 +47,7 @@ Der Umweg trennt die theoretische Frage von der statistischen Technik und macht 
 
 ## Welcher Vergleich trägt welche Aussage?
 
-Ob du verallgemeinern darfst und ob du von Ursachen sprechen darfst, entscheidet sich nicht in der Analyse, sondern im Design. Zwei Fragen helfen:
+Ob du verallgemeinern und von Ursachen sprechen darfst, entscheidet sich nicht in der Analyse, sondern im Design. Zwei Fragen helfen: Hast du eine Zufallsstichprobe? Und wurde die erklärende Variable zufällig zugeteilt?
 
 | | Erklärende Variable **zufällig zugeteilt** (Experiment) | Erklärende Variable **nicht zufällig zugeteilt** (Beobachtungsdaten) |
 |---|---|---|
@@ -53,14 +58,14 @@ Die meisten studentischen Arbeiten liegen in der rechten Spalte. Das ist kein Ma
 
 ## Hypothesen vorab festhalten
 
-**Leite deine Hypothesen aus der Theorie ab und halte sie fest, bevor du Ergebnisse siehst.** Sag, welche Richtung du erwartest und warum (siehe [Theoretischer Rahmen](../01-anforderungen/04-begriffe.md#der-theoretische-rahmen)). Schreib sie früh und mit Datum auf; bei einer Abschlussarbeit gehören sie ins [Exposé](../01-anforderungen/01-formate.md#exposés).
+**Leite deine Hypothesen aus der Theorie ab und halte sie fest, bevor du Ergebnisse siehst.** Sag, welche Richtung du erwartest und warum (siehe [Theoretischer Rahmen](../01-anforderungen/04-begriffe.md#der-theoretische-rahmen)). Schreib sie früh und mit Datum auf. Bei einer Abschlussarbeit gehören sie ins [Exposé](../01-anforderungen/01-formate.md#exposés).
 
 **Entscheide, ob deine Untersuchung konfirmatorisch oder explorativ ist, und sag es in der Arbeit.**
 
 - *Konfirmatorisch* heißt: Du prüfst Hypothesen, die vorher feststanden.
 - *Explorativ* heißt: Du schaust dich in den Daten um und gewinnst neue Hypothesen.
 
-Eine explorative Arbeit formuliert statt Hypothesen offene Forschungsfragen; festhalten solltest du dann, welche Vergleiche du dir ansiehst und wie du kodierst.
+Eine explorative Arbeit formuliert statt Hypothesen offene Forschungsfragen. Halte dann fest, welche Vergleiche du dir ansiehst und wie du kodierst.
 
 Beides ist legitim. Problematisch ist nur, explorativ vorzugehen und das Ergebnis dann so darzustellen, als hättest du es von Anfang an vorhergesagt (im Englischen *HARKing*, „hypothesising after the results are known"). Was sich dadurch in der Analyse ändert, steht unter [Viele Tests, Subgruppen, Abweichungen vom Plan](04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan).
 
@@ -71,18 +76,18 @@ Beides ist legitim. Problematisch ist nur, explorativ vorzugehen und das Ergebni
 
 <br>
 
-Du kannst deinen Analyseplan vorab mit Zeitstempel hinterlegen, etwa beim Open Science Framework (osf.io). Eine Präregistrierung nennt Hypothesen, Daten, Variablen, Fallauswahl und die geplanten Modelle. Abweichungen davon sind erlaubt, werden aber in der Arbeit benannt und begründet. Auch ohne formale Registrierung erfüllt ein datierter Analyseplan im Anhang denselben Zweck.
+Du kannst deinen Analyseplan vorab mit Zeitstempel hinterlegen, etwa beim Open Science Framework (osf.io). Eine Präregistrierung nennt Hypothesen, Daten, Variablen, Fallauswahl und die geplanten Modelle. Abweichungen davon sind erlaubt. Du benennst und begründest sie aber in der Arbeit. Auch ohne formale Registrierung erfüllt ein datierter Analyseplan im Anhang denselben Zweck.
 
 </details>
 
 ## Von Anfang an im Skript arbeiten
 
-**Rechne in einem Skript (R, Stata, SPSS-Syntax, Python), nicht durch Klicken.** Jede Zahl in deiner Arbeit sollte aus dem Skript stammen. In einem einflussreichen ökonomischen Aufsatz zur Staatsverschuldung (Reinhart und Rogoff 2010) fand ein Doktorand beim Nachrechnen für eine Seminaraufgabe unter anderem einen Tabellenkalkulationsfehler, durch den fünf Länder in der Berechnung fehlten (Herndon, Ash und Pollin 2014). Ein Skript macht solche Fehler auffindbar.
+**Rechne in einem Skript (R, Stata, SPSS-Syntax, Python), nicht durch Klicken.** Jede Zahl in deiner Arbeit sollte aus dem Skript stammen. Warum das wichtig ist, zeigt ein bekanntes Beispiel. Reinhart und Rogoff (2010) veröffentlichten einen einflussreichen ökonomischen Aufsatz zur Staatsverschuldung. Ein Doktorand rechnete ihn für eine Seminaraufgabe nach. Er fand unter anderem einen Tabellenkalkulationsfehler, durch den fünf Länder in der Berechnung fehlten (Herndon, Ash und Pollin 2014). Ein Skript macht solche Fehler auffindbar.
 
-- **Lass die Rohdaten unangetastet.** Arbeite mit einer Kopie; alle Umkodierungen macht das Skript.
+- **Lass die Rohdaten unangetastet.** Arbeite mit einer Kopie. Alle Umkodierungen macht das Skript.
 - **Gliedere und kommentiere das Skript:** Datenaufbereitung, Deskription, Modelle, Abbildungen. Es muss nach einem Neustart von oben bis unten durchlaufen.
 - **Setze einen Startwert,** wenn irgendetwas zufällig ist (Bootstrap, Simulation, multiple Imputation, Zufallsauswahl), in R mit `set.seed()`, und nenne ihn, damit jede Zahl exakt reproduzierbar ist.
-- **Notiere Software- und Paketversionen** (in R etwa mit `sessionInfo()`); sie gehören in die [Dokumentation](04g-quantitativ-schreiben-und-dokumentieren.md#dokumentation).
+- **Notiere Software- und Paketversionen** (in R etwa mit `sessionInfo()`). Sie gehören in die [Dokumentation](04g-quantitativ-schreiben-und-dokumentieren.md#dokumentation).
 
 ---
 <!-- nav -->

@@ -2,17 +2,17 @@
 
 *[Quantitative Arbeiten](04-quantitative-arbeiten.md) › Teil 3 von 7*
 
-Bevor du deinen Daten vertraust, prüfe, wer darin vorkommt, was genau gemessen wurde und ob die Werte plausibel sind. Die allgemeinen Hinweise zu [Fallauswahl](02-empirische-arbeiten.md#fallauswahl) und [Datenkritik](02-empirische-arbeiten.md#datenkritik-und-positionalität) gelten auch hier; diese Seite ergänzt, was für standardisierte Daten hinzukommt.
+Bevor du deinen Daten vertraust, prüfe drei Dinge: Wer kommt darin vor? Was genau messen die Variablen? Sind die Werte plausibel? Die allgemeinen Hinweise zu [Fallauswahl](02-empirische-arbeiten.md#fallauswahl) und [Datenkritik](02-empirische-arbeiten.md#datenkritik-und-positionalität) gelten auch hier. Diese Seite ergänzt, was für standardisierte Daten hinzukommt.
 
 ## Wer ist in den Daten, wer fehlt?
 
 **Geh die Kette von deinen Zahlen zu deiner Schlussfolgerung Schritt für Schritt durch:**
 
 1. **Von den Antworten zu den Befragten:** Haben die Befragten ehrlich und zutreffend geantwortet?
-2. **Von der Stichprobe zur Grundgesamtheit (Population), aus der gezogen wurde:** Wie wurde die Stichprobe gezogen, und wie viele haben teilgenommen?
+2. **Von der Stichprobe zur Grundgesamtheit (Population), aus der sie stammt:** Wie kam die Stichprobe zustande, und wie viele haben teilgenommen?
 3. **Von dieser Population zu der, über die du sprechen willst:** Wer konnte nie in den Daten landen (Menschen in Heimen oder Haftanstalten, Menschen ohne Internet, Menschen ohne ausreichende Deutschkenntnisse)?
 
-**Achte auf Auswahl nach der abhängigen Variable.** Wenn nur erfolgreiche Fälle in die Daten kommen (Firmen, die überlebt haben, Studierende mit Abschluss, abgeschlossene Projekte), kannst du nicht lernen, was sie erfolgreich gemacht hat. Es fehlen genau die Fälle, die dasselbe getan haben und gescheitert sind.
+**Achte auf Auswahl nach der abhängigen Variable.** Ein Beispiel: In deinen Daten sind nur erfolgreiche Fälle (Firmen, die überlebt haben, Studierende mit Abschluss, abgeschlossene Projekte). Dann kannst du nicht lernen, was sie erfolgreich gemacht hat. Es fehlen genau die Fälle, die dasselbe getan haben und gescheitert sind.
 
 > [!WARNING]
 > **Eine große Stichprobe heilt keine verzerrte.** Tausende Befragte aus einem schiefen Auswahlrahmen oder mit sehr niedriger Rücklaufquote ergeben weiterhin ein schiefes Bild, nur mit mehr scheinbarer Genauigkeit. Mehr Fälle verringern den Zufallsfehler, nicht die Verzerrung.
@@ -21,26 +21,26 @@ Bevor du deinen Daten vertraust, prüfe, wer darin vorkommt, was genau gemessen 
 
 Wenn du mit einer [selbst erhobenen Gelegenheitsstichprobe](04b-quantitativ-daten-finden-und-erheben.md#eigene-daten-erheben) arbeitest, kannst du die Verzerrung nicht beseitigen, aber abschätzen:
 
-- **Mit Referenzdaten vergleichen.** Vergleiche Merkmale wie Geschlecht, Alter, Studienfach und Semester mit amtlichen Daten, etwa der Hochschulstatistik des Statistischen Bundesamts oder deiner Universität. Wenn deine Umfrage Fragen enthält, die auch im ALLBUS oder ESS gestellt werden, vergleiche die Antwortverteilungen. Wo gibt es Abweichungen, und was bedeuten sie für deine Ergebnisse?
+- **Mit Referenzdaten vergleichen.** Vergleiche Merkmale wie Geschlecht, Alter, Studienfach und Semester mit amtlichen Daten, etwa der Hochschulstatistik des Statistischen Bundesamts oder deiner Universität. Enthält deine Umfrage Fragen, die auch der ALLBUS oder ESS stellt? Dann vergleiche die Antwortverteilungen. Wo gibt es Abweichungen, und was bedeuten sie für deine Ergebnisse?
 - **Nach Rekrutierungskanal aufschlüsseln.** Unterscheidet sich die Zusammensetzung zwischen den Kanälen (Freundeskreis, Kursverteiler, Social Media)? Zeigt sich dein zentraler Befund in jedem Kanal?
-- **Frühe und späte Antworten vergleichen.** Man nimmt an, dass Spätantwortende den Nichtantwortenden ähnlicher sind. Die Annahme trägt nicht immer, liefert aber einen Hinweis: Unterscheiden sich die beiden Gruppen in den Variablen, die dich interessieren?
+- **Frühe und späte Antworten vergleichen.** Die Idee: Spätantwortende ähneln den Nichtantwortenden eher. Die Annahme trägt nicht immer, liefert aber einen Hinweis: Unterscheiden sich die beiden Gruppen in den Variablen, die dich interessieren?
 - **Die Richtung benennen.** Sag, in welche Richtung die Verzerrung dein Ergebnis vermutlich verschiebt (ein Beispiel unter [Grenzen konkret benennen](04e-quantitativ-schlussfolgern.md#grenzen-konkret-benennen)).
 - **Gewichtung nur mit Vorbehalt.** Du kannst Gewichte bilden, die die Stichprobe in bekannten Merkmalen an die Population angleichen. Das gleicht aber nur diese Merkmale an, nicht die Gründe, aus denen Menschen teilgenommen haben.
 
 ## Was genau wurde gemessen?
 
-**Gib den genauen Wortlaut und die Antwortskala deiner zentralen Variablen an,** im Text oder im Anhang, und diskutiere, ob der Indikator deinen Begriff erfasst (Validität) und wie zuverlässig er misst (Reliabilität; siehe auch [Von der Definition zum Indikator](../01-anforderungen/04-begriffe.md#von-der-definition-zum-indikator)).
+**Gib den genauen Wortlaut und die Antwortskala deiner zentralen Variablen an,** im Text oder im Anhang. Diskutiere, ob der Indikator deinen Begriff erfasst (Validität) und wie zuverlässig er misst (Reliabilität). Siehe auch [Von der Definition zum Indikator](../01-anforderungen/04-begriffe.md#von-der-definition-zum-indikator).
 
 - **Wortlaut, Antwortvorgaben und Reihenfolge der Fragen können Antworten erheblich verändern.** In einer britischen Umfrage befürwortete etwa die Hälfte, „16- und 17-Jährigen das Wahlrecht zu geben", aber nur gut ein Drittel, „das Wahlalter auf 16 zu senken" (Spiegelhalter 2019, Kap. 3).
 - **Wenn ein Indikator für etwas steht, das du nicht direkt beobachten kannst** (nächtliche Lichtemissionen aus Satellitenbildern für Wirtschaftsleistung, ein einzelnes Item für „Vertrauen"), zeige, wie eng beides bekanntermaßen zusammenhängt.
-- **Bei Register- und amtlichen Daten frag, was überhaupt erfasst wird.** Die Polizeiliche Kriminalstatistik zählt angezeigte und registrierte Straftaten. Das ist nicht dasselbe wie Kriminalität.
-- **Prüfe, ob gleichnamige Indikatoren über Fälle, Quellen und Jahre gleich gemessen werden.** Geldbeträge in verschiedenen Währungen oder in Preisen verschiedener Jahre kannst du erst vergleichen oder zusammenführen, wenn du sie in eine gemeinsame Einheit umgerechnet hast (z. B. konstante Euro oder Kaufkraftparitäten). Auch Lebenserwartung gibt es als Perioden- und als Kohortenlebenserwartung (aus heutigen bzw. aus erwarteten künftigen Sterberaten), und beide Werte liegen mehrere Jahre auseinander.
+- **Bei Register- und amtlichen Daten frag, was die Statistik überhaupt erfasst.** Die Polizeiliche Kriminalstatistik zählt angezeigte und registrierte Straftaten. Das ist nicht dasselbe wie Kriminalität.
+- **Prüfe, ob gleichnamige Indikatoren über Fälle, Quellen und Jahre dasselbe messen.** Geldbeträge in verschiedenen Währungen oder in Preisen verschiedener Jahre kannst du erst vergleichen oder zusammenführen, wenn du sie in eine gemeinsame Einheit umgerechnet hast (z. B. konstante Euro oder Kaufkraftparitäten). Auch Lebenserwartung gibt es in zwei Varianten: als Periodenlebenserwartung (aus heutigen Sterberaten) und als Kohortenlebenserwartung (aus erwarteten künftigen Sterberaten). Beide Werte liegen mehrere Jahre auseinander.
 
 ## Plausibilität prüfen
 
 **Prüfe die Daten auf Plausibilität, bevor du ihnen traust.**
 
-- **Achte auf Häufungen bei runden Zahlen, unmögliche Werte und Angaben, die nicht alle zugleich stimmen können.** Wenn in einer geschlossenen Population mit etwa gleich vielen Männern und Frauen die Männer im Schnitt mehr gegengeschlechtliche Partner:innen angeben als die Frauen, berichtet jemand falsch.
+- **Achte auf Häufungen bei runden Zahlen, unmögliche Werte und Angaben, die nicht alle zugleich stimmen können.** Ein Beispiel: In einer geschlossenen Population mit etwa gleich vielen Männern und Frauen geben die Männer im Schnitt mehr gegengeschlechtliche Partner:innen an als die Frauen. Dann berichtet jemand falsch.
 - **Vergleiche sozial erwünschte Angaben mit einer externen Zahl, wenn es eine gibt.** In Wahlstudien geben regelmäßig deutlich mehr Befragte an, gewählt zu haben, als die amtliche Wahlbeteiligung erwarten lässt.
 - **Prüfe, wie jede Variable gespeichert ist.** Zahlen, die als Text gespeichert sind, kann die Software nicht verrechnen. Codes, die als Zahlen gespeichert sind (Postleitzahlen, Parteicodes, Bildungsstufen 1–5), verrechnet sie wie Messwerte, solange du sie nicht als Kategorien deklarierst. Achte auch auf Codes für fehlende Werte wie 99 oder −1.
 
@@ -61,10 +61,10 @@ Solche Auffälligkeiten sagen etwas über die Messqualität und gehören in die 
 
 ## Fehlende Werte
 
-**Schließe nur Fälle aus, denen Angaben in den Variablen fehlen, die du tatsächlich verwendest, und prüfe, was der Ausschluss bewirkt.** Fälle mit Lücken zu entfernen ist selbst eine Annahme: dass sich die Fehlenden nicht systematisch von den anderen unterscheiden.
+**Schließe nur Fälle aus, denen Angaben in den Variablen fehlen, die du tatsächlich verwendest. Prüfe dann, was der Ausschluss bewirkt.** Wenn du Fälle mit Lücken entfernst, triffst du selbst eine Annahme: dass sich die Fehlenden nicht systematisch von den anderen unterscheiden.
 
 - Viele Befehle löschen jeden Fall, der in *irgendeiner* Variable des Datensatzes eine Lücke hat, auch in Variablen, die du nie verwendest. In R passiert das etwa, wenn du `na.omit()` auf den ganzen Datensatz anwendest. Wähle zuerst die benötigten Variablen aus.
-- **Vergleiche zentrale Kennzahlen vor und nach der Fallauswahl.** In einer großen britischen Umfrage vor dem Brexit-Referendum lag der Anteil der Leave-Befürworter:innen unter den Entschiedenen bei 48,8 %. Nachdem zusätzlich alle ohne Angabe zur Bildung entfernt waren, lag er bei 47,2 %. Eine Aufbereitungsentscheidung hat die Schätzung also um gut anderthalb Prozentpunkte verschoben (Daten aus Llaudet und Imai 2023, Kap. 3).
+- **Vergleiche zentrale Kennzahlen vor und nach der Fallauswahl.** In einer großen britischen Umfrage vor dem Brexit-Referendum lag der Anteil der Leave-Befürworter:innen unter den Entschiedenen bei 48,8 %. Ohne alle Befragten, die keine Angabe zur Bildung gemacht hatten, lag er bei 47,2 %. Eine Aufbereitungsentscheidung hat die Schätzung also um gut anderthalb Prozentpunkte verschoben (Daten aus Llaudet und Imai 2023, Kap. 3).
 - **Halte die Fallzahl über Modelle hinweg konstant,** die du miteinander vergleichst. Wenn ein Modell mit mehr Kontrollvariablen weniger Fälle hat, weißt du nicht, ob sich ein Koeffizient wegen der Kontrollen ändert oder wegen der anderen Fälle.
 - **Wenn viele Werte fehlen, sag, wer fehlt** und in welche Richtung das dein Ergebnis verzerren könnte.
 
@@ -73,13 +73,13 @@ Solche Auffälligkeiten sagen etwas über die Messqualität und gehören in die 
 
 <br>
 
-Statt Fälle mit Lücken zu entfernen, kannst du fehlende Werte mehrfach aus den übrigen Angaben schätzen, jede Analyse mit jedem der vervollständigten Datensätze rechnen und die Ergebnisse kombinieren. Das setzt voraus, dass das Fehlen durch die beobachteten Variablen erklärt werden kann. Berichte das Ergebnis neben dem mit vollständigen Fällen und setze einen Startwert für die Zufallszahlen.
+Statt Fälle mit Lücken zu entfernen, kannst du fehlende Werte mehrfach aus den übrigen Angaben schätzen. Du rechnest dann jede Analyse mit jedem der vervollständigten Datensätze und kombinierst die Ergebnisse. Das setzt voraus, dass die beobachteten Variablen das Fehlen erklären. Berichte das Ergebnis neben dem mit vollständigen Fällen und setze einen Startwert für die Zufallszahlen.
 
 </details>
 
 ## Ausreißer nicht stillschweigend löschen
 
-**Schließ Fälle nur mit einem genannten Grund aus, und sag, wie sich die Ergebnisse ändern, wenn sie drinbleiben.** Ein einziger Tippfehler kann einen Mittelwert, eine Standardabweichung oder eine Korrelation erheblich verschieben. Ein unmöglicher Wert (Alter 240) ist ein Fehler; ein ungewöhnlicher, aber möglicher Wert (Einkommen 400.000 €) ist ein Befund. Wie du einflussreiche Fälle in einem Modell erkennst, steht unter [Modellannahmen prüfen](04d-quantitativ-analyse.md#modellannahmen-prüfen).
+**Schließ Fälle nur mit einem genannten Grund aus, und sag, wie sich die Ergebnisse ändern, wenn sie drinbleiben.** Ein einziger Tippfehler kann einen Mittelwert, eine Standardabweichung oder eine Korrelation erheblich verschieben. Ein unmöglicher Wert (Alter 240) ist ein Fehler. Ein ungewöhnlicher, aber möglicher Wert (Einkommen 400.000 €) ist ein Befund. Wie du einflussreiche Fälle in einem Modell erkennst, steht unter [Modellannahmen prüfen](04d-quantitativ-analyse.md#modellannahmen-prüfen).
 
 ---
 <!-- nav -->
