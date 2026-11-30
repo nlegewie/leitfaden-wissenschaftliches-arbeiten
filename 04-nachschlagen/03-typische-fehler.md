@@ -49,7 +49,7 @@ Ein Register der häufigsten Schwächen. Jeder Eintrag nennt in einer Zeile, was
 | Nur Signifikanz berichtet, ohne Größe und Einheit (quantitativ) | Größe in Originaleinheiten, Prozentpunkte statt Prozent, Ausgangswert nennen | [3.4.6](../03-arbeitstypen/04f-quantitativ-zahlen-tabellen-abbildungen.md#der-vollständige-ergebnissatz) |
 | „Signifikant" als „wichtig", „nicht signifikant" als „kein Effekt" gelesen | Wertebereich angeben, mit dem die Daten vereinbar sind | [3.4.4](../03-arbeitstypen/04d-quantitativ-analyse.md#nicht-signifikant-heißt-nicht-kein-effekt) |
 | Viele Tests gerechnet, nur die signifikanten berichtet | Zahl der Tests nennen, alle berichten, ggf. korrigieren | [3.4.4](../03-arbeitstypen/04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan) |
-| Kausale Verben für Zusammenhänge aus Beobachtungsdaten | Koeffizienten als Unterschiede zwischen Fällen lesen | [3.4.5](../03-arbeitstypen/04e-quantitativ-schlussfolgern.md#kausale-aussagen-nur-mit-passendem-design) |
+| Kausale Verben für Zusammenhänge aus Beobachtungsdaten | Zusammenhänge als Unterschiede zwischen Fällen beschreiben | [3.4.5](../03-arbeitstypen/04e-quantitativ-schlussfolgern.md#kausale-aussagen-nur-mit-passendem-design) |
 | Länder- oder Kreisdaten als Aussagen über Personen gelesen | Ökologischen Fehlschluss vermeiden | [3.4.5](../03-arbeitstypen/04e-quantitativ-schlussfolgern.md#typische-fehlschlüsse) |
 | Anekdotische statt systematisierte Befunde (qualitativ) | Typologien, Diagramme, Zitatbelege | [3.5](../03-arbeitstypen/05-qualitative-arbeiten.md#im-text) |
 | „Die Befragten" als Block (qualitativ) | Heterogenität im Feld herausarbeiten | [3.5](../03-arbeitstypen/05-qualitative-arbeiten.md#fünf-kennzeichen-solider-qualitativer-arbeit) |

@@ -55,7 +55,7 @@ Solche Auffälligkeiten sagen etwas über die Messqualität und gehören in die 
 | Ausgangsdatensatz | 5.000 |
 | nur Befragte in Ostdeutschland | 1.600 |
 | gültige Angabe zum Vertrauen | 1.520 |
-| gültige Angaben zu allen Kontrollvariablen | 1.410 |
+| gültige Angabe zur Vereinsmitgliedschaft | 1.410 |
 
 *(Beispiel mit erfundenen Zahlen)*
 

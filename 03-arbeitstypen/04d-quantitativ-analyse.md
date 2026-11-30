@@ -4,9 +4,9 @@
 
 Die Hinweise auf dieser Seite gelten für konfirmatorische und explorative Analysen gleichermaßen. Eine Ausnahme gibt es: Wie du mit vielen Tests, Subgruppen und Abweichungen vom Plan umgehst und wie du dann p-Werte liest, hängt davon ab, ob deine Hypothesen vorher feststanden. Das steht unter [Viele Tests, Subgruppen, Abweichungen vom Plan](#viele-tests-subgruppen-abweichungen-vom-plan). Ob deine Arbeit konfirmatorisch oder explorativ ist, hast du [in der Planung](04a-quantitativ-frage-und-plan.md#hypothesen-vorab-festhalten) entschieden.
 
-## Erst anschauen, dann modellieren
+## Erst anschauen, dann rechnen
 
-**Geh in dieser Reihenfolge vor: erst einzelne Variablen, dann Zusammenhänge zwischen zwei Variablen, dann multivariate Modelle.** Viele Fehler zeigen sich schon in einem einfachen Histogramm oder einer Häufigkeitstabelle: Kodierfehler, nicht als fehlend markierte Codes wie 99, stark schiefe Verteilungen. Sehr unterschiedliche Muster können denselben Mittelwert, dieselbe Standardabweichung und dieselbe Korrelation haben. Erst eine Abbildung zeigt den Unterschied.
+**Geh in dieser Reihenfolge vor: erst einzelne Variablen, dann Zusammenhänge zwischen zwei Variablen, dann, falls deine Frage es verlangt, Analysen mit mehreren Variablen.** Oft beantwortet schon der zweite Schritt deine Frage. Viele Fehler zeigen sich schon in einem einfachen Histogramm oder einer Häufigkeitstabelle: Kodierfehler, nicht als fehlend markierte Codes wie 99, stark schiefe Verteilungen. Sehr unterschiedliche Muster können denselben Mittelwert, dieselbe Standardabweichung und dieselbe Korrelation haben. Erst eine Abbildung zeigt den Unterschied.
 
 Berichte Mittelwerte, Anteile und Effektstärken (etwa Prozentpunktdifferenzen, Cohens d, Cramérs V) auch dann, wenn du anschließend testest. Sie beschreiben deine Daten, unabhängig davon, wie die Stichprobe zustande kam. Ob sie über deine Stichprobe hinaus gelten, sagen sie allerdings nicht.
 
@@ -19,7 +19,17 @@ Berichte Mittelwerte, Anteile und Effektstärken (etwa Prozentpunktdifferenzen, 
 
 ## Passt das Verfahren zu deinen Daten?
 
-**Wähle das Verfahren, weil es zur Frage und zu den Daten passt, nicht weil es anspruchsvoll aussieht.** Eine gut erklärte Kreuztabelle oder ein Mittelwertvergleich kann die richtige Antwort sein. Passen zwei Verfahren gleich gut, nimm das einfachere.
+**Nimm das einfachste Verfahren, das deine Frage beantwortet.** Eine Regression ist nicht der Normalfall, sondern ein Werkzeug für bestimmte Fragen. Viele Fragen beantwortest du mit einer gut erklärten Kreuztabelle, einem Vergleich von Anteilen oder Mittelwerten oder einer Korrelation. Das gilt besonders für Hausarbeiten. Einfache Verfahren haben zwei Vorteile: Du machst weniger Fehler, und deine Leser:innen verstehen das Ergebnis sofort. Ein aufwendiges Verfahren bringt keinen Pluspunkt, wenn ein einfaches die Frage ebenso gut beantwortet.
+
+| Deine Frage | Oft reicht |
+|---|---|
+| Wie verbreitet ist X? | Anteil oder Mittelwert mit Konfidenzintervall |
+| Unterscheiden sich Gruppen in einem kategorialen Merkmal? | Kreuztabelle, Differenz in Prozentpunkten, χ²-Test |
+| Unterscheiden sich Gruppen in einem metrischen Merkmal? | Vergleich von Mittelwerten oder Medianen, t-Test |
+| Hängen zwei geordnete oder metrische Merkmale zusammen? | Streudiagramm, Korrelation (Pearson oder Spearman) |
+| Hat sich X über die Zeit verändert? | Werte je Jahr als Linie, Differenz zwischen Zeitpunkten |
+
+**Eine Regression brauchst du vor allem in drei Fällen:** (1) Du willst einen Zusammenhang beschreiben, während du andere Merkmale konstant hältst. (2) Du willst mehrere erklärende Variablen zugleich betrachten. (3) Du willst vorhersagen. Berichte auch dann zuerst den einfachen Vergleich. Er zeigt, wie viel die Kontrollvariablen am Ergebnis ändern.
 
 > [!WARNING]
 > Prüfe, ob ein Verfahren tatsächlich das misst, was du wissen willst, und ob es zum **Skalenniveau** deiner Variablen passt. Beispiel: **Cramérs V** behandelt beide Variablen als **nominal** und ignoriert die **Reihenfolge** ordinaler Kategorien. Ein Muster, in dem die Zustimmung mit der Bildung stetig steigt, und ein Muster ohne jede Ordnung können denselben Wert ergeben. Für ordinale Variablen eignen sich Rangkorrelationen (Spearmans ρ, Kendalls τ) oder Modelle für geordnete Kategorien besser.
@@ -36,7 +46,11 @@ Berichte Mittelwerte, Anteile und Effektstärken (etwa Prozentpunktdifferenzen, 
 
 ## Kontrollvariablen begründen
 
-**Wähle Kontrollvariablen nach Überlegung, nicht danach, was im Datensatz steht.** Frag bei jeder Kontrolle: Könnte sie sowohl meine erklärende als auch meine abhängige Variable beeinflussen? Dann ist sie ein Confounder (eine Drittvariable, die beide beeinflusst) und gehört ins Modell.
+Kontrollvariablen brauchst du nur, wenn du einen Zusammenhang bei gleichbleibenden anderen Merkmalen betrachten willst. Für eine beschreibende Frage brauchst du oft keine.
+
+**Wähle Kontrollvariablen nach Überlegung, nicht danach, was im Datensatz steht.** Frag bei jeder Kontrolle: Könnte sie sowohl meine erklärende als auch meine abhängige Variable beeinflussen? Dann ist sie ein Confounder (eine Drittvariable, die beide beeinflusst) und gehört in die Analyse.
+
+**Kontrollieren geht auch ohne Regression.** Bei einer oder zwei kategorialen Kontrollvariablen kannst du den Vergleich getrennt in jeder Kategorie rechnen, etwa getrennt für Ost und West. Das ist oft anschaulicher als ein Koeffizient.
 
 - **Kontrolliere nicht für Variablen, die auf dem Wirkungsweg liegen** (Mediatoren) oder Folgen der abhängigen Variable sind, es sei denn, genau das ist deine Frage. Was du konstant hältst, entscheidet, welche Frage du beantwortest.
 - **Kontrollieren kann einen Zusammenhang auch vergrößern.** Ein Confounder, der in die Gegenrichtung wirkt, verdeckt einen Teil des Zusammenhangs, bis du ihn konstant hältst.
@@ -66,7 +80,7 @@ Berichte Mittelwerte, Anteile und Effektstärken (etwa Prozentpunktdifferenzen, 
 
 ## Modellannahmen prüfen
 
-**Prüfe die Annahmen deines Modells, so weit es geht, grafisch:** Residuenplots für Linearität, Streuung und einflussreiche Fälle. Kollinearität zwischen erklärenden Variablen prüfst du über Korrelationen oder Varianzinflationsfaktoren (VIF). Nicht alle Annahmen wiegen gleich:
+**Wenn du eine Regression rechnest, prüfe ihre Annahmen, so weit es geht, grafisch:** Residuenplots für Linearität, Streuung und einflussreiche Fälle. Kollinearität zwischen erklärenden Variablen prüfst du über Korrelationen oder Varianzinflationsfaktoren (VIF). Nicht alle Annahmen wiegen gleich:
 
 - **Linearität und unabhängige Beobachtungen** sind am wichtigsten.
 - **Normalverteilte Residuen** spielen in größeren Stichproben kaum eine Rolle. Ein formaler Normalverteilungstest bringt wenig.
@@ -120,13 +134,13 @@ Was daraus folgt, hängt davon ab, ob deine Hypothesen vorher feststanden:
 
 **Muster, die dir erst beim Hinsehen auffallen, kannst du nicht an denselben Daten testen.** Wenn dir ein Cluster oder ein Unterschied ins Auge springt, sagt ein Test darauf wenig: Ein anderes Muster an anderer Stelle wäre dir genauso aufgefallen.
 
-**Vergleiche Subgruppen direkt.** „Bei Frauen signifikant, bei Männern nicht signifikant" zeigt nicht, dass sich der Zusammenhang zwischen Frauen und Männern unterscheidet. Der Unterschied zwischen „signifikant" und „nicht signifikant" ist oft selbst nicht signifikant. Teste den Unterschied direkt, etwa mit einem Interaktionsterm.
+**Vergleiche Subgruppen direkt.** „Bei Frauen signifikant, bei Männern nicht signifikant" zeigt nicht, dass sich der Zusammenhang zwischen Frauen und Männern unterscheidet. Der Unterschied zwischen „signifikant" und „nicht signifikant" ist oft selbst nicht signifikant. Teste den Unterschied direkt: Berechne, wie stark sich der Zusammenhang zwischen den Subgruppen unterscheidet, und gib dafür ein Intervall an. In einer Regression geht das mit einem Interaktionsterm.
 
 **Bleib beim Plan, und sag es, wenn du abweichst.** Kleine Entscheidungen nach einem Blick auf die Ergebnisse (wann du aufhörst zu erheben, welche Fälle du ausschließt, welche Kontrollen du ergänzt, wie du eine Variable gruppierst) schieben Befunde in Richtung Signifikanz. Probiere nicht viele Spezifikationen aus, um nur die zu berichten, die „funktioniert". Wenn du erst nach einem Blick auf die Daten auf einen einseitigen Test umsteigst, verdoppelst du die Rate falscher Befunde.
 
 ## Belastbarkeit prüfen
 
-**Prüfe in Robustheitsprüfungen Entscheidungen, die auch anders hätten ausfallen können** (andere Kodierung, andere Stichprobenabgrenzung, anderes Modell). Berichte die Ergebnisse, mindestens im Anhang. Wie viel solche Entscheidungen ausmachen, zeigt eine Studie von Breznau et al. (2022). Dort prüften 73 Forschungsteams mit denselben Daten dieselbe Hypothese: ob Einwanderung die Unterstützung für Sozialpolitik verringert. Jedes Team traf andere, jeweils vertretbare Entscheidungen, und die Ergebnisse lagen weit auseinander.
+**Prüfe in Robustheitsprüfungen Entscheidungen, die auch anders hätten ausfallen können** (andere Kodierung, andere Stichprobenabgrenzung, anderes Verfahren). Berichte die Ergebnisse, mindestens im Anhang. Wie viel solche Entscheidungen ausmachen, zeigt eine Studie von Breznau et al. (2022). Dort prüften 73 Forschungsteams mit denselben Daten dieselbe Hypothese: ob Einwanderung die Unterstützung für Sozialpolitik verringert. Jedes Team traf andere, jeweils vertretbare Entscheidungen, und die Ergebnisse lagen weit auseinander.
 
 <details>
 <summary><b>Vertiefung (vor allem für MA-Arbeiten):</b> Bootstrap und Permutationstest</summary>

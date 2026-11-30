@@ -13,7 +13,7 @@ Viele schwache quantitative Arbeiten springen von der Frage direkt zur Analyse. 
 | **Frage und Plan** | Die Zielgröße in einem Satz ohne Modellnotation benennen; wissen, ob du beschreibst, vorhersagst oder erklärst; Hypothesen vorab festhalten; von Anfang an im Skript arbeiten. | [1 Frage und Plan](04a-quantitativ-frage-und-plan.md) |
 | **Daten finden oder erheben** | Vorhandene Daten nutzen, Zugang früh klären; bei eigener Erhebung möglichst den Zufall auswählen lassen und die Rekrutierung offenlegen. | [2 Daten finden oder erheben](04b-quantitativ-daten-finden-und-erheben.md) |
 | **Daten prüfen und aufbereiten** | Wer steckt in den Daten, wer fehlt? Was genau wurde gemessen? Jeden Aufbereitungsschritt mit Fallzahlen dokumentieren. | [3 Daten prüfen und aufbereiten](04c-quantitativ-daten-pruefen.md) |
-| **Analyse** | Erst anschauen, dann modellieren; Verfahren passend zu Frage und Skalenniveau; Kontrollvariablen begründen; p-Werte und Intervalle richtig lesen; viele Tests offenlegen. Analysewerkzeuge so simpel wie möglich und so komplex wie nötig. | [4 Analyse](04d-quantitativ-analyse.md) |
+| **Analyse** | Erst anschauen, dann rechnen; das einfachste Verfahren wählen, das die Frage beantwortet und zum Skalenniveau passt; Kontrollvariablen begründen, falls du welche brauchst; p-Werte und Intervalle richtig lesen; viele Tests offenlegen. | [4 Analyse](04d-quantitativ-analyse.md) |
 | **Schlussfolgern** | Aussagen an das Design anpassen: keine Kausalsprache für Zusammenhänge, keine Aussagen über Personen aus Gruppendaten; Grenzen konkret und mit Richtung der Verzerrung. | [5 Schlussfolgern](04e-quantitativ-schlussfolgern.md) |
 | **Darstellen** | Größe mit Einheit und Unsicherheit berichten (Prozentpunkte, Ausgangswerte, n); ehrliche Abbildungen. | [6 Zahlen, Tabellen, Abbildungen](04f-quantitativ-zahlen-tabellen-abbildungen.md) |
 | **Schreiben und abgeben** | Methodenteil, der Wiederholung erlaubt; Titel und Schluss nicht stärker als die Ergebnisse; Skript und Codebook abgeben. | [7 Schreiben und dokumentieren](04g-quantitativ-schreiben-und-dokumentieren.md) |
@@ -47,7 +47,7 @@ Skript und Codebook gibst du in allen Formaten ab.
 
 **Analyse**
 
-- [ ] Passt das Verfahren zum Skalenniveau und zur Frage? → [4](04d-quantitativ-analyse.md#passt-das-verfahren-zu-deinen-daten)
+- [ ] Ist mein Verfahren das einfachste, das meine Frage beantwortet, und passt es zum Skalenniveau? → [4](04d-quantitativ-analyse.md#passt-das-verfahren-zu-deinen-daten)
 - [ ] Habe ich möglicherweise verwendete Kontrollvariablen begründet und die Überlappung der verglichenen Gruppen geprüft? → [4](04d-quantitativ-analyse.md#kontrollvariablen-begründen)
 - [ ] Sind geclusterte Daten in den Standardfehlern berücksichtigt und gepaarte Daten als Paare analysiert? → [4](04d-quantitativ-analyse.md#sind-die-beobachtungen-unabhängig)
 - [ ] Nenne ich die Zahl der Tests, vergleiche Subgruppen direkt und teste zweiseitig, wenn keine Richtung vorab feststand? → [4](04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan)
@@ -86,7 +86,7 @@ Ich gebe hier Kapitelnummern statt Seitenzahlen an, weil sich Seitenzahlen zwisc
 |---|---|---|
 | Der Forschungsprozess (PPDAC) | Einleitung | [Übersicht](#der-forschungsprozess) |
 | Absolute und relative Risiken, Rahmung, Balkendiagramme | 1 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#risiken-absolut-und-relativ) |
-| Mittelwert, Median, Streuung; erst zeichnen, dann zusammenfassen | 2 | [4](04d-quantitativ-analyse.md#erst-anschauen-dann-modellieren) |
+| Mittelwert, Median, Streuung; erst zeichnen, dann zusammenfassen | 2 | [4](04d-quantitativ-analyse.md#erst-anschauen-dann-rechnen) |
 | Von der Stichprobe zur Population; Frageformulierung | 3 | [3](04c-quantitativ-daten-pruefen.md#wer-ist-in-den-daten-wer-fehlt) |
 | Confounding, umgekehrte Kausalität, Designs, Bradford Hill | 4 | [5](04e-quantitativ-schlussfolgern.md#kausale-aussagen-nur-mit-passendem-design) |
 | Regression, Koeffizienten, Regression zur Mitte | 5 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#koeffizienten-als-unterschiede-zwischen-fällen-lesen), [5](04e-quantitativ-schlussfolgern.md#typische-fehlschlüsse) |
@@ -119,7 +119,7 @@ Kapitel 13 enthält außerdem zehn Fragen, mit denen du jede statistische Behaup
 | Messen, Vorhersagen, Erklären | 1, 5 | [1](04a-quantitativ-frage-und-plan.md#welche-frage-welche-zielgröße) |
 | Kausale Aussagen; interne und externe Validität; Experiment und Beobachtungsdaten | 2, 5 | [5](04e-quantitativ-schlussfolgern.md#kausale-aussagen-nur-mit-passendem-design) |
 | Zufallsstichproben und wie sie scheitern | 3 | [3](04c-quantitativ-daten-pruefen.md#wer-ist-in-den-daten-wer-fehlt) |
-| Histogramme, Mittelwert, Median, Standardabweichung | 3 | [4](04d-quantitativ-analyse.md#erst-anschauen-dann-modellieren) |
+| Histogramme, Mittelwert, Median, Standardabweichung | 3 | [4](04d-quantitativ-analyse.md#erst-anschauen-dann-rechnen) |
 | Fehlende Werte | 3, 7 | [3](04c-quantitativ-daten-pruefen.md#fehlende-werte) |
 | Confounder, Mechanismen, Überlappung | 5 | [4](04d-quantitativ-analyse.md#kontrollvariablen-begründen) |
 | Einheiten, Prozent und Prozentpunkte, Log-Modelle | 1, 2, 4 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#der-vollständige-ergebnissatz) |

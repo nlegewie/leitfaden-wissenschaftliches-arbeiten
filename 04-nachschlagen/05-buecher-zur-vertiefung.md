@@ -54,7 +54,7 @@ Gesamtdarstellungen, die alle Schritte einer empirischen Untersuchung behandeln,
 
 ### Statistik und Regression
 
-**Zum Einstieg:** Diaz-Bone (2019) für die Grundlagen, danach Gelman, Hill und Vehtari (2020) für Regression.
+**Zum Einstieg:** Diaz-Bone (2019) für die Grundlagen. Wenn du eine Regression brauchst: Gelman, Hill und Vehtari (2020).
 
 | Autor:innen | Jahr | Titel |
 |---|---|---|

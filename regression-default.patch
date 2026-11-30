@@ -1,0 +1,265 @@
+diff --git a/01-anforderungen/05-analyse-und-evidenz.md b/01-anforderungen/05-analyse-und-evidenz.md
+index 9c58996..03e3253 100644
+--- a/01-anforderungen/05-analyse-und-evidenz.md
++++ b/01-anforderungen/05-analyse-und-evidenz.md
+@@ -18,7 +18,7 @@ Achte darauf, dass deine Schlüsse nicht darüber hinausgehen, was Daten und Des
+ Weitere Punkte:
+ 
+ - **Reichweite.** Verallgemeinere nicht aus sehr wenigen Fällen oder aus einer einzigen Studie.
+-- **Effektstärke.** Reflektiere bei statistischen Befunden nicht nur Richtung und Signifikanz, sondern auch **Effektstärke und Erklärungskraft**.
++- **Effektstärke.** Reflektiere bei statistischen Befunden nicht nur Richtung und Signifikanz, sondern auch die **Effektstärke** und, bei Modellen, die **Erklärungskraft**.
+ - **Transparente Kriterien.** Binde wertende Einschätzungen („erfolgreich", „gescheitert", „demokratisch") an **transparente, konsistent angewandte Kriterien**, statt sie zu behaupten.
+ 
+ ---
+diff --git a/03-arbeitstypen/04-quantitative-arbeiten.md b/03-arbeitstypen/04-quantitative-arbeiten.md
+index 593c5e7..bfc5351 100644
+--- a/03-arbeitstypen/04-quantitative-arbeiten.md
++++ b/03-arbeitstypen/04-quantitative-arbeiten.md
+@@ -13,7 +13,7 @@ Viele schwache quantitative Arbeiten springen von der Frage direkt zur Analyse.
+ | **Frage und Plan** | Die Zielgröße in einem Satz ohne Modellnotation benennen; wissen, ob du beschreibst, vorhersagst oder erklärst; Hypothesen vorab festhalten; von Anfang an im Skript arbeiten. | [1 Frage und Plan](04a-quantitativ-frage-und-plan.md) |
+ | **Daten finden oder erheben** | Vorhandene Daten nutzen, Zugang früh klären; bei eigener Erhebung möglichst den Zufall auswählen lassen und die Rekrutierung offenlegen. | [2 Daten finden oder erheben](04b-quantitativ-daten-finden-und-erheben.md) |
+ | **Daten prüfen und aufbereiten** | Wer steckt in den Daten, wer fehlt? Was genau wurde gemessen? Jeden Aufbereitungsschritt mit Fallzahlen dokumentieren. | [3 Daten prüfen und aufbereiten](04c-quantitativ-daten-pruefen.md) |
+-| **Analyse** | Erst anschauen, dann modellieren; Verfahren passend zu Frage und Skalenniveau; Kontrollvariablen begründen; p-Werte und Intervalle richtig lesen; viele Tests offenlegen. Analysewerkzeuge so simpel wie möglich und so komplex wie nötig. | [4 Analyse](04d-quantitativ-analyse.md) |
++| **Analyse** | Erst anschauen, dann rechnen; das einfachste Verfahren wählen, das die Frage beantwortet und zum Skalenniveau passt; Kontrollvariablen begründen, falls du welche brauchst; p-Werte und Intervalle richtig lesen; viele Tests offenlegen. | [4 Analyse](04d-quantitativ-analyse.md) |
+ | **Schlussfolgern** | Aussagen an das Design anpassen: keine Kausalsprache für Zusammenhänge, keine Aussagen über Personen aus Gruppendaten; Grenzen konkret und mit Richtung der Verzerrung. | [5 Schlussfolgern](04e-quantitativ-schlussfolgern.md) |
+ | **Darstellen** | Größe mit Einheit und Unsicherheit berichten (Prozentpunkte, Ausgangswerte, n); ehrliche Abbildungen. | [6 Zahlen, Tabellen, Abbildungen](04f-quantitativ-zahlen-tabellen-abbildungen.md) |
+ | **Schreiben und abgeben** | Methodenteil, der Wiederholung erlaubt; Titel und Schluss nicht stärker als die Ergebnisse; Skript und Codebook abgeben. | [7 Schreiben und dokumentieren](04g-quantitativ-schreiben-und-dokumentieren.md) |
+@@ -47,7 +47,7 @@ Skript und Codebook gibst du in allen Formaten ab.
+ 
+ **Analyse**
+ 
+-- [ ] Passt das Verfahren zum Skalenniveau und zur Frage? → [4](04d-quantitativ-analyse.md#passt-das-verfahren-zu-deinen-daten)
++- [ ] Ist mein Verfahren das einfachste, das meine Frage beantwortet, und passt es zum Skalenniveau? → [4](04d-quantitativ-analyse.md#passt-das-verfahren-zu-deinen-daten)
+ - [ ] Habe ich möglicherweise verwendete Kontrollvariablen begründet und die Überlappung der verglichenen Gruppen geprüft? → [4](04d-quantitativ-analyse.md#kontrollvariablen-begründen)
+ - [ ] Sind geclusterte Daten in den Standardfehlern berücksichtigt und gepaarte Daten als Paare analysiert? → [4](04d-quantitativ-analyse.md#sind-die-beobachtungen-unabhängig)
+ - [ ] Nenne ich die Zahl der Tests, vergleiche Subgruppen direkt und teste zweiseitig, wenn keine Richtung vorab feststand? → [4](04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan)
+@@ -86,7 +86,7 @@ Ich gebe hier Kapitelnummern statt Seitenzahlen an, weil sich Seitenzahlen zwisc
+ |---|---|---|
+ | Der Forschungsprozess (PPDAC) | Einleitung | [Übersicht](#der-forschungsprozess) |
+ | Absolute und relative Risiken, Rahmung, Balkendiagramme | 1 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#risiken-absolut-und-relativ) |
+-| Mittelwert, Median, Streuung; erst zeichnen, dann zusammenfassen | 2 | [4](04d-quantitativ-analyse.md#erst-anschauen-dann-modellieren) |
++| Mittelwert, Median, Streuung; erst zeichnen, dann zusammenfassen | 2 | [4](04d-quantitativ-analyse.md#erst-anschauen-dann-rechnen) |
+ | Von der Stichprobe zur Population; Frageformulierung | 3 | [3](04c-quantitativ-daten-pruefen.md#wer-ist-in-den-daten-wer-fehlt) |
+ | Confounding, umgekehrte Kausalität, Designs, Bradford Hill | 4 | [5](04e-quantitativ-schlussfolgern.md#kausale-aussagen-nur-mit-passendem-design) |
+ | Regression, Koeffizienten, Regression zur Mitte | 5 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#koeffizienten-als-unterschiede-zwischen-fällen-lesen), [5](04e-quantitativ-schlussfolgern.md#typische-fehlschlüsse) |
+@@ -119,7 +119,7 @@ Kapitel 13 enthält außerdem zehn Fragen, mit denen du jede statistische Behaup
+ | Messen, Vorhersagen, Erklären | 1, 5 | [1](04a-quantitativ-frage-und-plan.md#welche-frage-welche-zielgröße) |
+ | Kausale Aussagen; interne und externe Validität; Experiment und Beobachtungsdaten | 2, 5 | [5](04e-quantitativ-schlussfolgern.md#kausale-aussagen-nur-mit-passendem-design) |
+ | Zufallsstichproben und wie sie scheitern | 3 | [3](04c-quantitativ-daten-pruefen.md#wer-ist-in-den-daten-wer-fehlt) |
+-| Histogramme, Mittelwert, Median, Standardabweichung | 3 | [4](04d-quantitativ-analyse.md#erst-anschauen-dann-modellieren) |
++| Histogramme, Mittelwert, Median, Standardabweichung | 3 | [4](04d-quantitativ-analyse.md#erst-anschauen-dann-rechnen) |
+ | Fehlende Werte | 3, 7 | [3](04c-quantitativ-daten-pruefen.md#fehlende-werte) |
+ | Confounder, Mechanismen, Überlappung | 5 | [4](04d-quantitativ-analyse.md#kontrollvariablen-begründen) |
+ | Einheiten, Prozent und Prozentpunkte, Log-Modelle | 1, 2, 4 | [6](04f-quantitativ-zahlen-tabellen-abbildungen.md#der-vollständige-ergebnissatz) |
+diff --git a/03-arbeitstypen/04a-quantitativ-frage-und-plan.md b/03-arbeitstypen/04a-quantitativ-frage-und-plan.md
+index 06ca849..c7cb3b1 100644
+--- a/03-arbeitstypen/04a-quantitativ-frage-und-plan.md
++++ b/03-arbeitstypen/04a-quantitativ-frage-und-plan.md
+@@ -21,14 +21,14 @@ Diese Seite behandelt Aspekte und Arbeitsschritte vor der Analyse:
+ | **Vorhersagen** | Wer wird voraussichtlich X tun? | Wie gut das Modell bei Fällen trifft, die nicht in die Schätzung eingegangen sind |
+ | **Erklären** | Bewirkt X eine Veränderung in Y? | Ob die verglichenen Gruppen wirklich vergleichbar sind |
+ 
+-Dieselbe Regression kann allen drei Zielen dienen. Das Ziel entscheidet, wie du sie liest und was ein gutes Modell ist. Für eine Vorhersage zählt, wie gut das Modell neue Fälle vorhersagt (Trefferquote oder Vorhersagefehler). Für eine kausale Frage ist die Erklärungskraft (R²) dagegen nebensächlich. Einordnen solltest du sie trotzdem (siehe [Größe, nicht nur Signifikanz](04f-quantitativ-zahlen-tabellen-abbildungen.md#größe-nicht-nur-signifikanz)). Kausale Analysen sind anspruchsvoll und für eine Hausarbeit oder eine BA-Arbeit oft zu ambitioniert. **Eine gute beschreibende Arbeit ist besser als eine schwache kausale.**
++Dasselbe Verfahren kann allen drei Zielen dienen, eine Kreuztabelle ebenso wie eine Regression. Das Ziel entscheidet, wie du das Ergebnis liest. Für eine beschreibende Frage reichen oft Anteile, Mittelwerte und ihre Unterschiede zwischen Gruppen. Wenn du ein Modell schätzt, entscheidet das Ziel auch, was ein gutes Modell ist. Für eine Vorhersage zählt, wie gut das Modell neue Fälle vorhersagt (Trefferquote oder Vorhersagefehler). Für eine kausale Frage ist die Erklärungskraft (R²) dagegen nebensächlich. Einordnen solltest du sie trotzdem (siehe [Größe, nicht nur Signifikanz](04f-quantitativ-zahlen-tabellen-abbildungen.md#größe-nicht-nur-signifikanz)). Kausale Analysen sind anspruchsvoll und für eine Hausarbeit oder eine BA-Arbeit oft zu ambitioniert. **Eine gute beschreibende Arbeit ist besser als eine schwache kausale.**
+ 
+ > [!IMPORTANT]
+-> Bevor du ein Modell rechnest, formuliere die **Zielgröße deiner Analyse** **in Worten, ohne jede Modellnotation**. Die Zielgröße (englisch *estimand*) ist der Vergleich, den du schätzen willst, nicht die abhängige Variable. Frage dich, über welche Einheiten, in welcher Population, welcher Vergleich, zu welchem Zeitpunkt stattfinden soll. Zum Beispiel:
++> Bevor du irgendetwas rechnest, formuliere die **Zielgröße deiner Analyse** **in Worten, ohne jede Modellnotation**. Die Zielgröße (englisch *estimand*) ist der Vergleich, den du schätzen willst, nicht die abhängige Variable. Frage dich, über welche Einheiten, in welcher Population, welcher Vergleich, zu welchem Zeitpunkt stattfinden soll. Zum Beispiel:
+ >
+ > „Der Unterschied im Vertrauen in Institutionen zwischen ostdeutschen Befragten mit und ohne Vereinsmitgliedschaft, im Jahr 2023."
+ >
+-> Erst danach überlegst du, welches statistische Verfahren diese Größe unter welchen Annahmen schätzen kann. Wenn du diesen Satz nicht formulieren kannst, hast du meist noch keine Forschungsfrage, sondern nur ein Thema oder eine Variablenliste.
++> Erst danach überlegst du, welches statistische Verfahren diese Größe unter welchen Annahmen schätzen kann. Für das Beispiel reicht ein Vergleich zweier Mittelwerte. Eine Regression brauchst du erst, wenn du etwa Alter oder Bildung konstant halten willst. Wenn du diesen Satz nicht formulieren kannst, hast du meist noch keine Forschungsfrage, sondern nur ein Thema oder eine Variablenliste.
+ 
+ <details>
+ <summary><b>Vertiefung:</b> Warum der Umweg über die Zielgröße lohnt</summary>
+@@ -69,7 +69,7 @@ Eine explorative Arbeit formuliert statt Hypothesen offene Forschungsfragen. Hal
+ 
+ Beides ist legitim. Problematisch ist nur, explorativ vorzugehen und das Ergebnis dann so darzustellen, als hättest du es von Anfang an vorhergesagt (im Englischen *HARKing*, „hypothesising after the results are known"). Was sich dadurch in der Analyse ändert, steht unter [Viele Tests, Subgruppen, Abweichungen vom Plan](04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan).
+ 
+-**Plane die Analyse, bevor du sie rechnest.** Halte fest, welche Vergleiche dich interessieren, welche Kontrollvariablen du aufnimmst, wie du zentrale Variablen kodierst und welche Fälle du ausschließt. Viele kleine Entscheidungen, die erst nach einem Blick auf die Ergebnisse fallen, schieben Befunde in Richtung Signifikanz, auch ohne böse Absicht.
++**Plane die Analyse, bevor du sie rechnest.** Halte fest, welche Vergleiche dich interessieren, welche Kontrollvariablen du gegebenenfalls aufnimmst, wie du zentrale Variablen kodierst und welche Fälle du ausschließt. Viele kleine Entscheidungen, die erst nach einem Blick auf die Ergebnisse fallen, schieben Befunde in Richtung Signifikanz, auch ohne böse Absicht.
+ 
+ <details>
+ <summary><b>Vertiefung (vor allem für MA-Arbeiten):</b> Präregistrierung</summary>
+@@ -85,7 +85,7 @@ Du kannst deinen Analyseplan vorab mit Zeitstempel hinterlegen, etwa beim Open S
+ **Rechne in einem Skript (R, Stata, SPSS-Syntax, Python), nicht durch Klicken.** Jede Zahl in deiner Arbeit sollte aus dem Skript stammen. Warum das wichtig ist, zeigt ein bekanntes Beispiel. Reinhart und Rogoff (2010) veröffentlichten einen einflussreichen ökonomischen Aufsatz zur Staatsverschuldung. Ein Doktorand rechnete ihn für eine Seminaraufgabe nach. Er fand unter anderem einen Tabellenkalkulationsfehler, durch den fünf Länder in der Berechnung fehlten (Herndon, Ash und Pollin 2014). Ein Skript macht solche Fehler auffindbar.
+ 
+ - **Lass die Rohdaten unangetastet.** Arbeite mit einer Kopie. Alle Umkodierungen macht das Skript.
+-- **Gliedere und kommentiere das Skript:** Datenaufbereitung, Deskription, Modelle, Abbildungen. Es muss nach einem Neustart von oben bis unten durchlaufen.
++- **Gliedere und kommentiere das Skript:** Datenaufbereitung, Deskription, Analyse, Abbildungen. Es muss nach einem Neustart von oben bis unten durchlaufen.
+ - **Setze einen Startwert,** wenn irgendetwas zufällig ist (Bootstrap, Simulation, multiple Imputation, Zufallsauswahl), in R mit `set.seed()`, und nenne ihn, damit jede Zahl exakt reproduzierbar ist.
+ - **Notiere Software- und Paketversionen** (in R etwa mit `sessionInfo()`). Sie gehören in die [Dokumentation](04g-quantitativ-schreiben-und-dokumentieren.md#dokumentation).
+ 
+diff --git a/03-arbeitstypen/04c-quantitativ-daten-pruefen.md b/03-arbeitstypen/04c-quantitativ-daten-pruefen.md
+index 93dffee..1a5d72f 100644
+--- a/03-arbeitstypen/04c-quantitativ-daten-pruefen.md
++++ b/03-arbeitstypen/04c-quantitativ-daten-pruefen.md
+@@ -55,7 +55,7 @@ Solche Auffälligkeiten sagen etwas über die Messqualität und gehören in die
+ | Ausgangsdatensatz | 5.000 |
+ | nur Befragte in Ostdeutschland | 1.600 |
+ | gültige Angabe zum Vertrauen | 1.520 |
+-| gültige Angaben zu allen Kontrollvariablen | 1.410 |
++| gültige Angabe zur Vereinsmitgliedschaft | 1.410 |
+ 
+ *(Beispiel mit erfundenen Zahlen)*
+ 
+diff --git a/03-arbeitstypen/04d-quantitativ-analyse.md b/03-arbeitstypen/04d-quantitativ-analyse.md
+index 3ffec4f..f1f5465 100644
+--- a/03-arbeitstypen/04d-quantitativ-analyse.md
++++ b/03-arbeitstypen/04d-quantitativ-analyse.md
+@@ -4,9 +4,9 @@
+ 
+ Die Hinweise auf dieser Seite gelten für konfirmatorische und explorative Analysen gleichermaßen. Eine Ausnahme gibt es: Wie du mit vielen Tests, Subgruppen und Abweichungen vom Plan umgehst und wie du dann p-Werte liest, hängt davon ab, ob deine Hypothesen vorher feststanden. Das steht unter [Viele Tests, Subgruppen, Abweichungen vom Plan](#viele-tests-subgruppen-abweichungen-vom-plan). Ob deine Arbeit konfirmatorisch oder explorativ ist, hast du [in der Planung](04a-quantitativ-frage-und-plan.md#hypothesen-vorab-festhalten) entschieden.
+ 
+-## Erst anschauen, dann modellieren
++## Erst anschauen, dann rechnen
+ 
+-**Geh in dieser Reihenfolge vor: erst einzelne Variablen, dann Zusammenhänge zwischen zwei Variablen, dann multivariate Modelle.** Viele Fehler zeigen sich schon in einem einfachen Histogramm oder einer Häufigkeitstabelle: Kodierfehler, nicht als fehlend markierte Codes wie 99, stark schiefe Verteilungen. Sehr unterschiedliche Muster können denselben Mittelwert, dieselbe Standardabweichung und dieselbe Korrelation haben. Erst eine Abbildung zeigt den Unterschied.
++**Geh in dieser Reihenfolge vor: erst einzelne Variablen, dann Zusammenhänge zwischen zwei Variablen, dann, falls deine Frage es verlangt, Analysen mit mehreren Variablen.** Oft beantwortet schon der zweite Schritt deine Frage. Viele Fehler zeigen sich schon in einem einfachen Histogramm oder einer Häufigkeitstabelle: Kodierfehler, nicht als fehlend markierte Codes wie 99, stark schiefe Verteilungen. Sehr unterschiedliche Muster können denselben Mittelwert, dieselbe Standardabweichung und dieselbe Korrelation haben. Erst eine Abbildung zeigt den Unterschied.
+ 
+ Berichte Mittelwerte, Anteile und Effektstärken (etwa Prozentpunktdifferenzen, Cohens d, Cramérs V) auch dann, wenn du anschließend testest. Sie beschreiben deine Daten, unabhängig davon, wie die Stichprobe zustande kam. Ob sie über deine Stichprobe hinaus gelten, sagen sie allerdings nicht.
+ 
+@@ -19,7 +19,17 @@ Berichte Mittelwerte, Anteile und Effektstärken (etwa Prozentpunktdifferenzen,
+ 
+ ## Passt das Verfahren zu deinen Daten?
+ 
+-**Wähle das Verfahren, weil es zur Frage und zu den Daten passt, nicht weil es anspruchsvoll aussieht.** Eine gut erklärte Kreuztabelle oder ein Mittelwertvergleich kann die richtige Antwort sein. Passen zwei Verfahren gleich gut, nimm das einfachere.
++**Nimm das einfachste Verfahren, das deine Frage beantwortet.** Eine Regression ist nicht der Normalfall, sondern ein Werkzeug für bestimmte Fragen. Viele Fragen beantwortest du mit einer gut erklärten Kreuztabelle, einem Vergleich von Anteilen oder Mittelwerten oder einer Korrelation. Das gilt besonders für Hausarbeiten. Einfache Verfahren haben zwei Vorteile: Du machst weniger Fehler, und deine Leser:innen verstehen das Ergebnis sofort. Ein aufwendiges Verfahren bringt keinen Pluspunkt, wenn ein einfaches die Frage ebenso gut beantwortet.
++
++| Deine Frage | Oft reicht |
++|---|---|
++| Wie verbreitet ist X? | Anteil oder Mittelwert mit Konfidenzintervall |
++| Unterscheiden sich Gruppen in einem kategorialen Merkmal? | Kreuztabelle, Differenz in Prozentpunkten, χ²-Test |
++| Unterscheiden sich Gruppen in einem metrischen Merkmal? | Vergleich von Mittelwerten oder Medianen, t-Test |
++| Hängen zwei geordnete oder metrische Merkmale zusammen? | Streudiagramm, Korrelation (Pearson oder Spearman) |
++| Hat sich X über die Zeit verändert? | Werte je Jahr als Linie, Differenz zwischen Zeitpunkten |
++
++**Eine Regression brauchst du vor allem in drei Fällen:** (1) Du willst einen Zusammenhang beschreiben, während du andere Merkmale konstant hältst. (2) Du willst mehrere erklärende Variablen zugleich betrachten. (3) Du willst vorhersagen. Berichte auch dann zuerst den einfachen Vergleich. Er zeigt, wie viel die Kontrollvariablen am Ergebnis ändern.
+ 
+ > [!WARNING]
+ > Prüfe, ob ein Verfahren tatsächlich das misst, was du wissen willst, und ob es zum **Skalenniveau** deiner Variablen passt. Beispiel: **Cramérs V** behandelt beide Variablen als **nominal** und ignoriert die **Reihenfolge** ordinaler Kategorien. Ein Muster, in dem die Zustimmung mit der Bildung stetig steigt, und ein Muster ohne jede Ordnung können denselben Wert ergeben. Für ordinale Variablen eignen sich Rangkorrelationen (Spearmans ρ, Kendalls τ) oder Modelle für geordnete Kategorien besser.
+@@ -36,7 +46,11 @@ Berichte Mittelwerte, Anteile und Effektstärken (etwa Prozentpunktdifferenzen,
+ 
+ ## Kontrollvariablen begründen
+ 
+-**Wähle Kontrollvariablen nach Überlegung, nicht danach, was im Datensatz steht.** Frag bei jeder Kontrolle: Könnte sie sowohl meine erklärende als auch meine abhängige Variable beeinflussen? Dann ist sie ein Confounder (eine Drittvariable, die beide beeinflusst) und gehört ins Modell.
++Kontrollvariablen brauchst du nur, wenn du einen Zusammenhang bei gleichbleibenden anderen Merkmalen betrachten willst. Für eine beschreibende Frage brauchst du oft keine.
++
++**Wähle Kontrollvariablen nach Überlegung, nicht danach, was im Datensatz steht.** Frag bei jeder Kontrolle: Könnte sie sowohl meine erklärende als auch meine abhängige Variable beeinflussen? Dann ist sie ein Confounder (eine Drittvariable, die beide beeinflusst) und gehört in die Analyse.
++
++**Kontrollieren geht auch ohne Regression.** Bei einer oder zwei kategorialen Kontrollvariablen kannst du den Vergleich getrennt in jeder Kategorie rechnen, etwa getrennt für Ost und West. Das ist oft anschaulicher als ein Koeffizient.
+ 
+ - **Kontrolliere nicht für Variablen, die auf dem Wirkungsweg liegen** (Mediatoren) oder Folgen der abhängigen Variable sind, es sei denn, genau das ist deine Frage. Was du konstant hältst, entscheidet, welche Frage du beantwortest.
+ - **Kontrollieren kann einen Zusammenhang auch vergrößern.** Ein Confounder, der in die Gegenrichtung wirkt, verdeckt einen Teil des Zusammenhangs, bis du ihn konstant hältst.
+@@ -66,7 +80,7 @@ Berichte Mittelwerte, Anteile und Effektstärken (etwa Prozentpunktdifferenzen,
+ 
+ ## Modellannahmen prüfen
+ 
+-**Prüfe die Annahmen deines Modells, so weit es geht, grafisch:** Residuenplots für Linearität, Streuung und einflussreiche Fälle. Kollinearität zwischen erklärenden Variablen prüfst du über Korrelationen oder Varianzinflationsfaktoren (VIF). Nicht alle Annahmen wiegen gleich:
++**Wenn du eine Regression rechnest, prüfe ihre Annahmen, so weit es geht, grafisch:** Residuenplots für Linearität, Streuung und einflussreiche Fälle. Kollinearität zwischen erklärenden Variablen prüfst du über Korrelationen oder Varianzinflationsfaktoren (VIF). Nicht alle Annahmen wiegen gleich:
+ 
+ - **Linearität und unabhängige Beobachtungen** sind am wichtigsten.
+ - **Normalverteilte Residuen** spielen in größeren Stichproben kaum eine Rolle. Ein formaler Normalverteilungstest bringt wenig.
+@@ -120,13 +134,13 @@ Was daraus folgt, hängt davon ab, ob deine Hypothesen vorher feststanden:
+ 
+ **Muster, die dir erst beim Hinsehen auffallen, kannst du nicht an denselben Daten testen.** Wenn dir ein Cluster oder ein Unterschied ins Auge springt, sagt ein Test darauf wenig: Ein anderes Muster an anderer Stelle wäre dir genauso aufgefallen.
+ 
+-**Vergleiche Subgruppen direkt.** „Bei Frauen signifikant, bei Männern nicht signifikant" zeigt nicht, dass sich der Zusammenhang zwischen Frauen und Männern unterscheidet. Der Unterschied zwischen „signifikant" und „nicht signifikant" ist oft selbst nicht signifikant. Teste den Unterschied direkt, etwa mit einem Interaktionsterm.
++**Vergleiche Subgruppen direkt.** „Bei Frauen signifikant, bei Männern nicht signifikant" zeigt nicht, dass sich der Zusammenhang zwischen Frauen und Männern unterscheidet. Der Unterschied zwischen „signifikant" und „nicht signifikant" ist oft selbst nicht signifikant. Teste den Unterschied direkt: Berechne, wie stark sich der Zusammenhang zwischen den Subgruppen unterscheidet, und gib dafür ein Intervall an. In einer Regression geht das mit einem Interaktionsterm.
+ 
+ **Bleib beim Plan, und sag es, wenn du abweichst.** Kleine Entscheidungen nach einem Blick auf die Ergebnisse (wann du aufhörst zu erheben, welche Fälle du ausschließt, welche Kontrollen du ergänzt, wie du eine Variable gruppierst) schieben Befunde in Richtung Signifikanz. Probiere nicht viele Spezifikationen aus, um nur die zu berichten, die „funktioniert". Wenn du erst nach einem Blick auf die Daten auf einen einseitigen Test umsteigst, verdoppelst du die Rate falscher Befunde.
+ 
+ ## Belastbarkeit prüfen
+ 
+-**Prüfe in Robustheitsprüfungen Entscheidungen, die auch anders hätten ausfallen können** (andere Kodierung, andere Stichprobenabgrenzung, anderes Modell). Berichte die Ergebnisse, mindestens im Anhang. Wie viel solche Entscheidungen ausmachen, zeigt eine Studie von Breznau et al. (2022). Dort prüften 73 Forschungsteams mit denselben Daten dieselbe Hypothese: ob Einwanderung die Unterstützung für Sozialpolitik verringert. Jedes Team traf andere, jeweils vertretbare Entscheidungen, und die Ergebnisse lagen weit auseinander.
++**Prüfe in Robustheitsprüfungen Entscheidungen, die auch anders hätten ausfallen können** (andere Kodierung, andere Stichprobenabgrenzung, anderes Verfahren). Berichte die Ergebnisse, mindestens im Anhang. Wie viel solche Entscheidungen ausmachen, zeigt eine Studie von Breznau et al. (2022). Dort prüften 73 Forschungsteams mit denselben Daten dieselbe Hypothese: ob Einwanderung die Unterstützung für Sozialpolitik verringert. Jedes Team traf andere, jeweils vertretbare Entscheidungen, und die Ergebnisse lagen weit auseinander.
+ 
+ <details>
+ <summary><b>Vertiefung (vor allem für MA-Arbeiten):</b> Bootstrap und Permutationstest</summary>
+diff --git a/03-arbeitstypen/04f-quantitativ-zahlen-tabellen-abbildungen.md b/03-arbeitstypen/04f-quantitativ-zahlen-tabellen-abbildungen.md
+index 7e1f333..756f6fa 100644
+--- a/03-arbeitstypen/04f-quantitativ-zahlen-tabellen-abbildungen.md
++++ b/03-arbeitstypen/04f-quantitativ-zahlen-tabellen-abbildungen.md
+@@ -8,7 +8,7 @@ Diese Seite behandelt, wie du Ergebnisse so berichtest, dass Leser:innen sie ric
+ 
+ **Berichte, wie groß ein Ergebnis ist, nicht nur, ob es signifikant ist.** Gib die Schätzung in den ursprünglichen Einheiten an (Euro, Jahre, Prozentpunkte) und sag, ob der Unterschied inhaltlich ins Gewicht fällt. Bei sehr großen Stichproben werden auch winzige, unwichtige Unterschiede signifikant.
+ 
+-**Ein niedriges R² ist bei Individualdaten normal.** Den größten Teil der Unterschiede zwischen Menschen erklärt kein gemessener Faktor. Ein niedriges R² macht einen Zusammenhang nicht unwichtig, und ein hohes R² macht ihn nicht kausal. Die Erklärungskraft zu reflektieren (siehe [Aussagen im Rahmen der Evidenz](../01-anforderungen/05-analyse-und-evidenz.md#aussagen-im-rahmen-der-evidenz)) heißt also: R² einordnen, nicht maximieren.
++**Wenn du eine Regression rechnest: Ein niedriges R² ist bei Individualdaten normal.** Den größten Teil der Unterschiede zwischen Menschen erklärt kein gemessener Faktor. Ein niedriges R² macht einen Zusammenhang nicht unwichtig, und ein hohes R² macht ihn nicht kausal. Die Erklärungskraft zu reflektieren (siehe [Aussagen im Rahmen der Evidenz](../01-anforderungen/05-analyse-und-evidenz.md#aussagen-im-rahmen-der-evidenz)) heißt also: R² einordnen, nicht maximieren.
+ 
+ ## Der vollständige Ergebnissatz
+ 
+@@ -73,9 +73,9 @@ Die Regeln für logarithmierte Variablen setzen den natürlichen Logarithmus vor
+ **Mach Tabellen lesbar:**
+ 
+ - klare Variablenbezeichnungen (nicht `v231_rec`) und Einheiten
+-- die Referenzkategorie kategorialer Variablen
++- in Regressionstabellen die Referenzkategorie kategorialer Variablen
+ - n
+-- eine Anmerkung, was die Zahlen sind (Koeffizienten, Standardfehler in Klammern, Konfidenzintervalle …)
++- eine Anmerkung, was die Zahlen sind (Anteile, Mittelwerte, Koeffizienten; Standardfehler in Klammern, Konfidenzintervalle …)
+ - nichts, was niemand braucht. Ausführliche Ausgaben gehören in den [Anhang](../01-anforderungen/08-formales.md#anhang).
+ 
+ Ordne Kategorien nach ihrer Bedeutung: Antworten auf einer Skala (stimme zu … stimme nicht zu) in der Reihenfolge der Skala, andere Kategorien nach Größe, nie alphabetisch, nur weil die Software es so macht. Das gilt auch für Abbildungen.
+@@ -98,7 +98,7 @@ Ordne Kategorien nach ihrer Bedeutung: Antworten auf einer Skala (stimme zu …
+ 
+ **Zeig bei kleinen oder seltenen Gruppen das Rauschen.** Raten kleiner Einheiten (Kreise, Schulen, kleine Subgruppen) streuen zufallsbedingt stärker. Ein Diagramm der Rate gegen die Gruppengröße, mit dem zufällig zu erwartenden Bereich (*Funnel Plot*), verhindert, dass du Zufallsextreme als Befunde liest. Dasselbe gilt für Ranglisten: Wenn sich die Intervalle weit überlappen, ist die Reihenfolge weitgehend Zufall.
+ 
+-**Erwäge Koeffizientenplots statt Regressionstabellen im Haupttext,** mit der vollständigen Tabelle im Anhang.
++**Wenn du Regressionen berichtest, erwäge Koeffizientenplots statt Regressionstabellen im Haupttext,** mit der vollständigen Tabelle im Anhang.
+ 
+ ---
+ <!-- nav -->
+diff --git a/03-arbeitstypen/README.md b/03-arbeitstypen/README.md
+index ab8b505..38d9df3 100644
+--- a/03-arbeitstypen/README.md
++++ b/03-arbeitstypen/README.md
+@@ -11,7 +11,7 @@ Was eine gute Analyse ausmacht, hängt vom Typ deiner Arbeit ab. Bevor du anfän
+ | 3.4.1 | [Frage und Plan](04a-quantitativ-frage-und-plan.md) | Art der Frage, Zielgröße, Hypothesen vorab, im Skript arbeiten |
+ | 3.4.2 | [Daten finden oder erheben](04b-quantitativ-daten-finden-und-erheben.md) | Datenquellen, Zugang, eigene Erhebung |
+ | 3.4.3 | [Daten prüfen und aufbereiten](04c-quantitativ-daten-pruefen.md) | Wer fehlt, was misst eine Variable, fehlende Werte |
+-| 3.4.4 | [Analyse](04d-quantitativ-analyse.md) | Verfahren, Kontrollvariablen, p-Werte und Intervalle, viele Tests |
++| 3.4.4 | [Analyse](04d-quantitativ-analyse.md) | Einfaches Verfahren wählen, Kontrollvariablen, p-Werte und Intervalle, viele Tests |
+ | 3.4.5 | [Schlussfolgern](04e-quantitativ-schlussfolgern.md) | Reichweite, Kausalität, typische Fehlschlüsse, Grenzen |
+ | 3.4.6 | [Zahlen, Tabellen, Abbildungen](04f-quantitativ-zahlen-tabellen-abbildungen.md) | Ergebnissätze, Prozentpunkte, Risiken, ehrliche Grafiken |
+ | 3.4.7 | [Schreiben und dokumentieren](04g-quantitativ-schreiben-und-dokumentieren.md) | Methodenteil, Titel und Schluss, Skript und Codebook |
+diff --git a/04-nachschlagen/02-checkliste.md b/04-nachschlagen/02-checkliste.md
+index 0474ec3..41f402e 100644
+--- a/04-nachschlagen/02-checkliste.md
++++ b/04-nachschlagen/02-checkliste.md
+@@ -28,7 +28,7 @@ Die Checkliste fasst die wichtigsten Anforderungen als Fragen zusammen. Jeder Pu
+ - [ ] Theoretisch: Vergleiche ich entlang von Kriterien statt Theorien nacheinander zu referieren? Stelle ich jede Theorie fair dar? → [3.1](../03-arbeitstypen/01-theoretische-arbeiten.md)
+ - [ ] Empirisch: Habe ich meine Fallauswahl nachvollziehbar begründet (Auswahllogik benannt) und die Positionalität meiner Quellen reflektiert? → [3.2](../03-arbeitstypen/02-empirische-arbeiten.md#fallauswahl)
+ - [ ] Empirisch mit Personen: Liegen Einwilligungen vor, sind die Daten pseudonymisiert und sicher gespeichert? → [3.3](../03-arbeitstypen/03-forschungsethik-und-datenschutz.md)
+-- [ ] Quantitativ: Kann ich meine Zielgröße in einem Satz ohne Modellnotation benennen? Passt die Methode zu meinen Daten? Nennt jedes Ergebnis Größe mit Einheit, Unsicherheit und n? Liegen kommentiertes Skript und Codebook vor? Ausführliche Checkliste: → [3.4](../03-arbeitstypen/04-quantitative-arbeiten.md#checkliste-vor-der-abgabe)
++- [ ] Quantitativ: Kann ich meine Zielgröße in einem Satz ohne Modellnotation benennen? Ist meine Methode die einfachste, die meine Frage beantwortet, und passt sie zu meinen Daten? Nennt jedes Ergebnis Größe mit Einheit, Unsicherheit und n? Liegen kommentiertes Skript und Codebook vor? Ausführliche Checkliste: → [3.4](../03-arbeitstypen/04-quantitative-arbeiten.md#checkliste-vor-der-abgabe)
+ - [ ] Qualitativ: Liegen Kodierschema, Interviewleitfaden und eine Konzept-Code-Ankerbeispiel-Tabelle im Anhang? Stehen direkte Zitate aus dem Material im Text? → [3.5](../03-arbeitstypen/05-qualitative-arbeiten.md)
+ - [ ] Qualitativ: Zeige ich Heterogenität im Feld statt „die Befragten" als Block? Bin ich im Interview über die erste Antwort hinausgegangen? → [3.5](../03-arbeitstypen/05-qualitative-arbeiten.md#fünf-kennzeichen-solider-qualitativer-arbeit)
+ 
+diff --git a/04-nachschlagen/03-typische-fehler.md b/04-nachschlagen/03-typische-fehler.md
+index ffcf272..d5a15cc 100644
+--- a/04-nachschlagen/03-typische-fehler.md
++++ b/04-nachschlagen/03-typische-fehler.md
+@@ -49,7 +49,7 @@ Ein Register der häufigsten Schwächen. Jeder Eintrag nennt in einer Zeile, was
+ | Nur Signifikanz berichtet, ohne Größe und Einheit (quantitativ) | Größe in Originaleinheiten, Prozentpunkte statt Prozent, Ausgangswert nennen | [3.4.6](../03-arbeitstypen/04f-quantitativ-zahlen-tabellen-abbildungen.md#der-vollständige-ergebnissatz) |
+ | „Signifikant" als „wichtig", „nicht signifikant" als „kein Effekt" gelesen | Wertebereich angeben, mit dem die Daten vereinbar sind | [3.4.4](../03-arbeitstypen/04d-quantitativ-analyse.md#nicht-signifikant-heißt-nicht-kein-effekt) |
+ | Viele Tests gerechnet, nur die signifikanten berichtet | Zahl der Tests nennen, alle berichten, ggf. korrigieren | [3.4.4](../03-arbeitstypen/04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan) |
+-| Kausale Verben für Zusammenhänge aus Beobachtungsdaten | Koeffizienten als Unterschiede zwischen Fällen lesen | [3.4.5](../03-arbeitstypen/04e-quantitativ-schlussfolgern.md#kausale-aussagen-nur-mit-passendem-design) |
++| Kausale Verben für Zusammenhänge aus Beobachtungsdaten | Zusammenhänge als Unterschiede zwischen Fällen beschreiben | [3.4.5](../03-arbeitstypen/04e-quantitativ-schlussfolgern.md#kausale-aussagen-nur-mit-passendem-design) |
+ | Länder- oder Kreisdaten als Aussagen über Personen gelesen | Ökologischen Fehlschluss vermeiden | [3.4.5](../03-arbeitstypen/04e-quantitativ-schlussfolgern.md#typische-fehlschlüsse) |
+ | Anekdotische statt systematisierte Befunde (qualitativ) | Typologien, Diagramme, Zitatbelege | [3.5](../03-arbeitstypen/05-qualitative-arbeiten.md#im-text) |
+ | „Die Befragten" als Block (qualitativ) | Heterogenität im Feld herausarbeiten | [3.5](../03-arbeitstypen/05-qualitative-arbeiten.md#fünf-kennzeichen-solider-qualitativer-arbeit) |
+diff --git a/04-nachschlagen/05-buecher-zur-vertiefung.md b/04-nachschlagen/05-buecher-zur-vertiefung.md
+index 72f690e..ae58e0f 100644
+--- a/04-nachschlagen/05-buecher-zur-vertiefung.md
++++ b/04-nachschlagen/05-buecher-zur-vertiefung.md
+@@ -54,7 +54,7 @@ Gesamtdarstellungen, die alle Schritte einer empirischen Untersuchung behandeln,
+ 
+ ### Statistik und Regression
+ 
+-**Zum Einstieg:** Diaz-Bone (2019) für die Grundlagen, danach Gelman, Hill und Vehtari (2020) für Regression.
++**Zum Einstieg:** Diaz-Bone (2019) für die Grundlagen. Wenn du eine Regression brauchst: Gelman, Hill und Vehtari (2020).
+ 
+ | Autor:innen | Jahr | Titel |
+ |---|---|---|

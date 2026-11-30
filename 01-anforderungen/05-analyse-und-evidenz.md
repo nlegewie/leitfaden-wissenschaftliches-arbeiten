@@ -18,7 +18,7 @@ Achte darauf, dass deine Schlüsse nicht darüber hinausgehen, was Daten und Des
 Weitere Punkte:
 
 - **Reichweite.** Verallgemeinere nicht aus sehr wenigen Fällen oder aus einer einzigen Studie.
-- **Effektstärke.** Reflektiere bei statistischen Befunden nicht nur Richtung und Signifikanz, sondern auch **Effektstärke und Erklärungskraft**.
+- **Effektstärke.** Reflektiere bei statistischen Befunden nicht nur Richtung und Signifikanz, sondern auch die **Effektstärke** und, bei Modellen, die **Erklärungskraft**.
 - **Transparente Kriterien.** Binde wertende Einschätzungen („erfolgreich", „gescheitert", „demokratisch") an **transparente, konsistent angewandte Kriterien**, statt sie zu behaupten.
 
 ---

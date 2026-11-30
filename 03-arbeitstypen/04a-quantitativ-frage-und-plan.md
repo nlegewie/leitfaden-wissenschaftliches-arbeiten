@@ -21,14 +21,14 @@ Diese Seite behandelt Aspekte und Arbeitsschritte vor der Analyse:
 | **Vorhersagen** | Wer wird voraussichtlich X tun? | Wie gut das Modell bei Fällen trifft, die nicht in die Schätzung eingegangen sind |
 | **Erklären** | Bewirkt X eine Veränderung in Y? | Ob die verglichenen Gruppen wirklich vergleichbar sind |
 
-Dieselbe Regression kann allen drei Zielen dienen. Das Ziel entscheidet, wie du sie liest und was ein gutes Modell ist. Für eine Vorhersage zählt, wie gut das Modell neue Fälle vorhersagt (Trefferquote oder Vorhersagefehler). Für eine kausale Frage ist die Erklärungskraft (R²) dagegen nebensächlich. Einordnen solltest du sie trotzdem (siehe [Größe, nicht nur Signifikanz](04f-quantitativ-zahlen-tabellen-abbildungen.md#größe-nicht-nur-signifikanz)). Kausale Analysen sind anspruchsvoll und für eine Hausarbeit oder eine BA-Arbeit oft zu ambitioniert. **Eine gute beschreibende Arbeit ist besser als eine schwache kausale.**
+Dasselbe Verfahren kann allen drei Zielen dienen, eine Kreuztabelle ebenso wie eine Regression. Das Ziel entscheidet, wie du das Ergebnis liest. Für eine beschreibende Frage reichen oft Anteile, Mittelwerte und ihre Unterschiede zwischen Gruppen. Wenn du ein Modell schätzt, entscheidet das Ziel auch, was ein gutes Modell ist. Für eine Vorhersage zählt, wie gut das Modell neue Fälle vorhersagt (Trefferquote oder Vorhersagefehler). Für eine kausale Frage ist die Erklärungskraft (R²) dagegen nebensächlich. Einordnen solltest du sie trotzdem (siehe [Größe, nicht nur Signifikanz](04f-quantitativ-zahlen-tabellen-abbildungen.md#größe-nicht-nur-signifikanz)). Kausale Analysen sind anspruchsvoll und für eine Hausarbeit oder eine BA-Arbeit oft zu ambitioniert. **Eine gute beschreibende Arbeit ist besser als eine schwache kausale.**
 
 > [!IMPORTANT]
-> Bevor du ein Modell rechnest, formuliere die **Zielgröße deiner Analyse** **in Worten, ohne jede Modellnotation**. Die Zielgröße (englisch *estimand*) ist der Vergleich, den du schätzen willst, nicht die abhängige Variable. Frage dich, über welche Einheiten, in welcher Population, welcher Vergleich, zu welchem Zeitpunkt stattfinden soll. Zum Beispiel:
+> Bevor du irgendetwas rechnest, formuliere die **Zielgröße deiner Analyse** **in Worten, ohne jede Modellnotation**. Die Zielgröße (englisch *estimand*) ist der Vergleich, den du schätzen willst, nicht die abhängige Variable. Frage dich, über welche Einheiten, in welcher Population, welcher Vergleich, zu welchem Zeitpunkt stattfinden soll. Zum Beispiel:
 >
 > „Der Unterschied im Vertrauen in Institutionen zwischen ostdeutschen Befragten mit und ohne Vereinsmitgliedschaft, im Jahr 2023."
 >
-> Erst danach überlegst du, welches statistische Verfahren diese Größe unter welchen Annahmen schätzen kann. Wenn du diesen Satz nicht formulieren kannst, hast du meist noch keine Forschungsfrage, sondern nur ein Thema oder eine Variablenliste.
+> Erst danach überlegst du, welches statistische Verfahren diese Größe unter welchen Annahmen schätzen kann. Für das Beispiel reicht ein Vergleich zweier Mittelwerte. Eine Regression brauchst du erst, wenn du etwa Alter oder Bildung konstant halten willst. Wenn du diesen Satz nicht formulieren kannst, hast du meist noch keine Forschungsfrage, sondern nur ein Thema oder eine Variablenliste.
 
 <details>
 <summary><b>Vertiefung:</b> Warum der Umweg über die Zielgröße lohnt</summary>
@@ -69,7 +69,7 @@ Eine explorative Arbeit formuliert statt Hypothesen offene Forschungsfragen. Hal
 
 Beides ist legitim. Problematisch ist nur, explorativ vorzugehen und das Ergebnis dann so darzustellen, als hättest du es von Anfang an vorhergesagt (im Englischen *HARKing*, „hypothesising after the results are known"). Was sich dadurch in der Analyse ändert, steht unter [Viele Tests, Subgruppen, Abweichungen vom Plan](04d-quantitativ-analyse.md#viele-tests-subgruppen-abweichungen-vom-plan).
 
-**Plane die Analyse, bevor du sie rechnest.** Halte fest, welche Vergleiche dich interessieren, welche Kontrollvariablen du aufnimmst, wie du zentrale Variablen kodierst und welche Fälle du ausschließt. Viele kleine Entscheidungen, die erst nach einem Blick auf die Ergebnisse fallen, schieben Befunde in Richtung Signifikanz, auch ohne böse Absicht.
+**Plane die Analyse, bevor du sie rechnest.** Halte fest, welche Vergleiche dich interessieren, welche Kontrollvariablen du gegebenenfalls aufnimmst, wie du zentrale Variablen kodierst und welche Fälle du ausschließt. Viele kleine Entscheidungen, die erst nach einem Blick auf die Ergebnisse fallen, schieben Befunde in Richtung Signifikanz, auch ohne böse Absicht.
 
 <details>
 <summary><b>Vertiefung (vor allem für MA-Arbeiten):</b> Präregistrierung</summary>
@@ -85,7 +85,7 @@ Du kannst deinen Analyseplan vorab mit Zeitstempel hinterlegen, etwa beim Open S
 **Rechne in einem Skript (R, Stata, SPSS-Syntax, Python), nicht durch Klicken.** Jede Zahl in deiner Arbeit sollte aus dem Skript stammen. Warum das wichtig ist, zeigt ein bekanntes Beispiel. Reinhart und Rogoff (2010) veröffentlichten einen einflussreichen ökonomischen Aufsatz zur Staatsverschuldung. Ein Doktorand rechnete ihn für eine Seminaraufgabe nach. Er fand unter anderem einen Tabellenkalkulationsfehler, durch den fünf Länder in der Berechnung fehlten (Herndon, Ash und Pollin 2014). Ein Skript macht solche Fehler auffindbar.
 
 - **Lass die Rohdaten unangetastet.** Arbeite mit einer Kopie. Alle Umkodierungen macht das Skript.
-- **Gliedere und kommentiere das Skript:** Datenaufbereitung, Deskription, Modelle, Abbildungen. Es muss nach einem Neustart von oben bis unten durchlaufen.
+- **Gliedere und kommentiere das Skript:** Datenaufbereitung, Deskription, Analyse, Abbildungen. Es muss nach einem Neustart von oben bis unten durchlaufen.
 - **Setze einen Startwert,** wenn irgendetwas zufällig ist (Bootstrap, Simulation, multiple Imputation, Zufallsauswahl), in R mit `set.seed()`, und nenne ihn, damit jede Zahl exakt reproduzierbar ist.
 - **Notiere Software- und Paketversionen** (in R etwa mit `sessionInfo()`). Sie gehören in die [Dokumentation](04g-quantitativ-schreiben-und-dokumentieren.md#dokumentation).
 

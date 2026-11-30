@@ -8,7 +8,7 @@ Diese Seite behandelt, wie du Ergebnisse so berichtest, dass Leser:innen sie ric
 
 **Berichte, wie groß ein Ergebnis ist, nicht nur, ob es signifikant ist.** Gib die Schätzung in den ursprünglichen Einheiten an (Euro, Jahre, Prozentpunkte) und sag, ob der Unterschied inhaltlich ins Gewicht fällt. Bei sehr großen Stichproben werden auch winzige, unwichtige Unterschiede signifikant.
 
-**Ein niedriges R² ist bei Individualdaten normal.** Den größten Teil der Unterschiede zwischen Menschen erklärt kein gemessener Faktor. Ein niedriges R² macht einen Zusammenhang nicht unwichtig, und ein hohes R² macht ihn nicht kausal. Die Erklärungskraft zu reflektieren (siehe [Aussagen im Rahmen der Evidenz](../01-anforderungen/05-analyse-und-evidenz.md#aussagen-im-rahmen-der-evidenz)) heißt also: R² einordnen, nicht maximieren.
+**Wenn du eine Regression rechnest: Ein niedriges R² ist bei Individualdaten normal.** Den größten Teil der Unterschiede zwischen Menschen erklärt kein gemessener Faktor. Ein niedriges R² macht einen Zusammenhang nicht unwichtig, und ein hohes R² macht ihn nicht kausal. Die Erklärungskraft zu reflektieren (siehe [Aussagen im Rahmen der Evidenz](../01-anforderungen/05-analyse-und-evidenz.md#aussagen-im-rahmen-der-evidenz)) heißt also: R² einordnen, nicht maximieren.
 
 ## Der vollständige Ergebnissatz
 
@@ -73,9 +73,9 @@ Die Regeln für logarithmierte Variablen setzen den natürlichen Logarithmus vor
 **Mach Tabellen lesbar:**
 
 - klare Variablenbezeichnungen (nicht `v231_rec`) und Einheiten
-- die Referenzkategorie kategorialer Variablen
+- in Regressionstabellen die Referenzkategorie kategorialer Variablen
 - n
-- eine Anmerkung, was die Zahlen sind (Koeffizienten, Standardfehler in Klammern, Konfidenzintervalle …)
+- eine Anmerkung, was die Zahlen sind (Anteile, Mittelwerte, Koeffizienten; Standardfehler in Klammern, Konfidenzintervalle …)
 - nichts, was niemand braucht. Ausführliche Ausgaben gehören in den [Anhang](../01-anforderungen/08-formales.md#anhang).
 
 Ordne Kategorien nach ihrer Bedeutung: Antworten auf einer Skala (stimme zu … stimme nicht zu) in der Reihenfolge der Skala, andere Kategorien nach Größe, nie alphabetisch, nur weil die Software es so macht. Das gilt auch für Abbildungen.
@@ -98,7 +98,7 @@ Ordne Kategorien nach ihrer Bedeutung: Antworten auf einer Skala (stimme zu … 
 
 **Zeig bei kleinen oder seltenen Gruppen das Rauschen.** Raten kleiner Einheiten (Kreise, Schulen, kleine Subgruppen) streuen zufallsbedingt stärker. Ein Diagramm der Rate gegen die Gruppengröße, mit dem zufällig zu erwartenden Bereich (*Funnel Plot*), verhindert, dass du Zufallsextreme als Befunde liest. Dasselbe gilt für Ranglisten: Wenn sich die Intervalle weit überlappen, ist die Reihenfolge weitgehend Zufall.
 
-**Erwäge Koeffizientenplots statt Regressionstabellen im Haupttext,** mit der vollständigen Tabelle im Anhang.
+**Wenn du Regressionen berichtest, erwäge Koeffizientenplots statt Regressionstabellen im Haupttext,** mit der vollständigen Tabelle im Anhang.
 
 ---
 <!-- nav -->
