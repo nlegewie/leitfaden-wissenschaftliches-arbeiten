@@ -17,6 +17,8 @@ Ein Beispiel für eine solche Kette (von oben nach unten rückwärts gerechnet):
 | Analyse abgeschlossen | … |
 | Literatur gesichtet, Frage und Gliederung stehen | … |
 
+**Mach deine Zwischenfristen verbindlich.** Eine Frist, die nur du kennst, verschiebst du leicht. Sag sie jemandem, der nachfragt, am besten anderen, die gerade auch schreiben. Wie das geht, steht unter [Organisiert euch](07-organisiert-euch.md#setzt-euch-gegenseitig-fristen).
+
 **Rechne Puffer ein.** Schätze für jeden Arbeitsschritt, wie lange er dauern wird, und schlag dann **30 % dazu**. Fast alle Arbeitsschritte dauern länger als geplant. Ein Zeitplan ohne Puffer ist deshalb sehr schnell überholt.
 
 **Plane genug Zeit für die Überarbeitung ein.** Der erste Entwurf ist nie gut. Das gilt für alle, die schreiben, auch für Profis. Der erste Entwurf ist dafür da, dass es überhaupt einen Text gibt, an dem du arbeiten kannst. Abgeben solltest du ihn nicht. Bei einer BA-Arbeit solltest du **mindestens zwei Wochen ausschließlich für die Überarbeitung** einplanen, bei Hausarbeiten entsprechend weniger, aber nie nur einen Abend. Was in dieser Zeit passiert, steht unter [Überarbeiten](05-ueberarbeiten.md).

@@ -8,8 +8,9 @@ Dieses Kapitel beschreibt, **wie** du vom ersten Gedanken zur fertigen Arbeit ko
 | 2.2 | [Literaturrecherche](02-literaturrecherche.md) | Wo und wie suchen, Schneeballsystem, KI-Suchwerkzeuge, Zotero |
 | 2.3 | [Lesen und Exzerpieren](03-lesen-und-exzerpieren.md) | Sichten, gezielt und gründlich lesen; Notizen, die Quelle und eigene Gedanken trennen |
 | 2.4 | [Schreiben](04-schreiben.md) | Nicht vorne anfangen, Stichpunkte, Freewriting, der schlechte erste Entwurf |
-| 2.5 | [Überarbeiten](05-ueberarbeiten.md) | Erst das Große, Text liegen lassen, Reverse Outline, Feedback |
+| 2.5 | [Überarbeiten](05-ueberarbeiten.md) | Erst das Große, Text liegen lassen, Reverse Outline, Feedback holen und geben |
 | 2.6 | [KI im Arbeitsprozess](06-ki-im-arbeitsprozess.md) | KI so nutzen, dass du dabei lernst |
+| 2.7 | [Organisiert euch](07-organisiert-euch.md) | Mitstreiter:innen finden, gegenseitige Fristen, über Schwierigkeiten reden, Feedback tauschen |
 
 ## Die Techniken auf einen Blick
 
@@ -28,5 +29,8 @@ Viele dieser Techniken haben Namen, unter denen du mehr darüber findest:
 | „Shitty First Draft" (Lamott) | Erst Text erzeugen, dann verbessern | [2.4](04-schreiben.md#der-erste-entwurf-darf-schlecht-sein) |
 | Reverse Outline | Den roten Faden prüfen | [2.5](05-ueberarbeiten.md#reverse-outline-der-ein-satz-test) |
 | Vergleich mit einem Vorbild | Eigene Schwächen sichtbar machen | [2.5](05-ueberarbeiten.md#mit-einem-vorbild-vergleichen) |
+| Feedback geben | Anderen beim Überarbeiten helfen und dabei selbst lernen | [2.5](05-ueberarbeiten.md#selbst-feedback-geben) |
+| Schreibgruppe mit Check-in | Zwischenfristen verbindlich machen | [2.7](07-organisiert-euch.md#setzt-euch-gegenseitig-fristen) |
+| Gemeinsame Schreibzeiten | Leichter anfangen, dranbleiben | [2.7](07-organisiert-euch.md#setzt-euch-gegenseitig-fristen) |
 
 Die Bücher dazu stehen unter [Weiterführende Literatur](../04-nachschlagen/04-weiterfuehrende-literatur.md).

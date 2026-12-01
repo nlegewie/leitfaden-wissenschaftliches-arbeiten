@@ -37,7 +37,7 @@ Nimm einen guten Fachartikel aus deinem Themenfeld und vergleiche, wie er einen 
 
 ## Andere lesen lassen
 
-Kommiliton:innen, Freund:innen, Familie: Wer deine Arbeit nicht kennt, merkt am schnellsten, wo ein Gedankengang nicht nachvollziehbar ist. Plane dafür **genug Zeit** ein, für die Lesenden (niemand liest 30 Seiten über Nacht) und für dich, um die Rückmeldungen einzuarbeiten.
+Kommiliton:innen, Freund:innen, Familie: Wer deine Arbeit nicht kennt, merkt am schnellsten, wo ein Gedankengang nicht nachvollziehbar ist. Plane dafür **genug Zeit** ein, für die Lesenden (niemand liest 30 Seiten über Nacht) und für dich, um die Rückmeldungen einzuarbeiten. Am besten klappt das im Tausch mit anderen, die gerade auch schreiben (siehe [Organisiert euch](07-organisiert-euch.md#gebt-euch-rückmeldung)).
 
 Hilfreich ist, wenn du sagst, worauf die Lesenden achten sollen, z. B.:
 
@@ -46,6 +46,21 @@ Hilfreich ist, wenn du sagst, worauf die Lesenden achten sollen, z. B.:
 - „Kannst du in zwei Sätzen sagen, was mein Hauptargument ist?"
 
 Die letzte Frage ist besonders aufschlussreich: Wenn die Antwort nicht dem entspricht, was du sagen wolltest, steht es noch nicht deutlich genug im Text.
+
+**Hör zu, statt dich zu verteidigen.** Wenn jemand an einer Stelle hängen bleibt, ist das eine Information über deinen Text, auch wenn du findest, dass dort eigentlich alles steht. Frag nach, bis du verstehst, was passiert ist. Was du davon übernimmst, entscheidest du danach selbst.
+
+## Selbst Feedback geben
+
+Wenn du Texte anderer liest, ist dein Ziel, ihnen beim Überarbeiten zu helfen, nicht, den Text zu benoten. Diese Regeln helfen dabei:
+
+- **Beantworte zuerst die Fragen, die die andere Person gestellt hat.** Sie weiß meist am besten, wo sie unsicher ist.
+- **Beschreib, was beim Lesen passiert ist.** „Hier habe ich den Faden verloren" oder „Ab hier dachte ich, es geht um X" hilft mehr als „unklar". Die Person, die den Text geschrieben hat, kann nicht sehen, was in deinem Kopf passiert. Genau das kannst du ihr zeigen.
+- **Erst das Große, dann das Kleine.** Achte zuerst auf Frage, Argument und Aufbau (siehe [Erst das Große, dann das Kleine](#erst-das-große-dann-das-kleine)). Tippfehler kannst du nebenbei markieren, aber sie sind nicht der Grund, warum jemand dich um Rückmeldung gebeten hat.
+- **Sag auch, was funktioniert.** Und zwar konkret: „Das Beispiel in Absatz 3 hat mir die These klar gemacht." So weiß die andere Person, was sie beim Überarbeiten nicht kaputtmachen sollte.
+- **Wähle aus.** Nenne die zwei oder drei Punkte, die den Text am meisten verbessern würden. Zwanzig Anmerkungen gleicher Gewichtung lassen niemanden wissen, wo er oder sie anfangen soll.
+- **Zeig auf Stellen, aber schreib den Text nicht um.** Du kannst vorschlagen, was fehlt oder wo etwas besser hinpasst. Formulieren muss die andere Person selbst (siehe [Integrität und KI](../01-anforderungen/10-integritaet-und-ki.md)).
+
+Feedback geben lohnt sich auch für dich selbst: An fremden Texten siehst du Schwächen schneller als am eigenen, und danach erkennst du sie auch bei dir.
 
 ## Zum Schluss
 

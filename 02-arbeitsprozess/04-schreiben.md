@@ -29,7 +29,7 @@ Die Schriftstellerin Anne Lamott hat dafür den Begriff **„Shitty First Draft"
 
 ## In festen Zeitfenstern schreiben
 
-Schreib regelmäßig, in deinen produktiven Zeiten, mit Pausen. Mehr dazu unter [Den Tag planen](01-zeitplanung.md#den-tag-planen).
+Schreib regelmäßig, in deinen produktiven Zeiten, mit Pausen. Mehr dazu unter [Den Tag planen](01-zeitplanung.md#den-tag-planen). Mit anderen zusammen fällt das oft leichter (siehe [Organisiert euch](07-organisiert-euch.md#setzt-euch-gegenseitig-fristen)).
 
 ## Wechsel das Medium
 

@@ -54,6 +54,7 @@ Abschnitte, die mit **Vertiefung** gekennzeichnet und eingeklappt sind, richten 
 4. [Schreiben](02-arbeitsprozess/04-schreiben.md)
 5. [Überarbeiten](02-arbeitsprozess/05-ueberarbeiten.md)
 6. [KI im Arbeitsprozess](02-arbeitsprozess/06-ki-im-arbeitsprozess.md)
+7. [Organisiert euch](02-arbeitsprozess/07-organisiert-euch.md): Schreibgruppen, gegenseitige Fristen, Feedback
 
 ### [3 Arbeitstypen](03-arbeitstypen/README.md): was je nach Art der Arbeit gilt
 

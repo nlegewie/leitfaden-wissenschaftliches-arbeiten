@@ -55,4 +55,4 @@ Auch eine theoretische Arbeit muss zu einem Ergebnis kommen können, das du nich
 ---
 <!-- nav -->
 
-← [KI im Arbeitsprozess](../02-arbeitsprozess/06-ki-im-arbeitsprozess.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Empirische Arbeiten](02-empirische-arbeiten.md) →
+← [Organisiert euch](../02-arbeitsprozess/07-organisiert-euch.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Empirische Arbeiten](02-empirische-arbeiten.md) →

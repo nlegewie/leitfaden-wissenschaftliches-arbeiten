@@ -13,4 +13,4 @@ Welche Nutzung von KI-Werkzeugen zulässig ist und wie du sie offenlegst, regelt
 ---
 <!-- nav -->
 
-← [Überarbeiten](05-ueberarbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Theoretische Arbeiten](../03-arbeitstypen/01-theoretische-arbeiten.md) →
+← [Überarbeiten](05-ueberarbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Organisiert euch](07-organisiert-euch.md) →

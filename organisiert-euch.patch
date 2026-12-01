@@ -1,0 +1,193 @@
+diff --git a/02-arbeitsprozess/01-zeitplanung.md b/02-arbeitsprozess/01-zeitplanung.md
+index 5f5bfa2..c41da42 100644
+--- a/02-arbeitsprozess/01-zeitplanung.md
++++ b/02-arbeitsprozess/01-zeitplanung.md
+@@ -17,6 +17,8 @@ Ein Beispiel für eine solche Kette (von oben nach unten rückwärts gerechnet):
+ | Analyse abgeschlossen | … |
+ | Literatur gesichtet, Frage und Gliederung stehen | … |
+ 
++**Mach deine Zwischenfristen verbindlich.** Eine Frist, die nur du kennst, verschiebst du leicht. Sag sie jemandem, der nachfragt, am besten anderen, die gerade auch schreiben. Wie das geht, steht unter [Organisiert euch](07-organisiert-euch.md#setzt-euch-gegenseitig-fristen).
++
+ **Rechne Puffer ein.** Schätze für jeden Arbeitsschritt, wie lange er dauern wird, und schlag dann **30 % dazu**. Fast alle Arbeitsschritte dauern länger als geplant. Ein Zeitplan ohne Puffer ist deshalb sehr schnell überholt.
+ 
+ **Plane genug Zeit für die Überarbeitung ein.** Der erste Entwurf ist nie gut. Das gilt für alle, die schreiben, auch für Profis. Der erste Entwurf ist dafür da, dass es überhaupt einen Text gibt, an dem du arbeiten kannst. Abgeben solltest du ihn nicht. Bei einer BA-Arbeit solltest du **mindestens zwei Wochen ausschließlich für die Überarbeitung** einplanen, bei Hausarbeiten entsprechend weniger, aber nie nur einen Abend. Was in dieser Zeit passiert, steht unter [Überarbeiten](05-ueberarbeiten.md).
+diff --git a/02-arbeitsprozess/04-schreiben.md b/02-arbeitsprozess/04-schreiben.md
+index c5c4246..d32a2e1 100644
+--- a/02-arbeitsprozess/04-schreiben.md
++++ b/02-arbeitsprozess/04-schreiben.md
+@@ -29,7 +29,7 @@ Die Schriftstellerin Anne Lamott hat dafür den Begriff **„Shitty First Draft"
+ 
+ ## In festen Zeitfenstern schreiben
+ 
+-Schreib regelmäßig, in deinen produktiven Zeiten, mit Pausen. Mehr dazu unter [Den Tag planen](01-zeitplanung.md#den-tag-planen).
++Schreib regelmäßig, in deinen produktiven Zeiten, mit Pausen. Mehr dazu unter [Den Tag planen](01-zeitplanung.md#den-tag-planen). Mit anderen zusammen fällt das oft leichter (siehe [Organisiert euch](07-organisiert-euch.md#setzt-euch-gegenseitig-fristen)).
+ 
+ ## Wechsel das Medium
+ 
+diff --git a/02-arbeitsprozess/05-ueberarbeiten.md b/02-arbeitsprozess/05-ueberarbeiten.md
+index 6d12b25..64c6a90 100644
+--- a/02-arbeitsprozess/05-ueberarbeiten.md
++++ b/02-arbeitsprozess/05-ueberarbeiten.md
+@@ -37,7 +37,7 @@ Nimm einen guten Fachartikel aus deinem Themenfeld und vergleiche, wie er einen
+ 
+ ## Andere lesen lassen
+ 
+-Kommiliton:innen, Freund:innen, Familie: Wer deine Arbeit nicht kennt, merkt am schnellsten, wo ein Gedankengang nicht nachvollziehbar ist. Plane dafür **genug Zeit** ein, für die Lesenden (niemand liest 30 Seiten über Nacht) und für dich, um die Rückmeldungen einzuarbeiten.
++Kommiliton:innen, Freund:innen, Familie: Wer deine Arbeit nicht kennt, merkt am schnellsten, wo ein Gedankengang nicht nachvollziehbar ist. Plane dafür **genug Zeit** ein, für die Lesenden (niemand liest 30 Seiten über Nacht) und für dich, um die Rückmeldungen einzuarbeiten. Am besten klappt das im Tausch mit anderen, die gerade auch schreiben (siehe [Organisiert euch](07-organisiert-euch.md#gebt-euch-rückmeldung)).
+ 
+ Hilfreich ist, wenn du sagst, worauf die Lesenden achten sollen, z. B.:
+ 
+@@ -47,6 +47,21 @@ Hilfreich ist, wenn du sagst, worauf die Lesenden achten sollen, z. B.:
+ 
+ Die letzte Frage ist besonders aufschlussreich: Wenn die Antwort nicht dem entspricht, was du sagen wolltest, steht es noch nicht deutlich genug im Text.
+ 
++**Hör zu, statt dich zu verteidigen.** Wenn jemand an einer Stelle hängen bleibt, ist das eine Information über deinen Text, auch wenn du findest, dass dort eigentlich alles steht. Frag nach, bis du verstehst, was passiert ist. Was du davon übernimmst, entscheidest du danach selbst.
++
++## Selbst Feedback geben
++
++Wenn du Texte anderer liest, ist dein Ziel, ihnen beim Überarbeiten zu helfen, nicht, den Text zu benoten. Diese Regeln helfen dabei:
++
++- **Beantworte zuerst die Fragen, die die andere Person gestellt hat.** Sie weiß meist am besten, wo sie unsicher ist.
++- **Beschreib, was beim Lesen passiert ist.** „Hier habe ich den Faden verloren" oder „Ab hier dachte ich, es geht um X" hilft mehr als „unklar". Die Person, die den Text geschrieben hat, kann nicht sehen, was in deinem Kopf passiert. Genau das kannst du ihr zeigen.
++- **Erst das Große, dann das Kleine.** Achte zuerst auf Frage, Argument und Aufbau (siehe [Erst das Große, dann das Kleine](#erst-das-große-dann-das-kleine)). Tippfehler kannst du nebenbei markieren, aber sie sind nicht der Grund, warum jemand dich um Rückmeldung gebeten hat.
++- **Sag auch, was funktioniert.** Und zwar konkret: „Das Beispiel in Absatz 3 hat mir die These klar gemacht." So weiß die andere Person, was sie beim Überarbeiten nicht kaputtmachen sollte.
++- **Wähle aus.** Nenne die zwei oder drei Punkte, die den Text am meisten verbessern würden. Zwanzig Anmerkungen gleicher Gewichtung lassen niemanden wissen, wo er oder sie anfangen soll.
++- **Zeig auf Stellen, aber schreib den Text nicht um.** Du kannst vorschlagen, was fehlt oder wo etwas besser hinpasst. Formulieren muss die andere Person selbst (siehe [Integrität und KI](../01-anforderungen/10-integritaet-und-ki.md)).
++
++Feedback geben lohnt sich auch für dich selbst: An fremden Texten siehst du Schwächen schneller als am eigenen, und danach erkennst du sie auch bei dir.
++
+ ## Zum Schluss
+ 
+ - **Lies laut.** Holprige Sätze, fehlende Wörter und Wiederholungen fallen beim Vorlesen auf.
+diff --git a/02-arbeitsprozess/06-ki-im-arbeitsprozess.md b/02-arbeitsprozess/06-ki-im-arbeitsprozess.md
+index 5ecaf49..bb17539 100644
+--- a/02-arbeitsprozess/06-ki-im-arbeitsprozess.md
++++ b/02-arbeitsprozess/06-ki-im-arbeitsprozess.md
+@@ -13,4 +13,4 @@ Welche Nutzung von KI-Werkzeugen zulässig ist und wie du sie offenlegst, regelt
+ ---
+ <!-- nav -->
+ 
+-← [Überarbeiten](05-ueberarbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Theoretische Arbeiten](../03-arbeitstypen/01-theoretische-arbeiten.md) →
++← [Überarbeiten](05-ueberarbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Organisiert euch](07-organisiert-euch.md) →
+diff --git a/02-arbeitsprozess/07-organisiert-euch.md b/02-arbeitsprozess/07-organisiert-euch.md
+new file mode 100644
+index 0000000..c3cde61
+--- /dev/null
++++ b/02-arbeitsprozess/07-organisiert-euch.md
+@@ -0,0 +1,70 @@
++# Organisiert euch
++
++Deine Arbeit schreibst du allein. Arbeiten musst du deshalb aber nicht allein. Andere, die gerade auch an einer Haus- oder Abschlussarbeit sitzen, können dir drei Dinge geben, die du dir selbst nur schwer geben kannst:
++
++1. **Verbindlichkeit:** Eine Frist, die du jemandem zugesagt hast, verschiebst du nicht so leicht wie eine, die nur in deinem Kalender steht.
++2. **Perspektive:** Du merkst, dass andere an denselben Stellen hängen wie du. Das nimmt viel Druck raus.
++3. **Rückmeldung:** Wer deine Arbeit nicht kennt, sieht, wo dein Gedankengang springt oder eine Idee noch unklar ist.
++
++Diese Seite zeigt, wie ihr euch dafür organisieren könnt.
++
++## Findet euch
++
++**Such dir zwei bis vier Leute, die gerade in derselben Phase sind.** Am einfachsten findest du sie im Kolloquium, in einem Seminar oder in deinem Jahrgang. Ihr müsst nicht am gleichen Thema arbeiten. Wichtiger ist, dass ihr ungefähr zur gleichen Zeit schreibt und abgebt. Dann passen eure Fristen und Probleme zueinander.
++
++**Frag einfach.** „Ich schreibe gerade meine BA-Arbeit und suche Leute, mit denen ich mich einmal pro Woche austauschen kann. Hast du Lust?" Die meisten, die du fragst, haben sich das auch schon gewünscht und nur nicht gefragt.
++
++**Klein ist besser als groß.** Zu zweit oder zu dritt findet ihr leichter Termine, und alle kommen in jedem Treffen dran. Eine Gruppe mit zehn Leuten schläft meist nach ein paar Wochen ein.
++
++**Vereinbart gleich am Anfang, wie ihr arbeiten wollt.** Wie oft trefft ihr euch, wie lange, vor Ort oder per Video? Was passiert, wenn jemand keine Zeit hat? Ein fester Termin (z. B. „jeden Montag, 9:00 Uhr, 30 Minuten") funktioniert besser als „wir schreiben uns, wenn es passt". Dann muss niemand jede Woche neu organisieren.
++
++## Setzt euch gegenseitig Fristen
++
++**Teilt eure Zwischenfristen miteinander.** Wie du sie bestimmst, steht unter [Zeitplanung](01-zeitplanung.md#das-projekt-planen). In der Gruppe sagst du sie laut, und jemand fragt nach. Das macht den Unterschied.
++
++**Trefft euch regelmäßig zu einem kurzen Check-in.** Eine Viertelstunde pro Woche reicht. Alle beantworten reihum drei Fragen:
++
++1. Was hatte ich mir für diese Woche vorgenommen?
++2. Was habe ich geschafft, und woran lag es, wenn etwas nicht geklappt hat?
++3. Was nehme ich mir für die nächste Woche vor?
++
++**Formuliert eure Ziele konkret und überprüfbar.** „Weiter an der Arbeit schreiben" kann niemand nachprüfen, auch du selbst nicht. „Abschnitt 3.1 als Rohfassung" oder „zehn Texte für die Literaturrecherche gesichtet" schon. Plane lieber etwas weniger und schaff es, als dir jede Woche zu viel vorzunehmen.
++
++**Verpasste Ziele sind kein Drama.** Sag ehrlich, was nicht geklappt hat, und passt gemeinsam den Plan an. Die Gruppe ist dafür da, euch gegenseitig in Bewegung zu halten, nicht dafür, euch gegenseitig ein schlechtes Gewissen zu machen. Wenn du merkst, dass du zum dritten Mal dasselbe Ziel verschiebst, ist das ein Signal: Wahrscheinlich ist der Schritt zu groß, oder du hängst an einem Problem, über das ihr reden solltet.
++
++**Schreibt zusammen.** Ihr könnt euch auch einfach zum Schreiben verabreden, vor Ort in der Bibliothek oder per Video. Der Ablauf ist simpel: Alle sagen kurz, was sie in der Sitzung schaffen wollen. Dann arbeitet ihr still, z. B. zwei [Pomodoro-Einheiten](01-zeitplanung.md#den-tag-planen) lang. Zum Schluss sagen alle in einem Satz, wie es lief. Es ist erstaunlich, wie viel leichter das Anfangen fällt, wenn andere neben dir auch anfangen.
++
++> [!TIP]
++> Paul Silvia beschreibt in *How to Write a Lot*, wie solche Gruppen funktionieren: Alle setzen sich konkrete Ziele, und die Gruppe hält nach, ob alle sie erreichen. Er hat das für Promovierende und Lehrende geschrieben. Für Studierende funktioniert es genauso.
++
++## Redet über die Schwierigkeiten
++
++**Alle bleiben irgendwo hängen.** Die Frage ist zu breit, die Literatur erschlägt dich, die Daten sind unordentlich, und manche Tage bekommst du keinen brauchbaren Satz zu Papier. Das ist kein Zeichen, dass du es nicht kannst. Es gehört zum Schreiben einer Arbeit dazu, auch bei Profis (siehe [Der erste Entwurf darf schlecht sein](04-schreiben.md#der-erste-entwurf-darf-schlecht-sein)). Allein am Schreibtisch fühlt es sich trotzdem oft so an, als ginge es nur dir so. Wenn ihr darüber redet, merkt ihr schnell, dass das nicht stimmt.
++
++**Macht die Frage „Wo hänge ich gerade?" zum festen Teil eurer Treffen.** Oft hat jemand einen Tipp, weil er oder sie vor zwei Wochen am selben Punkt war. Und oft hilft es schon, das Problem laut zu erklären: Wer anderen erklären muss, wo es hakt, sortiert dabei die eigenen Gedanken und findet nicht selten selbst die Lösung.
++
++**Hört zu, bevor ihr Ratschläge gebt.** Manchmal will jemand keine Lösung, sondern nur hören, dass es anderen genauso geht. Fragt im Zweifel nach: „Willst du Ideen dazu, oder wolltest du es nur loswerden?"
++
++**Hol dir Unterstützung, wenn die Gruppe nicht reicht.** Fragen zu deiner Arbeit selbst (Frage, Zuschnitt, Methode, Zeitplan) besprichst du am besten mit mir in der Sprechstunde. Wenn es um mehr geht als normalen Schreibstress, z. B. wenn dich die Arbeit über Wochen nicht schlafen lässt, dann wende dich an die Beratungsangebote der Universität. Das ist kein Scheitern. Genau dafür gibt es sie.
++
++## Gebt euch Rückmeldung
++
++**Fang früh an, nicht erst beim fertigen Text.** Rückmeldung lohnt sich am meisten, solange du noch leicht umsteuern kannst. Stell deine Frage in zwei Minuten vor, und lass die anderen nachfragen. Wenn sie nicht verstehen, warum die Frage wichtig ist, oder wenn du sie nicht in einem Satz sagen kannst, weißt du, woran du arbeiten musst. Genauso könnt ihr Gliederungen, Exposés und erste Ideen für die Analyse austauschen.
++
++**Tauscht kurze Texte regelmäßig statt eines langen Textes am Ende.** Fünf Seiten liest jemand in einer halben Stunde gründlich. Dreißig Seiten zwei Tage vor der Abgabe liest niemand mehr gründlich, und für größere Änderungen ist es dann ohnehin zu spät.
++
++**Sag, worauf die anderen achten sollen.** Fragen, die du dafür nutzen kannst, stehen unter [Andere lesen lassen](05-ueberarbeiten.md#andere-lesen-lassen). Wie du selbst hilfreiche Rückmeldung gibst, steht direkt darunter unter [Selbst Feedback geben](05-ueberarbeiten.md#selbst-feedback-geben).
++
++**Rückmeldung heißt nicht mitschreiben.** Andere dürfen dir sagen, wo dein Text unklar ist und was ihnen fehlt. Was du daraus machst, entscheidest und formulierst du selbst. Für Rückmeldungen von Menschen gilt hier dieselbe Regel wie für KI-Werkzeuge (siehe [Integrität und KI](../01-anforderungen/10-integritaet-und-ki.md)).
++
++> [!WARNING]
++> Wenn du mit personenbezogenen Daten arbeitest (z. B. Interviews), gib anderen nur **anonymisierte Ausschnitte** weiter, nie Rohdaten oder vollständige Transkripte. Das gilt auch für Freund:innen in deiner Schreibgruppe (siehe [Datenschutz](../03-arbeitstypen/03-forschungsethik-und-datenschutz.md#daten-sicher-speichern)).
++
++## Hilfe von außen
++
++Das [Schreib-Lese-Zentrum](https://www.uni-muenster.de/Schreiblesezentrum/schreibberatung/) der Universität Münster bietet eine kostenlose Schreibberatung für Studierende aller Fächer an. Dort kannst du mit geschulten Schreibtutor:innen über deinen Text, deinen Zeitplan oder eine Schreibblockade sprechen. Das ist eine gute Ergänzung zur Schreibgruppe, vor allem, wenn ihr in der Gruppe an einem Punkt nicht weiterkommt.
++
++---
++<!-- nav -->
++
++← [KI im Arbeitsprozess](06-ki-im-arbeitsprozess.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Theoretische Arbeiten](../03-arbeitstypen/01-theoretische-arbeiten.md) →
+diff --git a/02-arbeitsprozess/README.md b/02-arbeitsprozess/README.md
+index 60de230..b504b56 100644
+--- a/02-arbeitsprozess/README.md
++++ b/02-arbeitsprozess/README.md
+@@ -8,8 +8,9 @@ Dieses Kapitel beschreibt, **wie** du vom ersten Gedanken zur fertigen Arbeit ko
+ | 2.2 | [Literaturrecherche](02-literaturrecherche.md) | Wo und wie suchen, Schneeballsystem, KI-Suchwerkzeuge, Zotero |
+ | 2.3 | [Lesen und Exzerpieren](03-lesen-und-exzerpieren.md) | Sichten, gezielt und gründlich lesen; Notizen, die Quelle und eigene Gedanken trennen |
+ | 2.4 | [Schreiben](04-schreiben.md) | Nicht vorne anfangen, Stichpunkte, Freewriting, der schlechte erste Entwurf |
+-| 2.5 | [Überarbeiten](05-ueberarbeiten.md) | Erst das Große, Text liegen lassen, Reverse Outline, Feedback |
++| 2.5 | [Überarbeiten](05-ueberarbeiten.md) | Erst das Große, Text liegen lassen, Reverse Outline, Feedback holen und geben |
+ | 2.6 | [KI im Arbeitsprozess](06-ki-im-arbeitsprozess.md) | KI so nutzen, dass du dabei lernst |
++| 2.7 | [Organisiert euch](07-organisiert-euch.md) | Mitstreiter:innen finden, gegenseitige Fristen, über Schwierigkeiten reden, Feedback tauschen |
+ 
+ ## Die Techniken auf einen Blick
+ 
+@@ -28,5 +29,8 @@ Viele dieser Techniken haben Namen, unter denen du mehr darüber findest:
+ | „Shitty First Draft" (Lamott) | Erst Text erzeugen, dann verbessern | [2.4](04-schreiben.md#der-erste-entwurf-darf-schlecht-sein) |
+ | Reverse Outline | Den roten Faden prüfen | [2.5](05-ueberarbeiten.md#reverse-outline-der-ein-satz-test) |
+ | Vergleich mit einem Vorbild | Eigene Schwächen sichtbar machen | [2.5](05-ueberarbeiten.md#mit-einem-vorbild-vergleichen) |
++| Feedback geben | Anderen beim Überarbeiten helfen und dabei selbst lernen | [2.5](05-ueberarbeiten.md#selbst-feedback-geben) |
++| Schreibgruppe mit Check-in | Zwischenfristen verbindlich machen | [2.7](07-organisiert-euch.md#setzt-euch-gegenseitig-fristen) |
++| Gemeinsame Schreibzeiten | Leichter anfangen, dranbleiben | [2.7](07-organisiert-euch.md#setzt-euch-gegenseitig-fristen) |
+ 
+ Die Bücher dazu stehen unter [Weiterführende Literatur](../04-nachschlagen/04-weiterfuehrende-literatur.md).
+diff --git a/03-arbeitstypen/01-theoretische-arbeiten.md b/03-arbeitstypen/01-theoretische-arbeiten.md
+index 4b27634..dc2a77d 100644
+--- a/03-arbeitstypen/01-theoretische-arbeiten.md
++++ b/03-arbeitstypen/01-theoretische-arbeiten.md
+@@ -55,4 +55,4 @@ Auch eine theoretische Arbeit muss zu einem Ergebnis kommen können, das du nich
+ ---
+ <!-- nav -->
+ 
+-← [KI im Arbeitsprozess](../02-arbeitsprozess/06-ki-im-arbeitsprozess.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Empirische Arbeiten](02-empirische-arbeiten.md) →
++← [Organisiert euch](../02-arbeitsprozess/07-organisiert-euch.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Empirische Arbeiten](02-empirische-arbeiten.md) →
+diff --git a/README.md b/README.md
+index b7155fb..4fac640 100644
+--- a/README.md
++++ b/README.md
+@@ -54,6 +54,7 @@ Abschnitte, die mit **Vertiefung** gekennzeichnet und eingeklappt sind, richten
+ 4. [Schreiben](02-arbeitsprozess/04-schreiben.md)
+ 5. [Überarbeiten](02-arbeitsprozess/05-ueberarbeiten.md)
+ 6. [KI im Arbeitsprozess](02-arbeitsprozess/06-ki-im-arbeitsprozess.md)
++7. [Organisiert euch](02-arbeitsprozess/07-organisiert-euch.md): Schreibgruppen, gegenseitige Fristen, Feedback
+ 
+ ### [3 Arbeitstypen](03-arbeitstypen/README.md): was je nach Art der Arbeit gilt
+ 
