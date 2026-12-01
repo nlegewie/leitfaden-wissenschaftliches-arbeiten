@@ -8,6 +8,8 @@ Dieser Leitfaden gibt dir einen Überblick über die Aspekte, auf die ich beim L
 
 Lektüre rund um Forschungsmethoden und Forschungsdesign findest du im Learnweb-Kurs „Hausarbeiten, BA und MA" [HABAMA](https://www.uni-muenster.de/LearnWeb/learnweb2/course/view.php?id=98447).
 
+Der Leitfaden befindet sich noch in der Aufbau- und Testphase. Ich werde die Inhalte in der kommenden Zeit noch regelmäßig updaten, und einige Bereiche sind noch nicht ausreichend ausgebaut. Schau also immer mal wieder rein, ob vllt. weitere für dich wichtige Themen besprochen werden. Und wenn dir ein Fehler auffällt oder etwas deiner Ansicht nach fehlt, kannst du mir über GitHub eine Notiz schreiben.
+
 ## So benutzt du diesen Leitfaden
 
 - **Zum ersten Lesen:** Lies [Das Wichtigste auf einer Seite](#das-wichtigste-auf-einer-seite) unten und dann die Seiten, die zu deiner Arbeit passen.

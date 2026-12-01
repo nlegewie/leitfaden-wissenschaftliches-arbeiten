@@ -8,24 +8,24 @@ Bevor du deinen Daten vertraust, prüfe drei Dinge: Wer kommt darin vor? Was gen
 
 **Geh die Kette von deinen Zahlen zu deiner Schlussfolgerung Schritt für Schritt durch:**
 
-1. **Von den Antworten zu den Befragten:** Haben die Befragten ehrlich und zutreffend geantwortet?
+1. **Von den Antworten zu den Befragten:** Haben die Befragten ehrlich und zutreffend geantwortet? Oder gibt es plausible Gründe, warum die Antworten in systematischer Weise verzerrt sein könnten?
 2. **Von der Stichprobe zur Grundgesamtheit (Population), aus der sie stammt:** Wie kam die Stichprobe zustande, und wie viele haben teilgenommen?
 3. **Von dieser Population zu der, über die du sprechen willst:** Wer konnte nie in den Daten landen (Menschen in Heimen oder Haftanstalten, Menschen ohne Internet, Menschen ohne ausreichende Deutschkenntnisse)?
 
 **Achte auf Auswahl nach der abhängigen Variable.** Ein Beispiel: In deinen Daten sind nur erfolgreiche Fälle (Firmen, die überlebt haben, Studierende mit Abschluss, abgeschlossene Projekte). Dann kannst du nicht lernen, was sie erfolgreich gemacht hat. Es fehlen genau die Fälle, die dasselbe getan haben und gescheitert sind.
 
 > [!WARNING]
-> **Eine große Stichprobe heilt keine verzerrte.** Tausende Befragte aus einem schiefen Auswahlrahmen oder mit sehr niedriger Rücklaufquote ergeben weiterhin ein schiefes Bild, nur mit mehr scheinbarer Genauigkeit. Mehr Fälle verringern den Zufallsfehler, nicht die Verzerrung.
+> **Eine große Stichprobe gleicht systematische Verzerrungen nicht aus.** Tausende Befragte aus einem schiefen Auswahlrahmen oder mit sehr niedriger Rücklaufquote ergeben weiterhin ein schiefes Bild, nur mit mehr scheinbarer Genauigkeit. Mehr Fälle verringern den Zufallsfehler, nicht die Verzerrung. Mit speziellen Verfahren können wir Verzerrungen herausrechnen, dafür müssen wir uns diesen Verzerrungen aber bewusst sein und die entsprechenden Variablen im Datensatz haben.
 
 ## Verzerrung einer Gelegenheitsstichprobe abschätzen
 
-Wenn du mit einer [selbst erhobenen Gelegenheitsstichprobe](04b-quantitativ-daten-finden-und-erheben.md#eigene-daten-erheben) arbeitest, kannst du die Verzerrung nicht beseitigen, aber abschätzen:
+Wenn du mit einer [selbst erhobenen Gelegenheitsstichprobe](04b-quantitativ-daten-finden-und-erheben.md#eigene-daten-erheben) arbeitest, kannst du die Verzerrung nicht beseitigen. In diesem Fall solltest du abschätzen, in welche Richtung die Verzerrung geht undwie stark sie ist.
 
-- **Mit Referenzdaten vergleichen.** Vergleiche Merkmale wie Geschlecht, Alter, Studienfach und Semester mit amtlichen Daten, etwa der Hochschulstatistik des Statistischen Bundesamts oder deiner Universität. Enthält deine Umfrage Fragen, die auch der ALLBUS oder ESS stellt? Dann vergleiche die Antwortverteilungen. Wo gibt es Abweichungen, und was bedeuten sie für deine Ergebnisse?
+- **Mit Referenzdaten vergleichen.** Vergleiche Merkmale wie Geschlecht, Alter, Studienfach und Semester mit amtlichen Daten. Wenn du zum Beispiel eine Gelegenheitsstichprobe mit Studierenden gezogen hast, könntest du deine Stichprobe mit der Hochschulstatistik des Statistischen Bundesamts oder deiner Universität vergleichen. Enthält deine Umfrage Fragen, die auch der ALLBUS oder ESS stellt? Dann vergleiche die Antwortverteilungen. Wo gibt es Abweichungen, und was bedeuten sie für deine Ergebnisse?
 - **Nach Rekrutierungskanal aufschlüsseln.** Unterscheidet sich die Zusammensetzung zwischen den Kanälen (Freundeskreis, Kursverteiler, Social Media)? Zeigt sich dein zentraler Befund in jedem Kanal?
 - **Frühe und späte Antworten vergleichen.** Die Idee: Spätantwortende ähneln den Nichtantwortenden eher. Die Annahme trägt nicht immer, liefert aber einen Hinweis: Unterscheiden sich die beiden Gruppen in den Variablen, die dich interessieren?
 - **Die Richtung benennen.** Sag, in welche Richtung die Verzerrung dein Ergebnis vermutlich verschiebt (ein Beispiel unter [Grenzen konkret benennen](04e-quantitativ-schlussfolgern.md#grenzen-konkret-benennen)).
-- **Gewichtung nur mit Vorbehalt.** Du kannst Gewichte bilden, die die Stichprobe in bekannten Merkmalen an die Population angleichen. Das gleicht aber nur diese Merkmale an, nicht die Gründe, aus denen Menschen teilgenommen haben.
+- **Gewichtung nur mit Vorbehalt.** Du kannst Gewichte bilden, die die Stichprobe in bekannten Merkmalen an die Population angleichen. Das gleicht aber nur diese Merkmale an, nicht weitere Merkmale wie z.B. die Gründe, aus denen Menschen teilgenommen haben.
 
 ## Was genau wurde gemessen?
 
