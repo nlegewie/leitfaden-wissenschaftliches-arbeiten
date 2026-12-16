@@ -68,7 +68,7 @@ Hier erfährst du, worauf ich beim Lesen deiner Arbeit achte. Dazu kommen Tipps,
 
 <div markdown="1">
 
-### Ich komme beim Schreiben nicht weiter
+### Ich suche Tips fürs Schreiben
 
 - [Tipps fürs Schreiben](02-arbeitsprozess/04-schreiben.md)
 - [Aufbau und roter Faden](01-anforderungen/06-aufbau-und-argumentation.md)
@@ -78,7 +78,7 @@ Hier erfährst du, worauf ich beim Lesen deiner Arbeit achte. Dazu kommen Tipps,
 
 <div markdown="1">
 
-### Ich möchte KI nutzen
+### Wie sollte ich KI nutzen?
 
 - [Was erlaubt ist und was nicht](01-anforderungen/10-integritaet-und-ki.md)
 - [Wie KI dir sinnvoll hilft](02-arbeitsprozess/06-ki-im-arbeitsprozess.md)
