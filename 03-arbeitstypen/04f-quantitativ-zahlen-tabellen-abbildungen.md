@@ -1,3 +1,10 @@
+---
+title: "3.4.6 Zahlen, Tabellen, Abbildungen"
+parent: "3.4 Quantitative Arbeiten"
+grand_parent: "3 Arbeitstypen"
+nav_order: 6
+---
+
 # Zahlen, Tabellen, Abbildungen
 
 *[Quantitative Arbeiten](04-quantitative-arbeiten.md) › Teil 6 von 7*
@@ -103,4 +110,4 @@ Ordne Kategorien nach ihrer Bedeutung: Antworten auf einer Skala (stimme zu … 
 ---
 <!-- nav -->
 
-← [Schlussfolgern](04e-quantitativ-schlussfolgern.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Schreiben und dokumentieren](04g-quantitativ-schreiben-und-dokumentieren.md) →
+← [Schlussfolgern](04e-quantitativ-schlussfolgern.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Schreiben und dokumentieren](04g-quantitativ-schreiben-und-dokumentieren.md) →

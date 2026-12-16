@@ -1,3 +1,9 @@
+---
+title: "2.1 Zeitplanung"
+parent: "2 Arbeitsprozess"
+nav_order: 1
+---
+
 # Zeitplanung
 
 Viele Schwächen, die in fertigen Arbeiten auffallen (z.B. ein fehlender roter Faden, unklare Begriffe oder gehäufte Tippfehler), sind keine Frage des Könnens, sondern der Zeit: Für die Überarbeitung blieb keine Zeit mehr. Gute Zeitplanung stellt sicher, dass du diese Zeit am Ende hast.
@@ -53,4 +59,4 @@ Eine einfache Faustregel für größere Backups ist die **3-2-1-Regel**: drei Ko
 ---
 <!-- nav -->
 
-← [Wissenschaftliche Integrität und KI](../01-anforderungen/10-integritaet-und-ki.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Literaturrecherche](02-literaturrecherche.md) →
+← [Wissenschaftliche Integrität und KI](../01-anforderungen/10-integritaet-und-ki.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Literaturrecherche](02-literaturrecherche.md) →

@@ -1,3 +1,9 @@
+---
+title: "1.9 Wie bewertet wird"
+parent: "1 Anforderungen"
+nav_order: 9
+---
+
 # Wie bewertet wird
 
 Ich bewerte deine Arbeit in acht Dimensionen:
@@ -43,8 +49,8 @@ So sind die Tabellen zu lesen:
 - Die Zwischenstufen **2,7 · 3,3 · 3,7** sind nicht eigens beschrieben. Sie bedeuten „klar in Richtung der besseren bzw. schlechteren Nachbarstufe".
 - Ich stufe jede Dimension zunächst **für sich** ein. Erst daraus ergibt sich die Gesamtnote.
 
-<details>
-<summary><b>Forschungsfrage und Relevanz</b></summary>
+<details markdown="1">
+<summary markdown="span"><b>Forschungsfrage und Relevanz</b></summary>
 
 <br>
 
@@ -63,8 +69,8 @@ Ich bewerte vor allem die Frage, die deine Arbeit **tatsächlich bearbeitet und 
 
 </details>
 
-<details>
-<summary><b>Analyse / Argumentation</b></summary>
+<details markdown="1">
+<summary markdown="span"><b>Analyse / Argumentation</b></summary>
 
 <br>
 
@@ -81,8 +87,8 @@ Ich bewerte vor allem die Frage, die deine Arbeit **tatsächlich bearbeitet und 
 
 </details>
 
-<details>
-<summary><b>Theoretischer Rahmen und Begriffe</b></summary>
+<details markdown="1">
+<summary markdown="span"><b>Theoretischer Rahmen und Begriffe</b></summary>
 
 <br>
 
@@ -101,8 +107,8 @@ Hier geht es um den Rahmen, wie er **vor** deiner Analyse steht: welche Theorie 
 
 </details>
 
-<details>
-<summary><b>Literatur und Forschungsstand</b></summary>
+<details markdown="1">
+<summary markdown="span"><b>Literatur und Forschungsstand</b></summary>
 
 <br>
 
@@ -119,8 +125,8 @@ Hier geht es um den Rahmen, wie er **vor** deiner Analyse steht: welche Theorie 
 
 </details>
 
-<details>
-<summary><b>Struktur</b></summary>
+<details markdown="1">
+<summary markdown="span"><b>Struktur</b></summary>
 
 <br>
 
@@ -137,8 +143,8 @@ Hier geht es um den Rahmen, wie er **vor** deiner Analyse steht: welche Theorie 
 
 </details>
 
-<details>
-<summary><b>Kritische Reflexion</b></summary>
+<details markdown="1">
+<summary markdown="span"><b>Kritische Reflexion</b></summary>
 
 <br>
 
@@ -155,8 +161,8 @@ Hier geht es um den Rahmen, wie er **vor** deiner Analyse steht: welche Theorie 
 
 </details>
 
-<details>
-<summary><b>Sprache / Schreibstil</b></summary>
+<details markdown="1">
+<summary markdown="span"><b>Sprache / Schreibstil</b></summary>
 
 <br>
 
@@ -173,8 +179,8 @@ Hier geht es um den Rahmen, wie er **vor** deiner Analyse steht: welche Theorie 
 
 </details>
 
-<details>
-<summary><b>Formales</b></summary>
+<details markdown="1">
+<summary markdown="span"><b>Formales</b></summary>
 
 <br>
 
@@ -194,4 +200,4 @@ Hier geht es um den Rahmen, wie er **vor** deiner Analyse steht: welche Theorie 
 ---
 <!-- nav -->
 
-← [Formales](08-formales.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Wissenschaftliche Integrität und KI](10-integritaet-und-ki.md) →
+← [Formales](08-formales.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Wissenschaftliche Integrität und KI](10-integritaet-und-ki.md) →

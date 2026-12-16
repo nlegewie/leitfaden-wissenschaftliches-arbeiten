@@ -1,3 +1,9 @@
+---
+title: "1.8 Formales"
+parent: "1 Anforderungen"
+nav_order: 8
+---
+
 # Formales
 
 Halte die Formvorgaben ein (Layout, Verzeichnisse, Länge, Beschriftungen). Vereinzelte Tippfehler fallen nicht ins Gewicht. Problematisch wird es erst, wenn sie sich häufen, besonders zusammen mit fehlerhaften oder fehlenden Verweisen. Plane deshalb Zeit zum Überarbeiten und Korrekturlesen fest in deinen [Zeitplan](../02-arbeitsprozess/01-zeitplanung.md) ein.
@@ -36,4 +42,4 @@ Reiche die Arbeit **vor Ablauf der Frist** ein. Eine verspätete Abgabe kann sic
 ---
 <!-- nav -->
 
-← [Sprache und Stil](07-sprache-und-stil.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Wie bewertet wird](09-bewertung.md) →
+← [Sprache und Stil](07-sprache-und-stil.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Wie bewertet wird](09-bewertung.md) →

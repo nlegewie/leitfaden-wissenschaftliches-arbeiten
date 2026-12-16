@@ -1,3 +1,10 @@
+---
+title: "2 Arbeitsprozess"
+nav_order: 3
+permalink: /02-arbeitsprozess/
+has_toc: false
+---
+
 # 2 Arbeitsprozess
 
 Dieses Kapitel beschreibt, **wie** du vom ersten Gedanken zur fertigen Arbeit kommst. Viele Schwächen in fertigen Arbeiten sind keine Frage des Könnens, sondern der Arbeitsweise und vor allem der Zeit, die Studierende fürs Überarbeiten einplanen und aufwenden.

@@ -1,3 +1,10 @@
+---
+title: "3.4.3 Daten prüfen und aufbereiten"
+parent: "3.4 Quantitative Arbeiten"
+grand_parent: "3 Arbeitstypen"
+nav_order: 3
+---
+
 # Daten prüfen und aufbereiten
 
 *[Quantitative Arbeiten](04-quantitative-arbeiten.md) › Teil 3 von 7*
@@ -68,8 +75,8 @@ Solche Auffälligkeiten sagen etwas über die Messqualität und gehören in die 
 - **Halte die Fallzahl über Modelle hinweg konstant,** die du miteinander vergleichst. Wenn ein Modell mit mehr Kontrollvariablen weniger Fälle hat, weißt du nicht, ob sich ein Koeffizient wegen der Kontrollen ändert oder wegen der anderen Fälle.
 - **Wenn viele Werte fehlen, sag, wer fehlt** und in welche Richtung das dein Ergebnis verzerren könnte.
 
-<details>
-<summary><b>Vertiefung (vor allem für MA-Arbeiten):</b> Multiple Imputation</summary>
+<details markdown="1">
+<summary markdown="span"><b>Vertiefung (vor allem für MA-Arbeiten):</b> Multiple Imputation</summary>
 
 <br>
 
@@ -84,4 +91,4 @@ Statt Fälle mit Lücken zu entfernen, kannst du fehlende Werte mehrfach aus den
 ---
 <!-- nav -->
 
-← [Daten finden oder erheben](04b-quantitativ-daten-finden-und-erheben.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Analyse](04d-quantitativ-analyse.md) →
+← [Daten finden oder erheben](04b-quantitativ-daten-finden-und-erheben.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Analyse](04d-quantitativ-analyse.md) →

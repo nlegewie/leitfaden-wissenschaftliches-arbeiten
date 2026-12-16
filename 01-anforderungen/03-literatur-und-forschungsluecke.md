@@ -1,3 +1,9 @@
+---
+title: "1.3 Literatur und Forschungslücke"
+parent: "1 Anforderungen"
+nav_order: 3
+---
+
 # Literatur und Forschungslücke
 
 ## Umgang mit der Literatur
@@ -27,4 +33,4 @@ Eine Lücke muss auch nicht immer bedeuten, etwas Neues zu bearbeiten. Interessa
 ---
 <!-- nav -->
 
-← [Thema und Forschungsfrage](02-forschungsfrage.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Theoretischer Rahmen und Begriffe](04-begriffe.md) →
+← [Thema und Forschungsfrage](02-forschungsfrage.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Theoretischer Rahmen und Begriffe](04-begriffe.md) →

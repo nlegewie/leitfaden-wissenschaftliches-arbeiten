@@ -1,3 +1,9 @@
+---
+title: "1.6 Aufbau und Argumentation"
+parent: "1 Anforderungen"
+nav_order: 6
+---
+
 # Aufbau und Argumentation
 
 Baue deine Arbeit klar auf. Deine **Argumentation** sollte für Leser:innen vom Anfang bis zum Ende nachvollziehbar sein.
@@ -79,4 +85,4 @@ Wenn du mit Daten arbeitest, gehört dazu auch die Reflexion deiner **Fallauswah
 ---
 <!-- nav -->
 
-← [Analyse und Evidenz](05-analyse-und-evidenz.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Sprache und Stil](07-sprache-und-stil.md) →
+← [Analyse und Evidenz](05-analyse-und-evidenz.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Sprache und Stil](07-sprache-und-stil.md) →

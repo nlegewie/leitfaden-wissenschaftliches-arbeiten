@@ -1,3 +1,9 @@
+---
+title: "1.10 Wissenschaftliche Integrität und KI"
+parent: "1 Anforderungen"
+nav_order: 10
+---
+
 # Wissenschaftliche Integrität und KI
 
 > [!CAUTION]
@@ -51,4 +57,4 @@ Füge am Ende der Arbeit eine kurze Erklärung bei: welche Werkzeuge, wofür, in
 ---
 <!-- nav -->
 
-← [Wie bewertet wird](09-bewertung.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Zeitplanung](../02-arbeitsprozess/01-zeitplanung.md) →
+← [Wie bewertet wird](09-bewertung.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Zeitplanung](../02-arbeitsprozess/01-zeitplanung.md) →

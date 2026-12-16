@@ -1,3 +1,9 @@
+---
+title: "1.5 Analyse und Evidenz"
+parent: "1 Anforderungen"
+nav_order: 5
+---
+
 # Analyse und Evidenz
 
 Was eine gute Analyse ausmacht, hängt vom Typ deiner Arbeit ab:
@@ -24,4 +30,4 @@ Weitere Punkte:
 ---
 <!-- nav -->
 
-← [Theoretischer Rahmen und Begriffe](04-begriffe.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Aufbau und Argumentation](06-aufbau-und-argumentation.md) →
+← [Theoretischer Rahmen und Begriffe](04-begriffe.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Aufbau und Argumentation](06-aufbau-und-argumentation.md) →

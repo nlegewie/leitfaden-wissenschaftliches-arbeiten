@@ -1,3 +1,9 @@
+---
+title: "2.4 Schreiben"
+parent: "2 Arbeitsprozess"
+nav_order: 4
+---
+
 # Schreiben
 
 Schreiben und Überarbeiten sind zwei verschiedene Tätigkeiten. Wenn du beides gleichzeitig versuchst und jeden Satz beim ersten Mal perfekt formulieren willst, kommst du meist nicht über die erste Seite hinaus. Trenne deshalb die Phasen: erst Text erzeugen, dann [überarbeiten](05-ueberarbeiten.md).
@@ -40,4 +46,4 @@ Aus dem gleichen Grund kann es manchmal helfen, deinen Text auszudrucken und Kom
 ---
 <!-- nav -->
 
-← [Lesen und Exzerpieren](03-lesen-und-exzerpieren.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Überarbeiten](05-ueberarbeiten.md) →
+← [Lesen und Exzerpieren](03-lesen-und-exzerpieren.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Überarbeiten](05-ueberarbeiten.md) →

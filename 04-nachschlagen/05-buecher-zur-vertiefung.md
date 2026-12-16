@@ -1,3 +1,9 @@
+---
+title: "4.5 Bücher zur Vertiefung"
+parent: "4 Nachschlagen"
+nav_order: 5
+---
+
 # Bücher zur Vertiefung
 
 Diese Liste sammelt Standardwerke zu den Methoden der Sozialforschung, mit Schwerpunkt Soziologie. Sie ist **keine Pflichtlektüre**, sondern ein Nachschlagewerk: Wenn du für deine Arbeit ein bestimmtes Verfahren brauchst, findest du hier, womit du anfängst und wo du weiterliest. Zu jedem Abschnitt steht deshalb ein Hinweis, welcher Titel sich **zum Einstieg** eignet.
@@ -204,4 +210,4 @@ Diese Werke fragen, wessen Perspektive in der Forschung zählt, wer forscht und 
 ---
 <!-- nav -->
 
-← [Weiterführende Literatur](04-weiterfuehrende-literatur.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md)
+← [Weiterführende Literatur](04-weiterfuehrende-literatur.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md)

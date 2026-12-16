@@ -1,3 +1,10 @@
+---
+title: "4 Nachschlagen"
+nav_order: 5
+permalink: /04-nachschlagen/
+has_toc: false
+---
+
 # 4 Nachschlagen
 
 | | Seite | Worum es geht |

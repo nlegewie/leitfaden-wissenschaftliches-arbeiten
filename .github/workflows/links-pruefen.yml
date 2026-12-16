@@ -1,0 +1,27 @@
+# Prüft einmal im Monat alle Links im Leitfaden, auch die zwischen den Seiten.
+# Funktioniert ein Link nicht, entsteht ein Issue mit einer Liste.
+name: Links prüfen
+on:
+  schedule:
+    - cron: "23 6 1 * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Links prüfen
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --max-retries 3 --include-fragments --accept 200,201,204,403,429 --exclude 'nlegewie.github.io' index.md '0*/*.md'
+          fail: false
+      - name: Issue mit kaputten Links anlegen
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: Kaputte Links gefunden
+          content-filepath: ./lychee/out.md

@@ -1,3 +1,9 @@
+---
+title: "2.3 Lesen und Exzerpieren"
+parent: "2 Arbeitsprozess"
+nav_order: 3
+---
+
 # Lesen und Exzerpieren
 
 Wissenschaftliche Texte liest du anders als einen Roman: Du musst nicht jeden Text vollständig und von vorne nach hinten lesen. Entscheidend ist, dass du die Texte, auf die deine Arbeit sich stützt, **wirklich verstanden** hast und dass du die für dich wichtigen Informationen korrekt herausziehst. Manchmal ist das der ganze Text (in komprimierter Form natürlich). Manchmal sind das nur die Hauptbefunde. Manchmal sind es die verwendeten Konzepte, die Methoden oder die Art, wie der Text ein bestimmtes Thema diskutiert.
@@ -52,4 +58,4 @@ Dass sich Forschungsfrage, Begriffe und Gliederung dabei verändern, ist kein Ze
 ---
 <!-- nav -->
 
-← [Literaturrecherche](02-literaturrecherche.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Schreiben](04-schreiben.md) →
+← [Literaturrecherche](02-literaturrecherche.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Schreiben](04-schreiben.md) →

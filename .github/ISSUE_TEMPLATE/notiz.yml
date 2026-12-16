@@ -1,0 +1,18 @@
+name: Notiz zum Leitfaden
+description: Etwas ist unklar, fehlt oder ein Link funktioniert nicht.
+title: "Notiz: "
+body:
+  - type: markdown
+    attributes:
+      value: "Achtung: Diese Notiz ist öffentlich. Schreib bitte nichts Persönliches und nichts aus deiner Arbeit hinein."
+  - type: input
+    id: seite
+    attributes:
+      label: Um welche Seite geht es?
+      placeholder: z. B. 1.2 Thema und Forschungsfrage
+  - type: textarea
+    id: notiz
+    attributes:
+      label: Was ist dir aufgefallen?
+    validations:
+      required: true

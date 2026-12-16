@@ -1,3 +1,9 @@
+---
+title: "1.1 Formate und ihr Anspruch"
+parent: "1 Anforderungen"
+nav_order: 1
+---
+
 # Formate und ihr Anspruch
 
 Die Kriterien in diesem Leitfaden gelten für alle Formate gleichermaßen. Was sich unterscheidet, ist der Anspruch, nicht die Maßstäbe: **Umfang, Breite der Literatur und Tiefe der Ausblicke**.
@@ -5,7 +11,7 @@ Die Kriterien in diesem Leitfaden gelten für alle Formate gleichermaßen. Was s
 - **Schriftliche Ausarbeitung** (kurzer Aufsatz, oft im Anschluss an ein Referat): Du vertiefst einen im Seminar behandelten Gegenstand. Weil der Umfang knapp ist, richtet sich die Struktur stark nach dem Inhalt. Die zentralen Punkte dieses Leitfadens musst du aber abdecken.
 - **Hausarbeit**: Du arbeitest mit dem Stoff des Seminars und blickst darüber hinaus auf einige zusätzliche Aspekte oder Quellen.
 - **BA-Arbeit**: Du strebst einen umfassenderen Überblick über ein Forschungsfeld an und leistest einen eigenständigeren Beitrag. Ich erwarte mehr Literatur, mehr analytische Tiefe und einen substanzielleren Ausblick.
-- **MA-Arbeit**: Du verortest deine Arbeit erkennbar in einer Debatte. Eine bekannte Theorie sorgfältig auf einen neuen Fall anzuwenden, genügt hier nicht mehr. Ich erwarte eine analytische Zuspitzung (eine Spannung zwischen Ansätzen, eine Präzisierung eines Konzepts, ein Fall, der eine bestehende Erklärung unter Druck setzt). Wie du Fragen aus einer Debatte heraus entwickelst, steht unter [Über das Lückensuchen hinaus](03-literatur-und-forschungsluecke.md#über-das-lückensuchen-hinaus).
+- **MA-Arbeit**: Du verortest deine Arbeit erkennbar in einer Debatte. Eine bekannte Theorie sorgfältig auf einen neuen Fall anzuwenden, genügt hier nicht mehr. Ich erwarte eine analytische Zuspitzung (eine Spannung zwischen Ansätzen, eine Präzisierung eines Konzepts, ein Fall, der eine bestehende Erklärung unter Druck setzt). Wie du Fragen aus einer Debatte heraus entwickelst, steht unter [Was als Forschungslücke zählt](03-literatur-und-forschungsluecke.md#was-als-forschungslücke-zählt).
 
 Die jeweilige maximale Länge entnimmst du dem Modulhandbuch bzw. der Kursankündigung. Was sonst für die Länge gilt, steht unter [Formales](08-formales.md#umfang-und-länge).
 
@@ -24,4 +30,4 @@ Ein Exposé ist kein verkleinerter Aufsatz. Es beschreibt ein Vorhaben, das noch
 ---
 <!-- nav -->
 
-[Kapitelübersicht](README.md) · [Startseite](../README.md) · [Thema und Forschungsfrage](02-forschungsfrage.md) →
+[Kapitelübersicht](README.md) · [Startseite](../index.md) · [Thema und Forschungsfrage](02-forschungsfrage.md) →

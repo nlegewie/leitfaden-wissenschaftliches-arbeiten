@@ -1,3 +1,9 @@
+---
+title: "4.3 Typische Fehler"
+parent: "4 Nachschlagen"
+nav_order: 3
+---
+
 # Typische Fehler
 
 Ein Register der häufigsten Schwächen. Jeder Eintrag nennt in einer Zeile, was hilft, und verweist auf die Seite mit den Einzelheiten.
@@ -67,4 +73,4 @@ Ein Register der häufigsten Schwächen. Jeder Eintrag nennt in einer Zeile, was
 ---
 <!-- nav -->
 
-← [Checkliste vor der Abgabe](02-checkliste.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Weiterführende Literatur](04-weiterfuehrende-literatur.md) →
+← [Checkliste vor der Abgabe](02-checkliste.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Weiterführende Literatur](04-weiterfuehrende-literatur.md) →

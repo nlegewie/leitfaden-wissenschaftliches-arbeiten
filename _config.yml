@@ -1,0 +1,48 @@
+# Einstellungen der Website. Den Text findest du in den Markdown-Dateien.
+title: Leitfaden für Haus- und Abschlussarbeiten
+description: Was ich von Haus- und Abschlussarbeiten erwarte, und Tipps, wie du sie schreibst.
+lang: de
+url: "https://nlegewie.github.io"
+baseurl: "/leitfaden-wissenschaftliches-arbeiten"
+repository_url: "https://github.com/nlegewie/leitfaden-wissenschaftliches-arbeiten"
+
+# Feste Version, damit sich das Aussehen nicht ungefragt ändert.
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-seo-tag
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+
+color_scheme: leitfaden
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+search:
+  heading_level: 3
+  previews: 3
+  tokenizer_separator: /[\s\-/]+/
+back_to_top: true
+back_to_top_text: "Nach oben"
+
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
+  - scope: {path: "assets"}
+    values: {layout: null}
+  - scope: {path: "01-anforderungen"}
+    values: {layout: seite}
+  - scope: {path: "02-arbeitsprozess"}
+    values: {layout: seite}
+  - scope: {path: "03-arbeitstypen"}
+    values: {layout: seite}
+  - scope: {path: "04-nachschlagen"}
+    values: {layout: seite}
+
+exclude:
+  - /README.md
+  - LICENSE

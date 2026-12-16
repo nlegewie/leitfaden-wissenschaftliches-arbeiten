@@ -1,3 +1,9 @@
+---
+title: "3.5 Qualitative Arbeiten"
+parent: "3 Arbeitstypen"
+nav_order: 5
+---
+
 # Qualitative Arbeiten
 
 Diese Seite ergänzt die allgemeinen Hinweise zu [empirischen Arbeiten](02-empirische-arbeiten.md) um das, was speziell für qualitative Arbeiten gilt. Sie behandelt drei Fragen: Was gehört in den Anhang? Wie präsentierst du Befunde im Text? Und woran erkennst du, ob deine Analyse handwerklich trägt?
@@ -33,8 +39,8 @@ Diese fünf betreffen die **Qualität der Erhebung und Interpretation**. Sie ers
 
 Halte fest, was dich beim Erheben und Kodieren **überrascht** hat. Diese Notizen sind oft der Ausgangspunkt des interessantesten Teils deiner Arbeit. Eine Beobachtung, die deine Erwartung verletzt, ist kein Störfall, sondern der Rohstoff für einen eigenständigen Beitrag. Sie ist auch der Kern dessen, was [Ergebnisoffenheit](../01-anforderungen/02-forschungsfrage.md#ergebnisoffenheit) in qualitativer Forschung heißt.
 
-<details>
-<summary><b>Vertiefung:</b> Abduktion statt reiner Induktion</summary>
+<details markdown="1">
+<summary markdown="span"><b>Vertiefung:</b> Abduktion statt reiner Induktion</summary>
 
 <br>
 
@@ -45,4 +51,4 @@ Timmermans und Tavory (2012) argumentieren, dass rein induktives Vorgehen selten
 ---
 <!-- nav -->
 
-← [Quantitative Arbeiten: Schreiben und dokumentieren](04g-quantitativ-schreiben-und-dokumentieren.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Zitieren](../04-nachschlagen/01-zitieren.md) →
+← [Quantitative Arbeiten: Schreiben und dokumentieren](04g-quantitativ-schreiben-und-dokumentieren.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Zitieren](../04-nachschlagen/01-zitieren.md) →

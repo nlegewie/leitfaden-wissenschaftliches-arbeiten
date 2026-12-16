@@ -1,3 +1,9 @@
+---
+title: "2.7 Organisiert euch"
+parent: "2 Arbeitsprozess"
+nav_order: 7
+---
+
 # Organisiert euch
 
 Deine Arbeit schreibst du allein. Arbeiten musst du deshalb aber nicht allein. Andere, die gerade auch an einer Haus- oder Abschlussarbeit sitzen, können dir drei Dinge geben, die du dir selbst nur schwer geben kannst:
@@ -67,4 +73,4 @@ Das [Schreib-Lese-Zentrum](https://www.uni-muenster.de/Schreiblesezentrum/schrei
 ---
 <!-- nav -->
 
-← [KI im Arbeitsprozess](06-ki-im-arbeitsprozess.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Theoretische Arbeiten](../03-arbeitstypen/01-theoretische-arbeiten.md) →
+← [KI im Arbeitsprozess](06-ki-im-arbeitsprozess.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Theoretische Arbeiten](../03-arbeitstypen/01-theoretische-arbeiten.md) →

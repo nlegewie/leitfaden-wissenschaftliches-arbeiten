@@ -1,3 +1,10 @@
+---
+title: "3.4 Quantitative Arbeiten"
+parent: "3 Arbeitstypen"
+nav_order: 4
+has_toc: false
+---
+
 # Quantitative Arbeiten
 
 Diese Tipps richten sich an alle, die in einer Ausarbeitung, Hausarbeit, BA- oder MA-Arbeit mit quantitativen Daten arbeiten. Sie folgen dem Forschungsprozess: von der Frage und dem Plan über das Finden, Prüfen und Analysieren der Daten bis zum Schlussfolgern und Darstellen. Die allgemeinen Hinweise zu [empirischen Arbeiten](02-empirische-arbeiten.md) gelten ebenfalls. Du musst nicht jeden einzelnen Punkt umsetzen, und viele Punkte betreffen nur bestimmte Szenarien oder Werkzeuge. Lies die Seiten aber zumindest einmal aufmerksam, vor allem wenn du eine BA- oder MA-Arbeit schreibst. So vermeidest du typische Fehler, die sonst die Note drücken.
@@ -73,8 +80,8 @@ Skript und Codebook gibst du in allen Formaten ab.
 
 ## Zum Weiterlesen
 
-<details>
-<summary><b>Vier Bücher, in denen die Begründungen hinter diesen Hinweisen ausführlich stehen</b></summary>
+<details markdown="1">
+<summary markdown="span"><b>Vier Bücher, in denen die Begründungen hinter diesen Hinweisen ausführlich stehen</b></summary>
 
 <br>
 
@@ -150,4 +157,4 @@ Kapitel 13 enthält außerdem zehn Fragen, mit denen du jede statistische Behaup
 ---
 <!-- nav -->
 
-← [Forschungsethik und Datenschutz](03-forschungsethik-und-datenschutz.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Frage und Plan](04a-quantitativ-frage-und-plan.md) →
+← [Forschungsethik und Datenschutz](03-forschungsethik-und-datenschutz.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Frage und Plan](04a-quantitativ-frage-und-plan.md) →

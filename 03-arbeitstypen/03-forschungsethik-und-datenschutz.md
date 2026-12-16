@@ -1,3 +1,9 @@
+---
+title: "3.3 Forschungsethik und Datenschutz"
+parent: "3 Arbeitstypen"
+nav_order: 3
+---
+
 # Forschungsethik und Datenschutz
 
 Sobald du mit Menschen forschst (sie interviewst, beobachtest, befragst oder ihre Beiträge im Netz analysierst), trägst du Verantwortung für sie. Die Menschen, die dir ihre Zeit und ihre Erfahrungen geben, dürfen dadurch keinen Schaden nehmen. Daneben gelten rechtliche Regeln zum Schutz personenbezogener Daten (Datenschutz-Grundverordnung, DSGVO).
@@ -19,7 +25,7 @@ Hol die Einwilligung **schriftlich** ein (oder dokumentiere eine mündliche Einw
 
 Versprich in Datenschutzvereinbarungen für qualitative Studien im Normalfall nicht, dass du die Daten anonymisierst (siehe unten). Das ist meist kaum möglich und sehr schwer zu gewährleisten. Sichere stattdessen Pseudonymisierung zu.
 
-Die Uni Münster bietet einen Vordruck für die Datenschutzvereinbarung in qualitativen Forschungsvorhaben. Du findest ihn [hier](LINK).
+Die Uni Münster bietet Muster für Datenschutz- und Einwilligungserklärungen in studentischen Arbeiten. Du findest sie auf der Seite [Datenschutz bei studentischen Arbeiten](https://www.uni-muenster.de/studium/orga/datenschutz/index.html).
 
 ## Nur so viel erheben wie nötig
 
@@ -56,4 +62,4 @@ Der **Ethik-Kodex** der Deutschen Gesellschaft für Soziologie (DGS) und des Ber
 ---
 <!-- nav -->
 
-← [Empirische Arbeiten](02-empirische-arbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Quantitative Arbeiten](04-quantitative-arbeiten.md) →
+← [Empirische Arbeiten](02-empirische-arbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Quantitative Arbeiten](04-quantitative-arbeiten.md) →

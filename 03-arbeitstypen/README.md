@@ -1,3 +1,10 @@
+---
+title: "3 Arbeitstypen"
+nav_order: 4
+permalink: /03-arbeitstypen/
+has_toc: false
+---
+
 # 3 Arbeitstypen
 
 Was eine gute Analyse ausmacht, hängt vom Typ deiner Arbeit ab. Bevor du anfängst, solltest du wissen, welche Art von Arbeit du schreibst. Weise das in der Arbeit auch aus (siehe [Anspruch und Vorgehen](../01-anforderungen/05-analyse-und-evidenz.md#anspruch-und-vorgehen-müssen-zusammenpassen)).

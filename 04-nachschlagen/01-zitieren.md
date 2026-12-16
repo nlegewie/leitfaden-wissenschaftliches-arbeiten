@@ -1,3 +1,9 @@
+---
+title: "4.1 Zitieren"
+parent: "4 Nachschlagen"
+nav_order: 1
+---
+
 # Zitieren
 
 - Belege jede fremde Idee an **zwei Stellen**: einmal **im Text** (direkt bei der Idee) und einmal **vollständig im Literaturverzeichnis**.
@@ -21,4 +27,4 @@
 ---
 <!-- nav -->
 
-← [Qualitative Arbeiten](../03-arbeitstypen/05-qualitative-arbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Checkliste vor der Abgabe](02-checkliste.md) →
+← [Qualitative Arbeiten](../03-arbeitstypen/05-qualitative-arbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Checkliste vor der Abgabe](02-checkliste.md) →

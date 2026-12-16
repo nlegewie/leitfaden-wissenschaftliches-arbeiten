@@ -1,3 +1,9 @@
+---
+title: "3.1 Theoretische Arbeiten"
+parent: "3 Arbeitstypen"
+nav_order: 1
+---
+
 # Theoretische Arbeiten
 
 Eine theoretische (oder literaturbasierte) Arbeit erhebt keine eigenen Daten, sondern arbeitet mit Theorien, Begriffen und dem Forschungsstand. Diese Art der Arbeit hat ihre eigenen Tücken. Die größte Gefahr: Du fasst nur zusammen, was andere gesagt haben. Eine gute theoretische Arbeit geht darüber hinaus. Sie **macht etwas** mit dem Material, das sie zusammenträgt.
@@ -55,4 +61,4 @@ Auch eine theoretische Arbeit muss zu einem Ergebnis kommen können, das du nich
 ---
 <!-- nav -->
 
-← [Organisiert euch](../02-arbeitsprozess/07-organisiert-euch.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Empirische Arbeiten](02-empirische-arbeiten.md) →
+← [Organisiert euch](../02-arbeitsprozess/07-organisiert-euch.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Empirische Arbeiten](02-empirische-arbeiten.md) →

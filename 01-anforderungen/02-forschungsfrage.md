@@ -1,3 +1,9 @@
+---
+title: "1.2 Thema und Forschungsfrage"
+parent: "1 Anforderungen"
+nav_order: 2
+---
+
 # Thema und Forschungsfrage
 
 Wähle ein relevantes und für dich interessantes Thema und formuliere daraus eine **klare, beantwortbare Forschungsfrage**. Gute Fragen sind in der Regel eng gefasst: Beginne lieber mit einer Frage, die dir zu präzise erscheint, als mit einer zu breiten.
@@ -48,4 +54,4 @@ Einen hilfreichen Artikel zum Thema Forschungsfragen findest du auch im [Learnwe
 ---
 <!-- nav -->
 
-← [Formate und ihr Anspruch](01-formate.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Literatur und Forschungslücke](03-literatur-und-forschungsluecke.md) →
+← [Formate und ihr Anspruch](01-formate.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Literatur und Forschungslücke](03-literatur-und-forschungsluecke.md) →

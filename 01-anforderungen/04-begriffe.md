@@ -1,3 +1,9 @@
+---
+title: "1.4 Theoretischer Rahmen und Begriffe"
+parent: "1 Anforderungen"
+nav_order: 4
+---
+
 # Theoretischer Rahmen und Begriffe
 
 Theorie und Begriffe sind das Werkzeug, mit dem du deine Frage bearbeitest. Ein Theorieteil ist deshalb kein Pflichtkapitel, in dem du zeigst, was du gelesen hast. Er soll etwas **leisten**: Er sagt, wie du auf deinen Gegenstand schaust und was du von diesem Standpunkt aus zu finden erwartest.
@@ -45,4 +51,4 @@ Eine Definition ist erst dann analytisch brauchbar, wenn sie die ganze Kette abd
 ---
 <!-- nav -->
 
-← [Literatur und Forschungslücke](03-literatur-und-forschungsluecke.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Analyse und Evidenz](05-analyse-und-evidenz.md) →
+← [Literatur und Forschungslücke](03-literatur-und-forschungsluecke.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Analyse und Evidenz](05-analyse-und-evidenz.md) →

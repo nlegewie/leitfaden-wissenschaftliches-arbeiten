@@ -1,3 +1,10 @@
+---
+title: "3.4.4 Analyse"
+parent: "3.4 Quantitative Arbeiten"
+grand_parent: "3 Arbeitstypen"
+nav_order: 4
+---
+
 # Analyse
 
 *[Quantitative Arbeiten](04-quantitative-arbeiten.md) › Teil 4 von 7*
@@ -34,8 +41,8 @@ Berichte Mittelwerte, Anteile und Effektstärken (etwa Prozentpunktdifferenzen, 
 > [!WARNING]
 > Prüfe, ob ein Verfahren tatsächlich das misst, was du wissen willst, und ob es zum **Skalenniveau** deiner Variablen passt. Beispiel: **Cramérs V** behandelt beide Variablen als **nominal** und ignoriert die **Reihenfolge** ordinaler Kategorien. Ein Muster, in dem die Zustimmung mit der Bildung stetig steigt, und ein Muster ohne jede Ordnung können denselben Wert ergeben. Für ordinale Variablen eignen sich Rangkorrelationen (Spearmans ρ, Kendalls τ) oder Modelle für geordnete Kategorien besser.
 
-<details>
-<summary><b>Vertiefung:</b> Technisch sauber rechnen</summary>
+<details markdown="1">
+<summary markdown="span"><b>Vertiefung:</b> Technisch sauber rechnen</summary>
 
 <br>
 
@@ -60,8 +67,8 @@ Kontrollvariablen brauchst du nur, wenn du einen Zusammenhang bei gleichbleibend
 
 **Wirf nicht alle verfügbaren Variablen ins Modell, um zu sehen, was signifikant wird.** Das erzeugt Zufallsbefunde.
 
-<details>
-<summary><b>Vertiefung:</b> Überlappung und automatische Variablenauswahl</summary>
+<details markdown="1">
+<summary markdown="span"><b>Vertiefung:</b> Überlappung und automatische Variablenauswahl</summary>
 
 <br>
 
@@ -142,8 +149,8 @@ Was daraus folgt, hängt davon ab, ob deine Hypothesen vorher feststanden:
 
 **Prüfe in Robustheitsprüfungen Entscheidungen, die auch anders hätten ausfallen können** (andere Kodierung, andere Stichprobenabgrenzung, anderes Verfahren). Berichte die Ergebnisse, mindestens im Anhang. Wie viel solche Entscheidungen ausmachen, zeigt eine Studie von Breznau et al. (2022). Dort prüften 73 Forschungsteams mit denselben Daten dieselbe Hypothese: ob Einwanderung die Unterstützung für Sozialpolitik verringert. Jedes Team traf andere, jeweils vertretbare Entscheidungen, und die Ergebnisse lagen weit auseinander.
 
-<details>
-<summary><b>Vertiefung (vor allem für MA-Arbeiten):</b> Bootstrap und Permutationstest</summary>
+<details markdown="1">
+<summary markdown="span"><b>Vertiefung (vor allem für MA-Arbeiten):</b> Bootstrap und Permutationstest</summary>
 
 <br>
 
@@ -153,8 +160,8 @@ Beides ist kein Heilmittel für eine kleine oder nicht repräsentative Stichprob
 
 </details>
 
-<details>
-<summary><b>Vertiefung (vor allem für MA-Arbeiten):</b> Vorhersagen gegen eine naive Vergleichsgröße prüfen</summary>
+<details markdown="1">
+<summary markdown="span"><b>Vertiefung (vor allem für MA-Arbeiten):</b> Vorhersagen gegen eine naive Vergleichsgröße prüfen</summary>
 
 <br>
 
@@ -167,4 +174,4 @@ Ist eine Kategorie selten, verdeckt die Gesamttrefferquote, wie es den seltenen 
 ---
 <!-- nav -->
 
-← [Daten prüfen und aufbereiten](04c-quantitativ-daten-pruefen.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Schlussfolgern](04e-quantitativ-schlussfolgern.md) →
+← [Daten prüfen und aufbereiten](04c-quantitativ-daten-pruefen.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Schlussfolgern](04e-quantitativ-schlussfolgern.md) →

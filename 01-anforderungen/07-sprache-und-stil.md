@@ -1,3 +1,9 @@
+---
+title: "1.7 Sprache und Stil"
+parent: "1 Anforderungen"
+nav_order: 7
+---
+
 # Sprache und Stil
 
 Schreibe **klar und zugänglich**. Vermeide verschachtelte Satzkonstruktionen, unnötigen Jargon und überlange Texte. Stell dir vor, du schreibst für eine interessierte Person ohne Vorkenntnisse in den Sozialwissenschaften.
@@ -16,4 +22,4 @@ Welche Verben zur Stärke deiner Evidenz passen („legt nahe" statt „beweist"
 ---
 <!-- nav -->
 
-← [Aufbau und Argumentation](06-aufbau-und-argumentation.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Formales](08-formales.md) →
+← [Aufbau und Argumentation](06-aufbau-und-argumentation.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Formales](08-formales.md) →

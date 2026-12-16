@@ -1,3 +1,9 @@
+---
+title: "4.4 Weiterführende Literatur"
+parent: "4 Nachschlagen"
+nav_order: 4
+---
+
 # Weiterführende Literatur
 
 ## Zum wissenschaftlichen Schreiben
@@ -52,4 +58,4 @@ Englischsprachig:
 ---
 <!-- nav -->
 
-← [Typische Fehler](03-typische-fehler.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Bücher zur Vertiefung](05-buecher-zur-vertiefung.md) →
+← [Typische Fehler](03-typische-fehler.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Bücher zur Vertiefung](05-buecher-zur-vertiefung.md) →

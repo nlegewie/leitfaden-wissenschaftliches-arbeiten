@@ -1,3 +1,10 @@
+---
+title: "3.4.2 Daten finden oder erheben"
+parent: "3.4 Quantitative Arbeiten"
+grand_parent: "3 Arbeitstypen"
+nav_order: 2
+---
+
 # Daten finden oder erheben
 
 *[Quantitative Arbeiten](04-quantitative-arbeiten.md) › Teil 2 von 7*
@@ -37,13 +44,13 @@ Für eine quantitative Arbeit musst du in aller Regel **keine eigenen Daten erhe
 |---|---|
 | **[Google Trends](https://trends.google.com/trends/)** | Zeigt, wie häufig Menschen im Zeitverlauf und nach Region nach einem Begriff gesucht haben. |
 | **[Google n gram](https://books.google.com/ngrams/)** | Zeigt, wie häufig Wörter und Wortfolgen in den Millionen Büchern vorkommen, die Google digitalisiert hat (etwa ab 1500 bis heute). |
-| **[Wikipedia Pageviews](pageviews.wmcloud.org)**  | Zählt, wie oft Leser*innen einen Wikipedia-Artikel aufgerufen haben, täglich und pro Sprachversion. |
-| **[Wikipedia-Bearbeitungshistorien](xtools.wmcloud.org)** | Zeigt, wer einen Artikel wann und wie stark bearbeitet hat. Damit lassen sich Konflikte um Wissen und umstrittene Themen untersuchen. |
-| **[GDELT Project](gdeltproject.org)** | Beobachtet Nachrichtenmedien weltweit und codiert Ereignisse, Themen und Tonalität. |
-| **[Media Cloud](mediacloud.org)** | Ein durchsuchbares Archiv von Online-Nachrichten, das zeigt, wie Medien über ein Thema im Zeitverlauf berichten. |
-| **[Common Crawl](commoncrawl.org)** | Ein freies Archiv mit Milliarden von Webseiten, das seit 2008 regelmäßig wächst. Eignet sich für Textanalysen des Webs in großem Maßstab, setzt aber gute Programmierkenntnisse voraus. |
-| **[Bluesky API](docs.bsky.app)** | Bietet freien Zugang zu öffentlichen Posts auf Bluesky. |
-| **[YouTube Data API](developers.google.com/youtube/v3)** | BLiefert Metadaten, Aufrufzahlen und Kommentare zu öffentlichen Videos. Die Nutzung ist innerhalb eines Tageskontingents kostenlos. |
+| **[Wikipedia Pageviews](https://pageviews.wmcloud.org)**  | Zählt, wie oft Leser*innen einen Wikipedia-Artikel aufgerufen haben, täglich und pro Sprachversion. |
+| **[Wikipedia-Bearbeitungshistorien](https://xtools.wmcloud.org)** | Zeigt, wer einen Artikel wann und wie stark bearbeitet hat. Damit lassen sich Konflikte um Wissen und umstrittene Themen untersuchen. |
+| **[GDELT Project](https://www.gdeltproject.org)** | Beobachtet Nachrichtenmedien weltweit und codiert Ereignisse, Themen und Tonalität. |
+| **[Media Cloud](https://mediacloud.org)** | Ein durchsuchbares Archiv von Online-Nachrichten, das zeigt, wie Medien über ein Thema im Zeitverlauf berichten. |
+| **[Common Crawl](https://commoncrawl.org)** | Ein freies Archiv mit Milliarden von Webseiten, das seit 2008 regelmäßig wächst. Eignet sich für Textanalysen des Webs in großem Maßstab, setzt aber gute Programmierkenntnisse voraus. |
+| **[Bluesky API](https://docs.bsky.app)** | Bietet freien Zugang zu öffentlichen Posts auf Bluesky. |
+| **[YouTube Data API](https://developers.google.com/youtube/v3)** | Liefert Metadaten, Aufrufzahlen und Kommentare zu öffentlichen Videos. Die Nutzung ist innerhalb eines Tageskontingents kostenlos. |
 
 **Wie du weitere Datensätze findest**
 
@@ -75,4 +82,4 @@ Wie du abschätzt, wie verzerrt deine Stichprobe ist, steht auf der nächsten Se
 ---
 <!-- nav -->
 
-← [Frage und Plan](04a-quantitativ-frage-und-plan.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Daten prüfen und aufbereiten](04c-quantitativ-daten-pruefen.md) →
+← [Frage und Plan](04a-quantitativ-frage-und-plan.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Daten prüfen und aufbereiten](04c-quantitativ-daten-pruefen.md) →

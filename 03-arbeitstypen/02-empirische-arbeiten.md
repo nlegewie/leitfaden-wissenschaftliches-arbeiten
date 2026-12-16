@@ -1,3 +1,9 @@
+---
+title: "3.2 Empirische Arbeiten"
+parent: "3 Arbeitstypen"
+nav_order: 2
+---
+
 # Empirische Arbeiten
 
 Eine empirische Arbeit beantwortet ihre Frage mit Daten. Das können entweder eigene Daten sein (Interviews, Beobachtungen, Befragungen, ...) oder bereits vorhandene Daten (Surveys, Dokumente, Medientexte, ...). Empirische Arbeiten sind eine zusätzliche Herausforderung. Ich bewerte sie daher unter sonst gleichen Bedingungen wohlwollend. Das setzt aber voraus, dass du den empirischen Anspruch auch einlöst und sauber arbeitest (siehe [Anspruch und Vorgehen](../01-anforderungen/05-analyse-und-evidenz.md#anspruch-und-vorgehen-müssen-zusammenpassen)).
@@ -39,8 +45,8 @@ Die meisten schwachen Begründungen entstehen nicht aus Nachlässigkeit. Viele S
 | **most similar** | Zwei ähnliche Fälle mit unterschiedlichem Ausgang vergleichen |
 | **most different** | Zwei sehr verschiedene Fälle mit gleichem Ausgang vergleichen |
 
-<details>
-<summary><b>Vertiefung:</b> Welche Auswahllogiken sind besonders ergiebig?</summary>
+<details markdown="1">
+<summary markdown="span"><b>Vertiefung:</b> Welche Auswahllogiken sind besonders ergiebig?</summary>
 
 <br>
 
@@ -61,4 +67,4 @@ Die Reflexion von Fallauswahl und Datenquellen gehört in die [kritische Reflexi
 ---
 <!-- nav -->
 
-← [Theoretische Arbeiten](01-theoretische-arbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Forschungsethik und Datenschutz](03-forschungsethik-und-datenschutz.md) →
+← [Theoretische Arbeiten](01-theoretische-arbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Forschungsethik und Datenschutz](03-forschungsethik-und-datenschutz.md) →

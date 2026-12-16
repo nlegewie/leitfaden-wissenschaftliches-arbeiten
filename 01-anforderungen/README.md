@@ -1,3 +1,10 @@
+---
+title: "1 Anforderungen"
+nav_order: 2
+permalink: /01-anforderungen/
+has_toc: false
+---
+
 # 1 Anforderungen
 
 Dieses Kapitel beschreibt, **was** ich von einer Arbeit erwarte. Es ist kein Rezept: Es gibt nicht *die eine* richtige Arbeit. Hier findest du eine Orientierung, was eine wissenschaftliche Arbeit gut macht und wie ich sie bewerte.

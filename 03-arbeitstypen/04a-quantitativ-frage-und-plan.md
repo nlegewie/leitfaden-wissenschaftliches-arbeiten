@@ -1,3 +1,10 @@
+---
+title: "3.4.1 Frage und Plan"
+parent: "3.4 Quantitative Arbeiten"
+grand_parent: "3 Arbeitstypen"
+nav_order: 1
+---
+
 # Frage und Plan
 
 *[Quantitative Arbeiten](04-quantitative-arbeiten.md) › Teil 1 von 7*
@@ -32,8 +39,8 @@ Dasselbe Verfahren kann allen drei Zielen dienen. Das Ziel entscheidet, wie du d
 >
 > Wenn du den Satz zur Zielgröße nicht formulieren kannst, hast du meist noch keine Forschungsfrage, sondern nur ein Thema oder eine Variablenliste.
 
-<details>
-<summary><b>Vertiefung:</b> Warum der Umweg über die Zielgröße lohnt</summary>
+<details markdown="1">
+<summary markdown="span"><b>Vertiefung:</b> Warum der Umweg über die Zielgröße lohnt</summary>
 
 <br>
 
@@ -73,8 +80,8 @@ Sofern du konfirmatorisch arbeiten willst: **Leite deine Hypothesen aus der Theo
 
 **Plane die Analyse, bevor du sie rechnest.** Halte fest, welche Vergleiche dich interessieren, welche Kontrollvariablen du gegebenenfalls aufnimmst, wie du zentrale Variablen kodierst und welche Fälle du ausschließt. Viele kleine Entscheidungen, die erst nach einem Blick auf die Ergebnisse fallen, schieben Befunde in Richtung Signifikanz, auch ohne böse Absicht.
 
-<details>
-<summary><b>Vertiefung (vor allem für MA-Arbeiten):</b> Präregistrierung</summary>
+<details markdown="1">
+<summary markdown="span"><b>Vertiefung (vor allem für MA-Arbeiten):</b> Präregistrierung</summary>
 
 <br>
 
@@ -94,4 +101,4 @@ Du kannst deinen Analyseplan vorab mit Zeitstempel hinterlegen, etwa beim Open S
 ---
 <!-- nav -->
 
-← [Quantitative Arbeiten (Übersicht)](04-quantitative-arbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Daten finden oder erheben](04b-quantitativ-daten-finden-und-erheben.md) →
+← [Quantitative Arbeiten (Übersicht)](04-quantitative-arbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Daten finden oder erheben](04b-quantitativ-daten-finden-und-erheben.md) →

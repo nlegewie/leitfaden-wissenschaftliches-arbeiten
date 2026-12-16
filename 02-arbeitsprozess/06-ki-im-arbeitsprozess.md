@@ -1,3 +1,9 @@
+---
+title: "2.6 KI im Arbeitsprozess"
+parent: "2 Arbeitsprozess"
+nav_order: 6
+---
+
 # KI im Arbeitsprozess
 
 Welche Nutzung von KI-Werkzeugen zulässig ist und wie du sie offenlegst, regelt die Seite [Integrität und KI](../01-anforderungen/10-integritaet-und-ki.md). Hier geht es um etwas anderes: wie du KI so nutzt, dass du dabei **lernst**, statt dir das Denken abnehmen zu lassen. Dazu ein paar Gedanken.
@@ -13,4 +19,4 @@ Welche Nutzung von KI-Werkzeugen zulässig ist und wie du sie offenlegst, regelt
 ---
 <!-- nav -->
 
-← [Überarbeiten](05-ueberarbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Organisiert euch](07-organisiert-euch.md) →
+← [Überarbeiten](05-ueberarbeiten.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Organisiert euch](07-organisiert-euch.md) →

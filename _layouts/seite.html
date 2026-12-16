@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{%- comment -%}
+  Macht aus den GitHub-Hinweisboxen (> [!TIP] usw.) farbige Kästen
+  und baut bei längeren Seiten ein Verzeichnis "Auf dieser Seite".
+{%- endcomment -%}
+{%- capture nl %}
+{% endcapture -%}
+{%- capture auf %}<blockquote>{{ nl }}  <p>{% endcapture -%}
+{%- assign html = content -%}
+{%- assign boxen = "TIP:tipp:Tipp,NOTE:hinweis:Hinweis,IMPORTANT:wichtig:Wichtig,WARNING:achtung:Achtung,CAUTION:kritisch:Achtung" | split: "," -%}
+{%- for box in boxen -%}
+  {%- assign b = box | split: ":" -%}
+  {%- capture alt %}{{ auf }}[!{{ b[0] }}]{% endcapture -%}
+  {%- capture neu %}<blockquote class="box box-{{ b[1] }}"><p class="box-titel">{{ b[2] }}</p><p>{% endcapture -%}
+  {%- assign html = html | replace: alt, neu -%}
+{%- endfor -%}
+{%- assign teile = html | split: '<h2 id="' -%}
+{%- if teile.size > 3 -%}
+  {%- capture toc %}</h1>
+<details class="auf-dieser-seite"><summary>Auf dieser Seite</summary><ul>
+{%- for t in teile offset: 1 -%}
+  {%- assign id = t | split: '"' | first -%}
+  {%- assign kopf = t | split: '</h2>' | first -%}
+  {%- assign vor = id | append: '">' -%}
+  <li><a href="#{{ id }}">{{ kopf | remove_first: vor | strip_html }}</a></li>
+{%- endfor -%}
+</ul></details>{% endcapture -%}
+  {%- assign html = html | replace_first: '</h1>', toc -%}
+{%- endif -%}
+{{ html }}

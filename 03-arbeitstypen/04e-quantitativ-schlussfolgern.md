@@ -1,3 +1,10 @@
+---
+title: "3.4.5 Schlussfolgern"
+parent: "3.4 Quantitative Arbeiten"
+grand_parent: "3 Arbeitstypen"
+nav_order: 5
+---
+
 # Schlussfolgern
 
 *[Quantitative Arbeiten](04-quantitative-arbeiten.md) › Teil 5 von 7*
@@ -20,8 +27,8 @@ Hier geht es darum, was deine Ergebnisse bedeuten und wie weit sie tragen. Die a
 
 **Passe die Stärke deiner Aussagen an dein Design an.** Beobachtungsdaten tragen Aussagen über Zusammenhänge. Kausale Sprache („führt zu", „bewirkt", „beeinflusst") braucht ein Design, das Alternativerklärungen ausschließt. Beispiele sind Experimente, natürliche Experimente oder Paneldaten mit geeigneten Verfahren wie Fixed-Effects-Modellen (die allerdings nur zeitkonstante Störgrößen ausschalten). Selbst dann nennst du die Annahmen. Das gilt auch für die Interpretation von [Regressionskoeffizienten](04f-quantitativ-zahlen-tabellen-abbildungen.md#koeffizienten-als-unterschiede-zwischen-fällen-lesen).
 
-<details>
-<summary><b>Vertiefung:</b> Mit Beobachtungsdaten auf eine Ursache hin argumentieren</summary>
+<details markdown="1">
+<summary markdown="span"><b>Vertiefung:</b> Mit Beobachtungsdaten auf eine Ursache hin argumentieren</summary>
 
 <br>
 
@@ -65,4 +72,4 @@ Die ersten beiden stehen oft in einem Spannungsverhältnis. Ein Experiment mit F
 ---
 <!-- nav -->
 
-← [Analyse](04d-quantitativ-analyse.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Zahlen, Tabellen, Abbildungen](04f-quantitativ-zahlen-tabellen-abbildungen.md) →
+← [Analyse](04d-quantitativ-analyse.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Zahlen, Tabellen, Abbildungen](04f-quantitativ-zahlen-tabellen-abbildungen.md) →

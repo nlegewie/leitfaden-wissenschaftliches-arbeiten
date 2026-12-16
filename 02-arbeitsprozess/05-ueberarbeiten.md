@@ -1,3 +1,9 @@
+---
+title: "2.5 Überarbeiten"
+parent: "2 Arbeitsprozess"
+nav_order: 5
+---
+
 # Überarbeiten
 
 Überarbeiten ist kein Korrekturlesen. Es heißt: den Text daraufhin prüfen, ob er das Argument trägt, und ihn umbauen, wo nicht. Plane dafür einen eigenen Arbeitsschritt mit eigener Frist ein, und gib dir für diesen Arbeitsschritt genug Zeit (siehe [Zeitplanung](01-zeitplanung.md#das-projekt-planen)).
@@ -71,4 +77,4 @@ Feedback geben lohnt sich auch für dich selbst: An fremden Texten siehst du Sch
 ---
 <!-- nav -->
 
-← [Schreiben](04-schreiben.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [KI im Arbeitsprozess](06-ki-im-arbeitsprozess.md) →
+← [Schreiben](04-schreiben.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [KI im Arbeitsprozess](06-ki-im-arbeitsprozess.md) →

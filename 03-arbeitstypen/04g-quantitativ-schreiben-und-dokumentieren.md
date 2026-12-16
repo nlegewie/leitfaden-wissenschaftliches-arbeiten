@@ -1,3 +1,10 @@
+---
+title: "3.4.7 Schreiben und dokumentieren"
+parent: "3.4 Quantitative Arbeiten"
+grand_parent: "3 Arbeitstypen"
+nav_order: 7
+---
+
 # Schreiben und dokumentieren
 
 *[Quantitative Arbeiten](04-quantitative-arbeiten.md) › Teil 7 von 7*
@@ -53,4 +60,4 @@ Bevor du abgibst: Geh die [Checkliste für quantitative Arbeiten](04-quantitativ
 ---
 <!-- nav -->
 
-← [Zahlen, Tabellen, Abbildungen](04f-quantitativ-zahlen-tabellen-abbildungen.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Qualitative Arbeiten](05-qualitative-arbeiten.md) →
+← [Zahlen, Tabellen, Abbildungen](04f-quantitativ-zahlen-tabellen-abbildungen.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Qualitative Arbeiten](05-qualitative-arbeiten.md) →

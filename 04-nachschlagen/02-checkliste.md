@@ -1,3 +1,9 @@
+---
+title: "4.2 Checkliste vor der Abgabe"
+parent: "4 Nachschlagen"
+nav_order: 2
+---
+
 # Checkliste vor der Abgabe
 
 Die Checkliste fasst die wichtigsten Anforderungen als Fragen zusammen. Jeder Punkt verweist auf die Seite, die ihn erklärt.
@@ -48,4 +54,4 @@ Die Checkliste fasst die wichtigsten Anforderungen als Fragen zusammen. Jeder Pu
 ---
 <!-- nav -->
 
-← [Zitieren](01-zitieren.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Typische Fehler](03-typische-fehler.md) →
+← [Zitieren](01-zitieren.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Typische Fehler](03-typische-fehler.md) →

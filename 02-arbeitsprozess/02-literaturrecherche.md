@@ -1,3 +1,9 @@
+---
+title: "2.2 Literaturrecherche"
+parent: "2 Arbeitsprozess"
+nav_order: 2
+---
+
 # Literaturrecherche
 
 Gute Recherche ist kein einmaliger Schritt, sondern begleitet die Arbeit relativ lange. Am Anfang suchst du breit, um ein Feld kennenzulernen. Dabei ist es auf jeden Fall wichtig, gründlich zu sein, aber es gibt regelmäßig Fälle, in denen Studierende keinen Schlusspunkt finden. Zu vielen Themen gibt es schon extrem viel Literatur, ständig kommt Neues hinzu, und oft gibt es viele benachbarte Themen, die wichtig sind oder zumindest wichtig erscheinen. In der Literaturrecherche kann man sich schnell verlieren, und meist wird die Arbeit dadurch eher schlechter als besser. Es ist also auch wichtig, einen Schlusspunkt zu finden. Eine klare [Fragestellung](../01-anforderungen/02-forschungsfrage.md) und klare thematische Bezugspunkte (Framing) können dabei helfen.
@@ -78,4 +84,4 @@ Ein weiterer Indikator ist dein Zeitplan: Wenn du stark hinter deinem Zeitplan z
 ---
 <!-- nav -->
 
-← [Zeitplanung](01-zeitplanung.md) · [Kapitelübersicht](README.md) · [Startseite](../README.md) · [Lesen und Exzerpieren](03-lesen-und-exzerpieren.md) →
+← [Zeitplanung](01-zeitplanung.md) · [Kapitelübersicht](README.md) · [Startseite](../index.md) · [Lesen und Exzerpieren](03-lesen-und-exzerpieren.md) →
