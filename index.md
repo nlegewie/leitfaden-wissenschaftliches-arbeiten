@@ -22,18 +22,21 @@ Hier erfährst du, worauf ich beim Lesen deiner Arbeit achte. Dazu kommen Tipps,
 ### Ich fange gerade an
 
 - [Was für mein Format gilt](01-anforderungen/01-formate.md)
+- [Thema und Forschungsfrage finden](01-anforderungen/02-forschungsfrage.md)
+- [Den Drei-Schritt-Test machen](01-anforderungen/02-forschungsfrage.md#relevanz-der-drei-schritt-test)
 - [Die Zeit planen](02-arbeitsprozess/01-zeitplanung.md)
-- [Literatur suchen](02-arbeitsprozess/02-literaturrecherche.md)
+- [Wie ich bewerte](01-anforderungen/09-bewertung.md)
 
 </div>
 
 <div markdown="1">
 
-### Ich suche eine Forschungsfrage
+### Ich arbeite mich in die Literatur ein
 
-- [Thema und Forschungsfrage](01-anforderungen/02-forschungsfrage.md)
-- [Den Drei-Schritt-Test machen](01-anforderungen/02-forschungsfrage.md#relevanz-der-drei-schritt-test)
+- [Literatur suchen](02-arbeitsprozess/02-literaturrecherche.md)
+- [Lesen und Exzerpieren](02-arbeitsprozess/03-lesen-und-exzerpieren.md)
 - [Was als Forschungslücke zählt](01-anforderungen/03-literatur-und-forschungsluecke.md#was-als-forschungslücke-zählt)
+- [Theorie wählen, Begriffe definieren](01-anforderungen/04-begriffe.md)
 
 </div>
 
@@ -53,6 +56,7 @@ Hier erfährst du, worauf ich beim Lesen deiner Arbeit achte. Dazu kommen Tipps,
 - [Überblick und Checkliste](03-arbeitstypen/04-quantitative-arbeiten.md)
 - [Daten finden oder erheben](03-arbeitstypen/04b-quantitativ-daten-finden-und-erheben.md)
 - [Das passende Verfahren wählen](03-arbeitstypen/04d-quantitativ-analyse.md)
+- [Ethik und Datenschutz](03-arbeitstypen/03-forschungsethik-und-datenschutz.md)
 
 </div>
 
@@ -68,7 +72,7 @@ Hier erfährst du, worauf ich beim Lesen deiner Arbeit achte. Dazu kommen Tipps,
 
 <div markdown="1">
 
-### Ich suche Tips fürs Schreiben
+### Ich suche Tipps fürs Schreiben
 
 - [Tipps fürs Schreiben](02-arbeitsprozess/04-schreiben.md)
 - [Aufbau und roter Faden](01-anforderungen/06-aufbau-und-argumentation.md)
@@ -78,7 +82,7 @@ Hier erfährst du, worauf ich beim Lesen deiner Arbeit achte. Dazu kommen Tipps,
 
 <div markdown="1">
 
-### Wie sollte ich KI nutzen?
+### Ich möchte mehr über KI-Nutzung wissen
 
 - [Was erlaubt ist und was nicht](01-anforderungen/10-integritaet-und-ki.md)
 - [Wie KI dir sinnvoll hilft](02-arbeitsprozess/06-ki-im-arbeitsprozess.md)
@@ -116,6 +120,7 @@ Du suchst etwas Bestimmtes? Nutz die Suche oben oder das Menü.
 
 - **Vertiefung:** Eingeklappte Abschnitte mit diesem Hinweis richten sich an fortgeschrittene Studierende. Für eine Hausarbeit im Grundstudium kannst du sie überspringen.
 - **Lektüre:** Texte zu Forschungsmethoden und Forschungsdesign findest du im Learnweb-Kurs „Hausarbeiten, BA und MA" [HABAMA](https://www.uni-muenster.de/LearnWeb/learnweb2/course/view.php?id=98447).
-- **Aufbauphase:** Ich ergänze den Leitfaden noch regelmäßig, und einige Bereiche sind noch nicht ausreichend ausgebaut. Schau also immer mal wieder rein.
+
+## Aufbauphase
 
 Der Leitfaden befindet sich noch in der Aufbau- und Testphase. Ich werde die Inhalte in der kommenden Zeit noch regelmäßig updaten, und einige Bereiche sind noch nicht ausreichend ausgebaut. Schau also immer mal wieder rein, ob vllt. weitere für dich wichtige Themen besprochen werden. Und wenn dir ein Fehler auffällt oder etwas deiner Ansicht nach fehlt, kannst du mir über GitHub eine Notiz schreiben.
