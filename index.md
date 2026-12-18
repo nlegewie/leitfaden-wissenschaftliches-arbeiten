@@ -11,7 +11,7 @@ Prof. Dr. Nicolas Legewie
 
 *Lehrstuhl für Methoden der Sozialforschung, Institut für Soziologie, Universität Münster*
 
-Hier erfährst du, worauf ich beim Lesen deiner Arbeit achte. Dazu kommen Tipps, wie du beim Schreiben vorgehen kannst. Der Leitfaden gilt für schriftliche Ausarbeitungen, Hausarbeiten, BA- und MA-Arbeiten.
+In diesem Leitfaden findest du Tips zum Erstellen von Hausarbeiten, BA- und MA-Arbeiten. Außerdem erfährst du, worauf ich beim Lesen deiner Arbeit achte.
 
 ## Wo stehst du gerade?
 
